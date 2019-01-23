@@ -18,7 +18,22 @@
 ### [0] タイプ
 - 分散SNSの種類(ソフトウェア)を数値で分類しています。
 - 予告なく、種類は追加されます。
-- 種類の数値一覧
+- - 種類の数値一覧
+- - - 0 == GNU Social
+- - - 1 == Mastodon (国内勢)
+- - - 2 == Mastodon (海外勢)
+- - - 3 == Pleroma
+- - - 4 == Misskey
+- - - 5 == PeerTube
+- - - 6 == Juick
+- - - 7 == Write Freely
+- - - 8 == Pixelfed
+- - - 9 == NextCloud
+- - - 10 == Hubzilla
+- - - 11 == Osada
+- - - 12 == Diaspora? だか Friendica? の予定???
+- - - 13 == けつばん
+- - - 14 == ィ゛ゃゾ A
 
 ### [1] インスタンス名（またはドメイン）
 - ティッカーに表示される名称です。
