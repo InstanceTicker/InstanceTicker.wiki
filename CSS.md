@@ -18,10 +18,10 @@
 - 以下のいずれかの方法があります。
 
 ### 「カスタムCSS」内に＜style＞～＜/style＞に入れる場合。
-`@import url("https://wee.jp/css/InstanceTicker.css");`
+- `@import url("https://wee.jp/css/InstanceTicker.css");`
 
 ### ＜head＞～＜/head＞ に入れる場合。
-`<link rel="stylesheet" media="all" href="https://wee.jp/css/InstanceTicker.css">`
+- `<link rel="stylesheet" media="all" href="https://wee.jp/css/InstanceTicker.css">`
 
 ## 利点と欠点
 - **CSP (Content Security Policy) にひっかかると反映しませんので各自で解決下さい。**（大事なことなので二回言います）
@@ -41,8 +41,8 @@
 
 ### もしも、お使いのインスタンスに対応していない場合
 - 各自で Tampermonkey の編集画面で
-`// @match        https://example.com/*`
-`// @match        https://example.net/*`
+- `// @match        https://example.com/*`
+- `// @match        https://example.net/*`
 - と、追加して設定して対応できます。
 
 ## 利点と欠点
