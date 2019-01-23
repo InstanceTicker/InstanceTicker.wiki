@@ -13,10 +13,11 @@
 ## 配信されている CSS を読み込む玄人志向な「ゴマ味」
 
 - **CSP (Content Security Policy) にひっかかると反映しませんので各自で解決下さい。**
-1. ＜style＞～＜/style＞に入れる場合。
-- - `@import url("https://wee.jp/css/InstanceTicker.css");`
-2. ＜head＞～＜/head＞ に入れる場合。
-- - `<link rel="stylesheet" media="all" href="https://wee.jp/css/InstanceTicker.css">`
+### ＜style＞～＜/style＞に入れる場合。
+`@import url("https://wee.jp/css/InstanceTicker.css");`
+
+### ＜head＞～＜/head＞ に入れる場合。
+`<link rel="stylesheet" media="all" href="https://wee.jp/css/InstanceTicker.css">`
 
 
 ## ユーザースクリプト（user.js）な「抹茶味」
