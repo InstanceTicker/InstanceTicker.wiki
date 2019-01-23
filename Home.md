@@ -1,1 +1,1 @@
-Welcome to the InstanceTicker wiki!
+![](https://camo.githubusercontent.com/e79d1bc506914805a5f08ea20b2fab843cd9bc4e/68747470733a2f2f7765652e6a702f6d6173746f646f6e2f7469742e706e67)
