@@ -1,1 +1,19 @@
+#InstanceTicker Wiki
+
+***
+
 ![](https://camo.githubusercontent.com/e79d1bc506914805a5f08ea20b2fab843cd9bc4e/68747470733a2f2f7765652e6a702f6d6173746f646f6e2f7469742e706e67)
+
+## 導入方法
+
+- [カスタムCSS](CSS)
+- - [ゴマ味](CSS_Goma) - 配信された外部CSS を読む込む方法（要 CSP 対策）。
+- - [バニラ味](CSS_Vanilla) - Mastodon の管理画面の「カスタムCSS」欄にコピペする方法。
+- - [抹茶味](CSS_Matcha) - user.js（ブラウザ拡張機能用）導入方法。
+
+***
+
+## アプリ開発者向け
+
+- [API](API)
+- - [API_TSV](API_TSV) - 開発者向けです。
