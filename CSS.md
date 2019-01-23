@@ -42,7 +42,8 @@
 ### もしも、お使いのインスタンスに対応していない場合
 - 各自で Tampermonkey の編集画面で
 - `// @match        https://example.com/*`
-- `// @match        https://example.net/*`
+- とか
+- `// @match        https://mstdn.example.net/*`
 - と、追加して設定して対応できます。
 
 ## 利点と欠点
