@@ -31,11 +31,11 @@
 
 ## アイコン
 
-- [ICON](ICON)
+- [ICON](ICON) - アイコンについて
 
 
 ***
 
 ## ライセンス
 
-- [LICENSE](LICENSE)
+- [LICENSE](LICENSE) - 各種ライセンス。
