@@ -1,5 +1,7 @@
 # TSV
 
+***
+
 ## 概要
 - Webサービスやアプリサービスの開発者様向けに「[インスタンス・リスト情報](https://wee.jp/instance/)」を、API で配信しています。
 - TSV (タブ区切りのデータ配列) を配信しています。
@@ -19,18 +21,18 @@
 - 分散SNSの種類(ソフトウェア)を数値で分類しています。
 - 予告なく、種類は追加されます。
 - - 種類の数値一覧
-- - - 0 == GNU Social
-- - - 1 == Mastodon (国内勢)
-- - - 2 == Mastodon (海外勢)
-- - - 3 == Pleroma
-- - - 4 == Misskey
-- - - 5 == PeerTube
-- - - 6 == Juick
-- - - 7 == Write Freely
-- - - 8 == Pixelfed
-- - - 9 == NextCloud
-- - - 10 == Hubzilla
-- - - 11 == Osada
+- - - 0 == ![アイコン](https://wee.jp/2/0.png) - [GNU Social](https://gnu.io/social/)
+- - - 1 == ![アイコン](https://wee.jp/2/1.png) - [Mastodon](https://joinmastodon.org/) (Japan)
+- - - 2 == ![アイコン](https://wee.jp/2/2.png) - [Mastodon](https://joinmastodon.org/) (Global)
+- - - 3 == ![アイコン](https://wee.jp/2/3.png) - [Pleroma](https://pleroma.social/)
+- - - 4 == ![アイコン](https://wee.jp/2/4.png) - [Misskey](https://joinmisskey.github.io/ja/)
+- - - 5 == ![アイコン](https://wee.jp/2/5.png) - [PeerTube](https://joinpeertube.org/)
+- - - 6 == ![アイコン](https://wee.jp/2/6.png) - [Juick](https://juick.com/)
+- - - 7 == ![アイコン](https://wee.jp/2/7.png) - [Write Freely](https://writefreely.org/)
+- - - 8 == ![アイコン](https://wee.jp/2/8.png) - [Pixelfed](https://pixelfed.org/)
+- - - 9 == ![アイコン](https://wee.jp/2/9.png) - [NextCloud](https://nextcloud.com/)
+- - - 10 == ![アイコン](https://wee.jp/2/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
+- - - 11 == ![アイコン](https://wee.jp/2/11.png) - [Osada](https://zotlabs.com/osada/)
 - - - 12 == Diaspora? だか Friendica? の予定???
 - - - 13 == けつばん
 - - - 14 == ィ゛ゃゾ A
@@ -75,9 +77,16 @@
 - 最後に「タブ」と「けつばん」を余計めに入れないとバグることが判明しています。
 - 一見無駄なものですが、これも大事な下半身です。
 
+***
+
 ## 備考
 - 事前なく手動で更新されます。
 - 適切でない用途での乱用が相次ぎ発覚したら、配信方法を変更する場合があります。
 - タイプ[0] の部分が取得できない場合は、ばっさりとナシ(注釈的なもの)としたほうが無難です。
 - キャッシュしたり、404 とかのエラーが出たら取得をやめるとかの対策を講じた方が超無難です。
-- TSVデータも [MIT License が適用されます](LICENSE)。
+
+***
+
+# ライセンス
+
+- このTSVデータは [MIT License が適用されます](LICENSE#instanceticker-css-tsv-and-userjs)。
