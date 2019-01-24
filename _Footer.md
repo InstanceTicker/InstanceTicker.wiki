@@ -1,1 +1,3 @@
-"#InstanceTicker Wiki" (C) 2019 [weepjp](https://github.com/weepjp) CC BY
+"#InstanceTicker Wiki" (C) 2019 [weepjp](https://github.com/weepjp) CC BY 4.0
+![この Wiki は クリエイティブ・コモンズ 表示 4.0 国際 ライセンスの下に提供されています。](https://i.creativecommons.org/l/by/4.0/80x15.png)
+この Wiki は [クリエイティブ・コモンズ 表示 4.0 国際](http://creativecommons.org/licenses/by/4.0/) ライセンスの下に提供されています。
