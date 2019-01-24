@@ -4,7 +4,7 @@
 
 ![](https://camo.githubusercontent.com/e79d1bc506914805a5f08ea20b2fab843cd9bc4e/68747470733a2f2f7765652e6a702f6d6173746f646f6e2f7469742e706e67)
 
-## 導入方法
+## カスタムCSS導入方法
 
 - [カスタムCSS](CSS)
 ### 鯖缶向け
@@ -23,7 +23,7 @@
 
 ***
 
-## #InstanceTicker に、サーバー名が表示させるには？
+## #InstanceTicker に、サーバー名が表示させる（エントリー）
 
 - [エントリー方法](ENTRY) - 管理者様はお読み下さいまし。
 
