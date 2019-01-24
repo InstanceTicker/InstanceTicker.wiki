@@ -1,1 +1,1 @@
-"#InstanceTicker Wiki" [weepjp](https://github.com/weepjp)
+"#InstanceTicker Wiki" (C) 2019 [weepjp](https://github.com/weepjp) CC BY
