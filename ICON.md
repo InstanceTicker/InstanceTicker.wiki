@@ -25,7 +25,7 @@
 - ![アイコン](https://wee.jp/2/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
 - ![アイコン](https://wee.jp/2/11.png) - [Osada](https://zotlabs.com/osada/)
 
-## ライセンス
+## アイコンのライセンス
 
 ![(c) 2019 weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1548343975/img/cc.png)
 - 以上のアイコンは、#InstanceTicker 以外の用途は _**(C) 2019 [weepjp](https://github.com/weepjp/) [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)**_ が適用します。
