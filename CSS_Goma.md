@@ -20,6 +20,14 @@
 - スマホブラウザに対応します。
 - リアルタイムで更新されますが、開発者が意図しない表示だったり表示されない危険もありますが、管理者はその責任は負いません。
 
+## ライセンス
+[MIT License](LICENSE#instanceticker-css-tsv-and-userjs) です。
+```text
+Copyright ©2018-2019 weepjp https://github.com/weepjp
+ORIGINAL CSS Copyright ©2018 kyori19 https://github.com/kyori19
+Released under the MIT license https://opensource.org/licenses/MIT
+```
+
 ***
 
 # 味の由来
