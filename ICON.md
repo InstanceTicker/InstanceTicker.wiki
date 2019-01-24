@@ -1,0 +1,32 @@
+# アイコン
+- オムレツアイコン あっちっちのちー。
+
+***
+
+## アイコンについて。
+
+![アイコン](https://wee.jp/2/i.png)
+
+- 著作権・ライセンス問題的にアレなので、コチラで独自にアイコンを作成しました。
+- ぱっと見、分かりづらいですが、これも味だと思って下さい。
+
+***
+
+- ![アイコン](https://wee.jp/2/0.png) - [GNU Social](https://gnu.io/social/)
+- ![アイコン](https://wee.jp/2/1.png) - [Mastodon](https://joinmastodon.org/) (Japan)
+- ![アイコン](https://wee.jp/2/2.png) - [Mastodon](https://joinmastodon.org/) (Global)
+- ![アイコン](https://wee.jp/2/3.png) - [Pleroma](https://pleroma.social/)
+- ![アイコン](https://wee.jp/2/4.png) - [Misskey](https://joinmisskey.github.io/ja/)
+- ![アイコン](https://wee.jp/2/5.png) - [PeerTube](https://joinpeertube.org/)
+- ![アイコン](https://wee.jp/2/6.png) - [Juick](https://juick.com/)
+- ![アイコン](https://wee.jp/2/7.png) - [Write Freely](https://writefreely.org/)
+- ![アイコン](https://wee.jp/2/8.png) - [Pixelfed](https://pixelfed.org/)
+- ![アイコン](https://wee.jp/2/9.png) - [NextCloud](https://nextcloud.com/)
+- ![アイコン](https://wee.jp/2/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
+- ![アイコン](https://wee.jp/2/11.png) - [Osada](https://zotlabs.com/osada/)
+
+## ライセンス
+
+![(c) 2019 weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1548343975/img/cc.png)
+- #InstanceTicker 用途以外で _**(C) 2019 weepjp CC BY 4.0**_ が適用します。
+- **(C) 2019 weepjp [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)**
