@@ -17,10 +17,15 @@
 ```javascript
 // @match        https://example.com/*
 ```
+- とか
 ```javascript
 // @match        https://mstdn.example.net/*
 ```
-- と、お使いのインスタンスのやつを追加して設定して下さい。
+- とか
+```javascript
+// @match        https://*.example.net/*
+```
+- と、言う感じにお使いのインスタンスに合わせた設定をして下さい。
 
 ## 利点と欠点
 - ブラウザの拡張ありきなので、互換性はマチマチかも知れません。
