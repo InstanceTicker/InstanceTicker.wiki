@@ -1,7 +1,7 @@
 # エントリー方法
 
 ## Mastodon アカウントでの受付
-- [@InstanceTicker](https://mastodon.social/@InstanceTicker) まで、「必ず公開投稿」メーションで、お気軽にお問い合わせ下さい。
+- 表示されていない or 表示の設定を変更したいインスタンス管理者は、[@InstanceTicker](https://mastodon.social/@InstanceTicker) まで、「必ず公開投稿」メーションで、お気軽にお問い合わせ下さい。
 - #InstanceTicker を含んで投稿しても、こちらでは拾えない案件があったため、以上の方法が必須です。
 - どんな依頼であれ、全て公開投稿する必要があり、理由としては 分散SNS の環境によっては管理者である判断は、「ADMIN」表示がある以外では困難であるためです（「ADMIN」非表示設定できるため）。
 
