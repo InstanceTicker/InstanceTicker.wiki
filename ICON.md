@@ -28,5 +28,5 @@
 ## ライセンス
 
 ![(c) 2019 weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1548343975/img/cc.png)
-- #InstanceTicker 用途以外で _**(C) 2019 weepjp CC BY 4.0**_ が適用します。
-- **(C) 2019 weepjp [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)**
+- このアイコンは、#InstanceTicker 以外の用途については _**(C) 2019 weepjp [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)**_ が適用します。
+- **(C) 2019 weepjp CC BY 4.0**
