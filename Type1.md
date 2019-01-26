@@ -1,4 +1,5 @@
 # #InstanceTicker1
+# Type-1
 
 ***
 
