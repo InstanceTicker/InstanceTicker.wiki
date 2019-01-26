@@ -4,7 +4,7 @@
 ***
 
 ## #InstanceTicker [CSS](CSS), [TSV](API_TSV) and [user.js](CSS_Matcha)
-- CSS と TSV および user.js のソースコードは MIT license です。
+- #InstanceTicker の CSS と TSV および user.js のソースコードは以下のライセンスです。
 ```text
 Copyright ©2018-2019 weepjp https://github.com/weepjp
 ORIGINAL CSS Copyright ©2018 kyori19 https://github.com/kyori19
