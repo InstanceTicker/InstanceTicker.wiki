@@ -18,7 +18,7 @@ Released under the MIT license https://opensource.org/licenses/MIT
 ```text
 ©2019 weepjp CC BY 4.0
 ```
-- ただし、#InstanceTicker に関する用途(派生版含む)であれば、例外として表示義務はないものとします。
+- ただし、#InstanceTicker に関する用途であれば、表示義務はないものとします。
 
 ***
 
