@@ -23,6 +23,7 @@ Released under the MIT license https://opensource.org/licenses/MIT
 ***
 
 ## #InstanceTicker [Wiki](/weepjp/InstanceTicker/wiki)
+- Wiki に書かれてる文書は、以下のライセンスが適応されます。
 ```text
 ©2019 weepjp CC BY 4.0
 ```
