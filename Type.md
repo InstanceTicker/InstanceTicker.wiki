@@ -3,5 +3,5 @@
 
 ***
 
-- [Type-0](Type0) - 代替アイコン表示（いわゆる #InstanceTicker0 ）
-- [Type-1](Type1) - Favicon 表示（いわゆる #InstanceTicker1 ）
+- [Type-0](Type0) - [代替アイコン](ICON)表示（いわゆる #InstanceTicker0 ）
+- [Type-1](Type1) - [Favicon](FAVICON) 表示（いわゆる #InstanceTicker1 ）
