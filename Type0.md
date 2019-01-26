@@ -15,4 +15,4 @@
 
 ***
 
-[Type](Type)
+- [Type](Type)
