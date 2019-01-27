@@ -7,22 +7,24 @@
 
 ***
 
-- [Type](Type)
+- [表示Type](Type)
 - - [Type-0](Type0)
 - - [Type-1](Type1)
 
 ***
 
-- [API](API)
-- - [TSV](API_TSV)
+- [開発者向け(API)](API)
+- - [TSV仕様](API_TSV)
 
 ***
 
 - [エントリー方法](ENTRY)
 - - [アイコン変更](ENTRY_ICON)
+
 ***
 
 - [ICON](ICON)
+- - [Favicon](FAVICON)
 - - [アイコン変更](ENTRY_ICON)
 
 ***
