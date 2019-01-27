@@ -6,6 +6,8 @@
 ## 特徴
 - アイコンが [Favicon](FAVICON) 表示
 - [表示名・表示名色・背景色の設定](ENTRY)や、[アイコンの設定](ENTRY_ICON)は優先される。
+- [Favicon](FAVICON) 表示の仕様については、[Favicon](FAVICON) を参照。
+- 管理者側が、 Favicon の変更を行っていない場合は、[代替アイコン](ICON)に差し替えされます。
 
 ***
 
