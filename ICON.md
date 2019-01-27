@@ -30,3 +30,8 @@
 ![(c) 2019 weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1548343975/img/cc.png)
 - #InstanceTicker 以外の用途は _**(C) 2019 [weepjp](https://github.com/weepjp/) [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)**_ が[適用されます](LICENSE#instanceticker-default-icon-design)。
 - **(C) 2019 weepjp CC BY 4.0**
+
+***
+
+- [Type-0](Type0) - [アイコン変更](ENTRY_ICON)されない限りは全て「代替アイコン」が表示されます。
+- [Type-1](Type1) - [アイコン変更](ENTRY_ICON)や、[Favicon](FAVICON)の変更がないばあいは、全て「代替アイコン」が表示されます。
