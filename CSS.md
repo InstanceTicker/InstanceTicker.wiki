@@ -33,6 +33,6 @@
 
 ## 表示タイプ設定
 - [Type](Type)
-- - [Type-0](Type0) - 原則代替アイコン表示。
+- - [Type-0](Type0) - 原則[代替アイコン](ICON)表示。
 - - [Type-1](Type1) - [Favicon](FAVICON)表示。
 ***
