@@ -18,6 +18,13 @@
 
 ***
 
+表示タイプの設定
+- [Type]
+- - [Type-0](Type0) - 原則代替アイコン表示。
+- - [Type-1](Type1) - [Favicon](FAVICON)表示。
+
+***
+
 ## アプリ開発者向け
 
 - [API](API)
