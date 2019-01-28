@@ -31,7 +31,7 @@
 - スマホブラウザに対応します。
 - リアルタイムで更新されますが、開発者が意図しない表示だったり表示されない危険もありますが、管理者はその責任は負いません。
 
-## ライセンス
+## CSS の ライセンス
 [MIT License](LICENSE#instanceticker-css-tsv-and-userjs) です。
 ```text
 Copyright ©2018-2019 weepjp https://github.com/weepjp
