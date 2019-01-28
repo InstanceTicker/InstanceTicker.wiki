@@ -1,4 +1,5 @@
 # バニラ仕様用の「バニラ味」
+- 高収入じゃないほうの。
 
 ***
 
@@ -8,7 +9,11 @@
 - masto.host や free.m.to や hostdon.jp をお使いの方用でもあります。
 1. 管理権限を持ったアカウントで Mastodon にアクセスする。
 2. 管理(ダッシュボード) → 「サイト設定」一番下の「カスタムCSS」欄にいきます。
-3. [ここでCSS](https://wee.jp/css/html#vanilla)を「カスタムCSS」欄にコピペして下さい。
+3. [Type-0](https://wee.jp/css/html#vanilla) か [Type-1](https://wee.jp/css/html/1#vanilla) かを選んで「カスタムCSS」欄にコピペして下さい。
+
+
+
+
 ## 利点と欠点
 - スマホブラウザに対応します。
 - 自動更新しないので、定期的なコピペを要します。
