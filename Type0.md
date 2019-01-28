@@ -9,8 +9,8 @@
 
 ## URL
 ### [ゴマ味](CSS_Goma)
-- 通常は ` https://wee.jp/css/ ` または `  https://wee.jp/css/  `
-- 拡張子が必要な状況の場合は ` https://wee.jp/css/0.css ` や ` https://wee.jp/css/InstanceTicker.css ` でも可能。
+- 通常は ` https://wee.jp/css/ ` または `  https://wee.jp/css/0  `
+- 拡張子必須の場合は ` https://wee.jp/css/0.css ` や ` https://wee.jp/css/InstanceTicker.css ` でも可能。
 
 ### [バニラ味](CSS_Vanilla)
 - [ここにアクセス](https://wee.jp/css/html)して、「CSS」を発行し、コピペして下さい。
