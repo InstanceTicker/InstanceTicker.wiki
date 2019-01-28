@@ -7,6 +7,17 @@
 - アイコンが[デフォルト表示](ICON)
 - [表示名・表示名色・背景色の設定](ENTRY)や、[アイコンの設定](ENTRY_ICON)は優先される。
 
+## URL
+### [ゴマ味](CSS_Goma)
+- 通常は ` https://wee.jp/css/ ` または `  https://wee.jp/css/  `
+- 拡張子が必要な状況の場合は ` https://wee.jp/css/0.css ` や ` https://wee.jp/css/InstanceTicker.css ` でも可能。
+
+### [バニラ味](CSS_Vanilla)
+- [ここにアクセス](https://wee.jp/css/html)して、「CSS」を発行し、コピペして下さい。
+
+### [抹茶味](CSS_Matcha)
+- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/MastodonInstanceTicker.user.js)し、インストールボタンを押下。
+
 ***
 
 # 由来
