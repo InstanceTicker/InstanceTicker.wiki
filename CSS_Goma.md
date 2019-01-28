@@ -6,13 +6,24 @@
 - 以下のいずれかの方法があります。
 
 ## 「カスタムCSS」内に＜style＞～＜/style＞に入れる場合。
+### [Type-0](Type0)
 ```css
-@import url("https://wee.jp/css/InstanceTicker.css");
+@import url("https://wee.jp/css/0.css");
+```
+### [Type-1](Type1)
+```css
+@import url("https://wee.jp/css/1.css");
 ```
 
+
 ## ＜head＞～＜/head＞ に入れる場合。
+### [Type-0](Type0)
 ```html
-<link rel="stylesheet" media="all" href="https://wee.jp/css/InstanceTicker.css">
+<link rel="stylesheet" media="all" href="https://wee.jp/css/0.css">
+```
+### [Type-1](Type1)
+```html
+<link rel="stylesheet" media="all" href="https://wee.jp/css/1.css">
 ```
 
 ## 利点と欠点
