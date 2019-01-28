@@ -1,6 +1,7 @@
 # #InstanceTicker1
 # Type-1
-
+***
+![InstanceTicker Type 比較画像](https://res.cloudinary.com/weep/image/upload/v1548684732/img/it01.png)
 ***
 
 ## 特徴
