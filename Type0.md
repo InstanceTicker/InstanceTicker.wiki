@@ -8,15 +8,15 @@
 - アイコンが[デフォルト表示](ICON)
 - [表示名・表示名色・背景色の設定](ENTRY)や、[アイコンの設定](ENTRY_ICON)は優先される。
 
-## URL
-### [ゴマ味](CSS_Goma)
+## 導入手順
+### [ゴマ味](CSS_Goma) - CSS URL
 - 通常は ` https://wee.jp/css/ ` または `  https://wee.jp/css/0  `
 - 拡張子必須の場合は ` https://wee.jp/css/0.css ` や ` https://wee.jp/css/InstanceTicker.css ` でも可能。
 
-### [バニラ味](CSS_Vanilla)
+### [バニラ味](CSS_Vanilla) - CSS コピペ
 - [ここにアクセス](https://wee.jp/css/html)して、「CSS」を発行し、コピペして下さい。
 
-### [抹茶味](CSS_Matcha)
+### [抹茶味](CSS_Matcha) - .user.js
 - [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js)し、インストールボタンを押下。
 
 ***
