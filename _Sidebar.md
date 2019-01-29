@@ -31,4 +31,6 @@
 
 - [LICENSE](LICENSE)
 
+- [投げ銭](ZENINAGE)
+
 ***
