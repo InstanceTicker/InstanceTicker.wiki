@@ -17,7 +17,7 @@
 - [ここにアクセス](https://wee.jp/css/html)して、「CSS」を発行し、コピペして下さい。
 
 ### [抹茶味](CSS_Matcha)
-- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/MastodonInstanceTicker.user.js)し、インストールボタンを押下。
+- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js)し、インストールボタンを押下。
 
 ***
 
