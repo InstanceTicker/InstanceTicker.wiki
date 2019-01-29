@@ -5,7 +5,7 @@
 
 ## ポイントサイト
 - ![moritapo](https://res.cloudinary.com/weep/image/upload/c_scale,h_16,w_16/v1514103564/icon/mrtp.png) [モリタポ寄附](https://find.moritapo.jp/moritapo/give.php?RK=VCvlx0mgdyWhYZ7GoTQHQqVXqx1&AM=&CM=%A5%E2%A5%EA%A5%BF%A5%DD%B4%F3%C9%D5%A4%A2%A4%EA%A4%AC%A4%C8%A4%A6%A4%B4%A4%B6%A4%A4%A4%DE%A4%B9)
-
+- ![osushi.love](https://res.cloudinary.com/weep/image/upload/v1544760658/icon/sushi.png) [お寿司を送る](https://osushi.love/intent/post/83f02ac87a08454c892ff7d8d228effd)
 ***
 
 ## 仮想通貨
@@ -22,6 +22,5 @@
 ***
 
 ## その他
-- ![osushi.love](https://res.cloudinary.com/weep/image/upload/v1544760658/icon/sushi.png) [お寿司を送る](https://osushi.love/intent/post/83f02ac87a08454c892ff7d8d228effd)
 - ![pixiv FANBOX](https://res.cloudinary.com/weep/image/upload/v1548766683/icon/fanbox.png) [pixiv FANBOX](https://www.pixiv.net/fanbox/creator/918181)
 - ![kyash](https://res.cloudinary.com/weep/image/upload/v1547097118/icon/kyash.png) `Kyash ID: weep`
