@@ -15,7 +15,7 @@
 
 - ![アイコン](https://wee.jp/2/0.png) - Zeron - [GNU Social](https://gnu.io/social/)
 - ![アイコン](https://wee.jp/2/1.png) - Pin - [Mastodon](https://joinmastodon.org/) For Japan
-- ![アイコン](https://wee.jp/2/2.png) - Nizo - [Mastodon](https://joinmastodon.org/) For Global
+- ![アイコン](https://wee.jp/2/2.png) - Pon - [Mastodon](https://joinmastodon.org/) For Global
 - ![アイコン](https://wee.jp/2/3.png) - Romanée-conti - [Pleroma](https://pleroma.social/)
 - ![アイコン](https://wee.jp/2/4.png) - Myon [Misskey](https://joinmisskey.github.io/ja/)
 - ![アイコン](https://wee.jp/2/5.png) - Mitsu-uroko - [PeerTube](https://joinpeertube.org/)
