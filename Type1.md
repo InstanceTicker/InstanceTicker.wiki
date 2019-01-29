@@ -17,6 +17,18 @@
 - 1 は、icon の i → 1 。（こじつけ）
 
 ***
+## URL
+### [ゴマ味](CSS_Goma)
+- 通常は ` https://wee.jp/css/1 `
+- 拡張子必須の場合は ` https://wee.jp/css/1.css ` や ` https://wee.jp/css/InstanceTicker1.css ` でも可能。
+
+### [バニラ味](CSS_Vanilla)
+- [ここにアクセス](https://wee.jp/css/html/1)して、「CSS」を発行し、コピペして下さい。
+
+### [抹茶味](CSS_Matcha)
+- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker1.user.js)し、インストールボタンを押下。
+
+***
 
 - [Type](Type)
 - [代替アイコン](ICON)
