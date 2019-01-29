@@ -10,11 +10,6 @@
 - [Favicon](FAVICON) 表示の仕様については、[Favicon](FAVICON) を参照。
 - 管理者側が、 Favicon の変更を行っていない場合は、[代替アイコン](ICON)に差し替えされます。
 
-***
-
-# 由来
-- 「[#InstanceTicker0](Type0)」とのちがいを表すため。
-- 1 は、icon の i → 1 。（こじつけ）
 
 ***
 ## URL
@@ -27,6 +22,12 @@
 
 ### [抹茶味](CSS_Matcha)
 - [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker1.user.js)し、インストールボタンを押下。
+
+***
+
+# 由来
+- 「[#InstanceTicker0](Type0)」とのちがいを表すため。
+- 1 は、icon の i → 1 。（こじつけ）
 
 ***
 
