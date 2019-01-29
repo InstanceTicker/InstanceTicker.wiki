@@ -3,17 +3,18 @@
 ***
 
 ## 手順
-1. Tampermonkey 推奨です。
+1. [Tampermonkey](https://tampermonkey.net/) 推奨です。
 - Chrome, Chromium, Vivaldi: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 - Firefox: [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/)
 - Safari: [Tampermonkey](http://tampermonkey.net/?browser=safari)
 - Microsoft Edge: [Tampermonkey](https://www.microsoft.com/store/p/tampermonkey/9nblggh5162s)
 - Opera: [Tampermonkey](https://addons.opera.com/extensions/details/tampermonkey-beta/)
 2. Tampermonkey を入れたら
-3. [ここにアクセスすると](https://github.com/weepjp/InstanceTicker/raw/master/MastodonInstanceTicker.user.js)、インストールボタンが出現するので、それを押下して下さい。
+3. [Type-0](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js) か [Type-1](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker1.user.js) か 選んでアクセスしてインストールボタン押下。
+- - [Type-0](Type0) と [Type-1](Type0) を、参照されたい。
 
 ## もしも、お使いのインスタンスに対応していない場合
-- 各自で Tampermonkey の編集画面で
+- 各自で [Tampermonkey](https://tampermonkey.net/) の編集画面で
 ```javascript
 // @match        https://example.com/*
 ```
