@@ -24,7 +24,7 @@
 - ![アイコン](https://wee.jp/2/8.png) - EightHole -[Pixelfed](https://pixelfed.org/)
 - ![アイコン](https://wee.jp/2/9.png) - NineCloud - [NextCloud](https://nextcloud.com/)
 - ![アイコン](https://wee.jp/2/10.png) - Housezilla - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
-- ![アイコン](https://wee.jp/2/11.png) - so Darling - [Osada](https://zotlabs.com/osada/)
+- ![アイコン](https://wee.jp/2/11.png) - Ship's wheel? - [Osada](https://zotlabs.com/osada/)
 
 ## 代替アイコンのライセンス
 
