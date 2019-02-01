@@ -9,9 +9,9 @@
 - - Safari: [Tampermonkey](http://tampermonkey.net/?browser=safari)
 - - Microsoft Edge: [Tampermonkey](https://www.microsoft.com/store/p/tampermonkey/9nblggh5162s)
 - - Opera: [Tampermonkey](https://addons.opera.com/extensions/details/tampermonkey-beta/)
-- [Tampermonkey](https://tampermonkey.net/) をブラウザ入れたら [Type-0 (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js) or [Type-1 (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker1.user.js) の**いずれか1つを選ぶ**。
+- [Tampermonkey](https://tampermonkey.net/) をブラウザ入れたら [DX (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTickerDX.user.js) や [Type-0 (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js) or [Type-1 (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker1.user.js) の**いずれか1つを選ぶ**。
 - アクセスして、インストールボタン押下。
-- **※ 詳細は [Type-0](Type0) と [Type-1](Type1) を、参照されたい。**
+- **※ 詳細は [DX](CSS_Matcha_DX) と [Type-0](Type0) と [Type-1](Type1) を、参照されたい。**
 
 ## もしも、お使いのインスタンスに対応していない場合
 - 各自で [Tampermonkey](https://tampermonkey.net/) の編集画面で
