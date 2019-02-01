@@ -7,7 +7,7 @@
 ***
 
 - [抹茶味](CSS_Matcha) - .user.js
-- [抹茶味DX](CSS_Matcha_DX) - Mastodon&Misskey対応版
+- - [抹茶味DX](CSS_Matcha_DX) - DX版
 
 ***
 
