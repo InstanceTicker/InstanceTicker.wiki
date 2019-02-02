@@ -28,7 +28,7 @@
 
 ### ユーザー向け
 * [抹茶味](CSS_Matcha) - user.js（ブラウザ拡張機能用）導入方法。
-* [抹茶味DX](CSS_Matcha_DX) - user.js（ブラウザ拡張機能用）導入方法（Misskey 兼用版）。
+* [抹茶味DX](CSS_Matcha_DX) - user.js（ブラウザ拡張機能用）導入方法（Misskey,Pleroma対応）。
 ***
 
 ## 表示タイプ設定
