@@ -23,4 +23,4 @@
 
 ## その他
 - ![pixiv FANBOX](https://res.cloudinary.com/weep/image/upload/v1548766683/icon/fanbox.png) [pixiv FANBOX](https://www.pixiv.net/fanbox/creator/918181)
-- ![kyash](https://res.cloudinary.com/weep/image/upload/v1547097118/icon/kyash.png) `Kyash ID: weep`
+- ![kyash](https://res.cloudinary.com/weep/image/upload/v1547097118/icon/kyash.png)`Kyash ID: weep`
