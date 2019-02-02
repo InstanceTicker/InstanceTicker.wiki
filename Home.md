@@ -17,7 +17,7 @@
 
 ### ユーザー向け
 - - [抹茶味](CSS_Matcha) - user.js（ブラウザ拡張機能用）導入方法。
-- - [抹茶味DX](CSS_Matcha_DX) - 上記の Mastodon と Misskey 対応のデラックス版。
+- - [抹茶味DX](CSS_Matcha_DX) - Mastodon, Misskey, Pleroma 対応のデラックス版 user.js。
 ***
 
 ## 表示タイプ設定
