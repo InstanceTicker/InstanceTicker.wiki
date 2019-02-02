@@ -10,9 +10,9 @@
 
 ## 動作確認画像
 ### Misskey
-![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_640/v1549058457/img/hguybhyt.png)
+![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549058457/img/hguybhyt.png)
 ### Pleroma
-![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_640/v1549144998/img/hguybhiijyt.png)
+![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549144998/img/hguybhiijyt.png)
 
 ***
 
