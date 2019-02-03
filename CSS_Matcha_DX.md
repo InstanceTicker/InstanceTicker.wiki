@@ -10,7 +10,7 @@
 
 ## 動作確認画像
 ## Mastodon
-![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549221096/img/2019-02-04-03.png)
+![Mastodon](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549221096/img/2019-02-04-03.png)
 ### Misskey
 ![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549058457/img/hguybhyt.png)
 ### Pleroma
