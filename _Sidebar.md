@@ -1,6 +1,11 @@
 ***
+- [TOP](Home)
 
-- [更新履歴](HISTORY)
+- - [更新履歴](HISTORY)
+
+- - [LICENSE](LICENSE)
+
+- - [投げ銭](ZENINAGE)
 
 ***
 
@@ -34,11 +39,5 @@
 - [ICON](ICON)
 - - [Favicon](FAVICON)
 - - [アイコン変更](ENTRY_ICON)
-
-***
-
-- [LICENSE](LICENSE)
-
-- [投げ銭](ZENINAGE)
 
 ***
