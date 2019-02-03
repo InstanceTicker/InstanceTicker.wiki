@@ -9,8 +9,9 @@
 - 2018年09月27日
 - -  小田急donの[カスタムCSS](https://odakyu.app/@ars42525/100639281339598254)を見た weep が、それを参考に改造していったことが発端。
 
+![](https://res.cloudinary.com/weep/image/upload/v1548881842/img/sususu.png)
+
 - 2018年10月02日
-- - ![](https://res.cloudinary.com/weep/image/upload/v1548881842/img/sususu.png)
 - -  作業フォルダには「インスタンススステッカー」が仮称。
 
 - 2018年10月05日
@@ -59,17 +60,25 @@
 ***
 
 ## 2019年デザイン
-![InstanceTicker Type 比較画像](https://res.cloudinary.com/weep/image/upload/v1548684732/img/it01.png)
+![Mastodon](https://res.cloudinary.com/weep/image/upload/c_scale,w_640/v1549221096/img/2019-02-04-03.png)
 
 - 2019年01月15日
 - -  表示名・アイコン・色設定をクリアし、代替アイコンに差し替え（利便性のため「2019年デザイン」と称す）。
 - 2019年01月18日
 - -  作業が進まず弱音を吐く。
+
+![InstanceTicker Type 比較画像](https://res.cloudinary.com/weep/image/upload/v1548684732/img/it01.png)
+
 - 2019年01月21日
 - -  **Type-0(代替アイコン表示) / Type-1(Favicon表示)** 仕様「表示 Type」を決定する。
 - 2019年01月24日
 - -  Favicon キャッシュ機能が正常に動くようになり公開し、PHP構成もいろいろと複雑化したことと、状況をまとめるために、 InstanceTicker Wiki (GitHub Wiki上) を開設し、解説ページをすべてそこに移転。
 - 2019年01月27日
-- -  CSS に「表示 Type」機能を追加。かわいい系のビジュアルイメージも模索する。
+- - CSS に「表示 Type」機能を追加。かわいい系のビジュアルイメージも模索する。
 - 2019年01月29日
-- -  TSV(API)、user.js も、「表示 Type」の機能の追加し仕様変更完了。
+- - 「TSV(API)」、「user.js」も、「表示 Type」の機能の追加し仕様変更完了。
+- 2019年02月02日
+- - Misskey に対応した「InstanceTickerDX.user.js」を配布開始[12]。
+- 2019年02月03日
+- - 「InstanceTickerDX.user.js」に Pleroma を仮対応させる（複数の問題があるため仮対応である）。
+
