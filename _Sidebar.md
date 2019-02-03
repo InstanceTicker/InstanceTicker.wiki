@@ -1,5 +1,9 @@
 ***
 
+- [更新履歴](HISTORY)
+
+***
+
 - [カスタムCSS](CSS)
 - - [ゴマ味](CSS_Goma) - .css
 - - [バニラ味](CSS_Vanilla) - CSSコピペ
