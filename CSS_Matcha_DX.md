@@ -5,6 +5,7 @@
 
 ## 特徴
 - [Mastodon](https://joinmastodon.org/), [Misskey](https://joinmisskey.github.io/ja/), [Pleroma](https://pleroma.social/) 対応版で、とってもデラックスな user.js（[抹茶味](CSS_Matcha)）です。
+- 表示Typeは、[Type-1](Type1) に追従します。
 
 ***
 
