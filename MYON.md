@@ -3,7 +3,7 @@
 
 ## みょんみょん
 
-![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,w_180/v1549293189/img/myon.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,w_180/v1549295157/img/_____1_2.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,w_180/v1549295157/img/_____1_3.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,w_180/v1549295158/img/_____1_4.png) 
+![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549293189/img/myon.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549295157/img/_____1_2.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549295157/img/_____1_3.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549295158/img/_____1_4.png) 
 
 - みょんみょんは、 [#InstanceTicker](https://github.com/weepjp/InstanceTicker) の 看板娘(仮)です。
 - 愛称はみょんみょん。
@@ -26,7 +26,7 @@
 - 作者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしい。
 
 # キャラクターのライセンス
-- "#InstanceTicker Myon" (C) weepjp [CC BY 4.0](https://creativecommons.org/licenses/by-nc/3.0/deed.ja)
+- "#InstanceTicker Myon" (C) weepjp [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ja)
 - 義務ではないですが、描いたり、売ったりしたら、教えて下さい。。
 
 # 由来
