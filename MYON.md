@@ -16,7 +16,7 @@
 
 ## プロット集
 ### #InstanceTicker タイトルデザイン案（１）
-![InstanceTicker タイトルデザイン案（１）](https://res.cloudinary.com/weep/image/upload/v1549301084/img/InstanceTickerWiki.png)
+![InstanceTicker Wiki タイトルデザイン案（１）](https://res.cloudinary.com/weep/image/upload/v1549301084/img/InstanceTickerWiki.png)
 
 
 ## 誕生秘話
