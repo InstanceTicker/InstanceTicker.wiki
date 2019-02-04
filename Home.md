@@ -3,7 +3,7 @@
 - - ここでは、 #InstanceTicker をあらゆる方面から解説しています。
 
 ***
-
+![InstanceTicker Wiki タイトルデザイン案（１）](https://res.cloudinary.com/weep/image/upload/v1549301084/img/InstanceTickerWiki.png)
 ![インスタンス・ティッカー](https://camo.githubusercontent.com/e79d1bc506914805a5f08ea20b2fab843cd9bc4e/68747470733a2f2f7765652e6a702f6d6173746f646f6e2f7469742e706e67)
 ![Mastodon](https://res.cloudinary.com/weep/image/upload/c_scale,w_640/v1549221096/img/2019-02-04-03.png)
 
