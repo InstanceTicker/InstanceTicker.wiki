@@ -3,7 +3,7 @@
 
 ## みょんみょん
 
-![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549293189/img/myon.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549295157/img/_____1_2.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549295157/img/_____1_3.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_240/v1549295158/img/_____1_4.png) 
+![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549293189/img/myon.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295157/img/_____1_2.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295157/img/_____1_3.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295158/img/_____1_4.png) 
 
 - みょんみょんは、 [#InstanceTicker](https://github.com/weepjp/InstanceTicker) の 看板娘(仮)です。
 - 愛称はみょんみょん。
