@@ -11,7 +11,7 @@
 - ぱっと見、分かりづらいですが、これも味だと思って下さい。
 
 ***
-## アイコン一覧
+## 代替アイコン一覧（てきとーな名前もついてます）
 
 - ![アイコン](https://wee.jp/2/0.png) - Zeron - [GNU Social](https://gnu.io/social/)
 - ![アイコン](https://wee.jp/2/1.png) - Pin - [Mastodon](https://joinmastodon.org/) For Japan
