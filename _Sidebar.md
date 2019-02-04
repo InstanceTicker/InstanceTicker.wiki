@@ -36,7 +36,7 @@
 
 ***
 
-- [アイコン関連](ICON)
+- [代替アイコン](ICON)
 - - [Favicon](FAVICON)
 - - [アイコン変更](ENTRY_ICON)
 
