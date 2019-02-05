@@ -25,8 +25,13 @@
 - 作者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしい。
 
 # キャラクターのライセンス
-- "#InstanceTicker Myon" (C) weepjp [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ja)
-- 義務ではないですが、描いたり、売ったりしたら、教えて下さい。。
+- "#InstanceTicker Myon" (C) weepjp [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
+- 義務ではないですが、描いたり、売ったりしたら、教えて下さい。
+- 二次創作作品は二次創作者に著作権がプラスされます。
+- - 例：二次創作イラストの場合は、 _(C) weepjp CC BY 4.0 + ill. by 二次創作者_
+- - 例：三次創作イラストの場合は、 _(C) weepjp CC BY 4.0 + 二次創作者 + ill. by 三次創作者_
+- - 例：3Dモデルの場合は、_(C) weepjp CC BY 4.0 + 3D Medel by 二次創作者_
+- InstanceTicker 各 [ライセンス](LICENSE) も参照して下さい。
 
 # 由来
 - #InstanceTicker [API](API_TSV) で、「Misskey」は、オフセット「4」として登録されてるため「よん」の響きから。
