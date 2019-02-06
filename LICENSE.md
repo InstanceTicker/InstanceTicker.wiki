@@ -21,8 +21,8 @@ Released under the MIT license https://opensource.org/licenses/MIT
 ## #InstanceTicker [Default ICON](ICON), [Myon](MYON) and **Appearance Design**
 ![©2019 weepjp CC BY 4.0](https://camo.githubusercontent.com/ded1aae0324d1b0e90affc1b76df50865b05fd6f/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f776565702f696d6167652f75706c6f61642f76313534383334333937352f696d672f63632e706e67)
 - #InstanceTicker 「[代替アイコン](ICON)」「[みょん](MYON)」「外観デザイン」に関するライセンスは以下の通り。
-- - 具体的には、2次創作(x次創作)、映像コンテンツのための素材、3Dモデル化、グッズ化などに利用に関するライセンスです。
-- - **したがって、#InstanceTicker そのものの用途目的に限り、例外として表示義務はないものとします。（動作表示キャプチャー画像はここの範囲に含みます）**
+- - 具体的には、2次創作(x次創作)、イラスト・映像作品用の素材、3Dモデル化、グッズ化などに利用に関するライセンスです。
+- - **したがって、#InstanceTicker そのものの用途目的に限り、例外として表示義務はないものとします。（動作表示キャプチャー画像・画像はこちらの範囲に含みます）**
 
 ### 著作権表記の例
 
