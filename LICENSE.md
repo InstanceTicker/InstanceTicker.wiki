@@ -3,6 +3,9 @@
 
 ***
 
+## 各種ライセンス
+- ライセンスはソースコード・外観および画像で別途になってます。
+
 ## #InstanceTicker [CSS](CSS), [TSV](API_TSV) and [user.js](CSS_Matcha)
 - #InstanceTicker の CSS と TSV および user.js のソースコードは以下のライセンスです。
 ```text
@@ -10,11 +13,14 @@ Copyright ©2018-2019 weepjp https://github.com/weepjp
 ORIGINAL CSS Copyright ©2018 kyori19 https://github.com/kyori19
 Released under the MIT license https://opensource.org/licenses/MIT
 ```
+- 画像ファイル（ロゴ等）は対象外です。
 
 ***
 
 ## #InstanceTicker [Default ICON](ICON), [Myon](MYON) and **Appearance Design**
 ![©2019 weepjp CC BY 4.0](https://camo.githubusercontent.com/ded1aae0324d1b0e90affc1b76df50865b05fd6f/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f776565702f696d6167652f75706c6f61642f76313534383334333937352f696d672f63632e706e67)
+- 具体的には、2次創作(x次創作)、映像化、3Dモデル化、グッズ化などの #InstanceTicker そのものの用途から外れた作品に関するライセンスです。
+- **したがって、#InstanceTicker そのものの用途目的に限り、例外として表示義務はないものとします。**
 - #InstanceTicker 「[代替アイコン](ICON)」「[みょん](MYON)」「外観デザイン」に関するライセンスはそれぞれ以下の通りです。
 
 ### 著作権表記の例
@@ -34,20 +40,18 @@ Released under the MIT license https://opensource.org/licenses/MIT
 - CCライセンスさえ守って下さればこちらは関知しません。
 - - x次創作者同士のトラブルは「当事者同士」で解決して下さい。
 - 義務ではないですが、作ったり売ったりしたら、教えて下さい。おいらも見たいし買いたいよん。。。
-- **ただし、#InstanceTicker 利用目的に限り、例外として表示義務はないものとします。**
-- 具体的には、2次創作(x次創作)、映像化、3Dモデル化、グッズ化などに関するライセンスです。
 
 ![(C) weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1549342468/img/ccby40.png)
 - 以上の画像を隅っこにちょこんと貼っ付けるとラクです（文字が読めない不鮮明なものは不可）。
 
-### [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像が映り込んでる場合について
+### [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像（別版権）が映り込んでる場合について
 - [Type-1](Type1) で表示される 外部サイト [Favicon](FAVICON) は、対象外であり、各サイトの管理者等それぞれに著作権があります。
 - [Type-0](Type0) と [Type-1](Type1) ともに表示される [アイコン変更](ENTRY_ICON) された画像についても、各サイトの管理者等それぞれに著作権がありますが、詳細は [インスタンス・リスト](https://wee.jp/instance/) の著作権欄を参照下さい。
 - - 「管理者提出」のみの場合は、管理者に直接お問い合わせ下さい。
 - - 「(PD宣言)」と書かれた変更アイコンは、「パブリック・ドメイン」として宣言し提出されたもので、提出者・管理者の問い合わせは必要ないですが、念のために問い合わせて下さい。
-- 「(素材：[いらすとや](https://www.irasutoya.com/))」と、書かれたものはそのサイト管理者様に著作権があります。
+- 「(素材：[いらすとや](https://www.irasutoya.com/))」と、書かれたものは、そのサイトの管理者様に著作権があります。
 - - 詳細は「[ご利用について](https://www.irasutoya.com/p/terms.html)」を参照下さい。
-- - なお、「いらすとや」さんのアイコン使用の際は、以下の点がありますのでご留意下さい。
+- - 特に、以下の重要点をチェックして下さい。
 ```
 A:SNSやブログのアイコンとして利用できますか？
 Q:問題ありませんが、誹謗中傷を目的としたアカウントや愚痴アカウントでのご利用はできません
