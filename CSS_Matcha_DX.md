@@ -9,18 +9,22 @@
 
 ***
 
-## 動作確認画像
-## Mastodon
-![Mastodon](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549221096/img/2019-02-04-03.png)
-### Misskey
-![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549058457/img/hguybhyt.png)
-### Pleroma
-![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549144998/img/hguybhiijyt.png)
+## 導入方法
+- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTickerDX.user.js)し、インストールボタンを押下。
 
 ***
 
-## 導入方法
-- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTickerDX.user.js)し、インストールボタンを押下。
+## 動作確認画像
+### Mastodon
+![Mastodon](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549221096/img/2019-02-04-03.png)
+
+### Misskey
+![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549058457/img/hguybhyt.png)
+
+### Pleroma (Pleroma LE)
+![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549144998/img/hguybhiijyt.png)
+### Pleroma (Mastodon LE)
+![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549582340/img/plrm_mastodon_fe.png)
 
 ***
 
