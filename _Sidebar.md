@@ -9,7 +9,7 @@
 
 ***
 
-- [対応分散SNS](SNS)
+- [対応状況](SNS)
 
 - - [Mastodon](Mastodon)
 
