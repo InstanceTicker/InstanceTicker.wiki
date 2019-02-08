@@ -19,11 +19,11 @@
 
 - [対応アプリ](APP)
 
-- - [SubwayTooter](SubwayTooter)
+- - [SubwayTooter](https://github.com/tateisu/SubwayTooter)
 
-- - [TheDesk](TheDesk)
+- - [TheDesk](https://github.com/cutls/TheDesk)
 
-- - [Halcyon](Halcyon)
+- - [Halcyon](https://github.com/kaias1jp/halcyon)
 
 ***
 - [表示エントリーする](ENTRY)
