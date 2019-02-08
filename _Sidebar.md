@@ -19,11 +19,13 @@
 
 - [対応アプリ](APP)
 
-- - [SubwayTooter](https://github.com/tateisu/SubwayTooter)
+- - [SubwayTooter](https://play.google.com/store/apps/details?id=jp.juggler.subwaytooter&hl=ja)
 
-- - [TheDesk](https://github.com/cutls/TheDesk)
+- - [TheDesk](https://thedesk.top/)
 
 - - [Halcyon](https://github.com/kaias1jp/halcyon)
+
+- - [Pinafore](https://github.com/kaias1jp/pinafore)
 
 ***
 - [表示エントリーする](ENTRY)
