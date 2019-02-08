@@ -22,9 +22,11 @@
 ![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549058457/img/hguybhyt.png)
 
 ### Pleroma (Pleroma LE)
-- 新しいバージョンでは対応しなくなりました（旧バージョンのみ）。
+- 新しいバージョンでは、表示することができないため、未対応になります（旧バージョンのみ）。
 ![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549144998/img/hguybhiijyt.png)
+
 ### Pleroma (Mastodon LE)
+- 新旧バージョンともにともに対応。
 ![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549582340/img/plrm_mastodon_fe.png)
 
 ***
