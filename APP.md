@@ -14,7 +14,7 @@
 - [SubwayTooter](https://github.com/tateisu/SubwayTooter)
 - - Android 専用アプリです。
 - - インストールは、[こちら](https://play.google.com/store/apps/details?id=jp.juggler.subwaytooter&hl=ja)から。
-- - 設定で「見た目」の項目から、#InstanceTicker を有効にする。
+- - 設定で「見た目」の項目から、#InstanceTicker を有効にする（表示されない場合は再起動？）。
 
 ### デスクトップアプリ
 - [TheDesk](https://github.com/cutls/TheDesk)
