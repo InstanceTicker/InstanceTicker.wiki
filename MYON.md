@@ -24,7 +24,7 @@
 
 ## 誕生秘話
 - Misskey の [代替アイコン](ICON) として作成。
-- 当初は藍ちゃ（Misskey の看板娘）同様に茶髪だったが、差別化のため、Misskey の Favicon（Mi）の色をした髪の色にした。
+- 当初は[藍ちゃ（Misskey の看板娘）](https://ai.misskey.xyz/) 同様に茶髪だったが、差別化のため、Misskey の Favicon（Mi）の色をした髪の色にした。
 - 作者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしい。
 
 # キャラクターのライセンス
@@ -33,5 +33,5 @@
 
 # 由来
 - #InstanceTicker [API](API_TSV) で、「Misskey」は、オフセット「4」として登録されてるため「よん」の響きから。
-- とある女性歌手にあやかり、「藍」（Misskey の看板娘）に対して、「みょん」であること。
+- とある女性歌手にあやかり、「[藍](https://ai.misskey.xyz/)」に対して、「みょん」であること。
 - リサイクルされたキャラの名前が「34+5=?(Miyoko)」だったことから、同一人物かも知れない説。
