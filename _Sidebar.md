@@ -26,13 +26,13 @@
 ***
 
 - [カスタムCSS](CSS)
-- - [ゴマ味](CSS_Goma) - .css
-- - [バニラ味](CSS_Vanilla) - CSSコピペ
+- - [外部CSSを読み込む](CSS_Goma)
+- - [CSSのコピペ使用](CSS_Vanilla)
 
 ***
 
-- [抹茶味](CSS_Matcha) - .user.js
-- - [抹茶味DX](CSS_Matcha_DX) - DX版
+- [ユーザースクリプト](CSS_Matcha)
+- - [DXユーザースクリプト](CSS_Matcha_DX)
 
 ***
 
@@ -43,7 +43,7 @@
 ***
 
 - [開発者向け(API)](API)
-- - [タブクリア味](API_TSV) - TSV
+- - [TSV](API_TSV)
 
 ***
 
