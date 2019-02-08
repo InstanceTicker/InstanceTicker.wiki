@@ -1,5 +1,5 @@
 # Misskey
-- Mastodon に対応する範囲 
+- Misskey に対応する範囲 
 
 ***
 
