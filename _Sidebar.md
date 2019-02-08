@@ -29,12 +29,6 @@
 
 ***
 
-- [代替アイコン](ICON)
-- - [Favicon](FAVICON)
-- - [アイコン変更](ENTRY_ICON)
-
-***
-
 - [カスタムCSS](CSS)
 - - [外部CSSを読み込む](CSS_Goma)
 - - [CSSのコピペ使用](CSS_Vanilla)
@@ -53,6 +47,11 @@
 
 ***
 
+- [代替アイコン](ICON)
+- - [Favicon](FAVICON)
+- - [アイコン変更](ENTRY_ICON)
+
+***
 - [開発者向け(API)](API)
 - - [TSV](API_TSV)
 
