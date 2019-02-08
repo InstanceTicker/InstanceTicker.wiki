@@ -9,6 +9,22 @@
 
 ***
 
+- [対応分散SNS](SNS)
+
+- - [Mastodon](Mastodon)
+
+- - [Misskey](Misskey)
+
+- - [Pleroma](Pleroma)
+
+- [対応アプリ](APP)
+
+- - [SubwayTooter](SubwayTooter)
+
+- - [TheDesk](TheDesk)
+
+***
+
 - [カスタムCSS](CSS)
 - - [ゴマ味](CSS_Goma) - .css
 - - [バニラ味](CSS_Vanilla) - CSSコピペ
