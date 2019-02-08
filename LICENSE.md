@@ -44,7 +44,7 @@ Released under the MIT license https://opensource.org/licenses/MIT
 ![(C) weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1549342468/img/ccby40.png)
 - 以上の画像を隅っこにちょこんと貼っ付けるとラクです（文字が読めない不鮮明なものは不可）。
 
-### [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像（別版権）が映り込んでる場合について
+### [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像（別版権）の扱いについて
 - [Type-1](Type1) で表示される 外部サイト [Favicon](FAVICON) は、対象外であり、各サイトの管理者等それぞれに著作権があります。
 - [Type-0](Type0) と [Type-1](Type1) ともに表示される [アイコン変更](ENTRY_ICON) された画像についても、各サイトの管理者等それぞれに著作権がありますが、詳細は [インスタンス・リスト](https://wee.jp/instance/) の著作権欄を参照下さい。
 - - 「管理者提出」のみの場合は、管理者に直接お問い合わせ下さい。
