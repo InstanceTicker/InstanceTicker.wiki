@@ -28,6 +28,6 @@
 - [Halcyon](https://github.com/kaias1jp/halcyon)
 - [Pinafore](https://github.com/kaias1jp/pinafore)
 - - サーバー設置型の閲覧アプリケーションらしいです。
-- - おいらには導入方法がまったくわからないので、上記の #InstanceTicker 対応版を配布されてる [kaias1jp](https://github.com/kaias1jp/) さんに聞いて下さい。
+- - おいらには設置方法がまったくわからないので、上記の #InstanceTicker 対応版を配布されてる [kaias1jp](https://github.com/kaias1jp/) さんに聞いて下さい。
 
 ***
