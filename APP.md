@@ -1,0 +1,31 @@
+# 対応アプリ
+- 対応してくださって、ありがたきしあわせ。
+
+## 注意事項
+
+- #InstanceTicker では、API を提供しているのみですので、アプリの細かい設計や仕様ついては管轄外で関知していません。
+- アプリ内での #InstanceTicker については、それぞれの開発者さんに問い合わせ下さい。
+
+***
+## 手順
+
+### スマートフォンアプリ
+
+- [SubwayTooter](https://github.com/tateisu/SubwayTooter)
+- - Android 専用アプリです。
+- - インストールは、[こちら](https://play.google.com/store/apps/details?id=jp.juggler.subwaytooter&hl=ja)から。
+- - 設定で「見た目」の項目から、#InstanceTicker を有効にする。
+
+### デスクトップアプリ
+- [TheDesk](https://github.com/cutls/TheDesk)
+- - Windows/Linux/macOS に対応らしいです。
+- - インストールは、[こちら](https://thedesk.top/)から。
+- - 「歯車ボタン」を押し「タイムラインの設定」で「#InstanceTicker を使う」 を有効にする（表示されない場合は再起動？）。
+
+### Webアプリ
+- [Halcyon](https://github.com/kaias1jp/halcyon)
+- [Pinafore](https://github.com/kaias1jp/pinafore)
+- - サーバー設置型の閲覧アプリケーションらしいです。
+- - おいらには導入方法がまったくわからないので、上記の #InstanceTicker 対応版を配布されてる [kaias1jp](https://github.com/kaias1jp/) さんに聞いて下さい。
+
+***
