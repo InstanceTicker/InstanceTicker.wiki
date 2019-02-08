@@ -24,6 +24,16 @@
 - - [TheDesk](TheDesk)
 
 ***
+- [表示エントリーする](ENTRY)
+- - [アイコン変更](ENTRY_ICON)
+
+***
+
+- [代替アイコン](ICON)
+- - [Favicon](FAVICON)
+- - [アイコン変更](ENTRY_ICON)
+
+***
 
 - [カスタムCSS](CSS)
 - - [外部CSSを読み込む](CSS_Goma)
@@ -36,6 +46,7 @@
 
 ***
 
+
 - [表示Type](Type)
 - - [Type-0](Type0)
 - - [Type-1](Type1)
@@ -44,16 +55,5 @@
 
 - [開発者向け(API)](API)
 - - [TSV](API_TSV)
-
-***
-
-- [エントリー方法](ENTRY)
-- - [アイコン変更](ENTRY_ICON)
-
-***
-
-- [代替アイコン](ICON)
-- - [Favicon](FAVICON)
-- - [アイコン変更](ENTRY_ICON)
 
 ***
