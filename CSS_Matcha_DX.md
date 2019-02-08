@@ -22,7 +22,8 @@
 ![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549058457/img/hguybhyt.png)
 
 ### Pleroma (Pleroma LE)
-- 新しいバージョンでは、表示することができないため、未対応になります（旧バージョンのみ）。
+- 新しいバージョンでは、表示することができないため、未対応になります
+- 旧バージョンのみ対応。
 ![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549144998/img/hguybhiijyt.png)
 
 ### Pleroma (Mastodon LE)
