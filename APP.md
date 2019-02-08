@@ -28,6 +28,7 @@
 - [Halcyon](https://github.com/kaias1jp/halcyon)
 - [Pinafore](https://github.com/kaias1jp/pinafore)
 - - サーバー設置型の閲覧アプリケーションらしいです。
+- - 導入方法は、設置してアクセスして Mastodon のアカウント認証して使う形だったと思います。
 - - おいらには設置方法がまったくわからないので、上記の #InstanceTicker 対応版を配布されてる [kaias1jp](https://github.com/kaias1jp/) さんに聞いて下さい。
 
 ***
