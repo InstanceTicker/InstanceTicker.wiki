@@ -30,7 +30,6 @@ Released under the MIT license https://opensource.org/licenses/MIT
 #InstanceTicker ICONS Design by ©2019 weepjp CC BY 4.0
 #InstanceTicker Myon Design by ©2019 weepjp CC BY 4.0
 #InstanceTicker Appearance Design by ©2019 weepjp CC BY 4.0
-#InstanceTicker by ©2019 weepjp CC BY 4.0
 ```
 - 「x次創作作品」は「x次創作者」に著作権が原則プラスされます。
 - - 例：二次創作イラストの場合は、 _**(C) weepjp CC BY 4.0 + ill. by 二次創作者**_
