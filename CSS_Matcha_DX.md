@@ -27,7 +27,7 @@
 ![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549144998/img/hguybhiijyt.png)
 
 ### Pleroma (Mastodon LE)
-- 新旧バージョンともにともに対応。
+- 新旧バージョンともに対応。
 ![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549582340/img/plrm_mastodon_fe.png)
 
 ***
