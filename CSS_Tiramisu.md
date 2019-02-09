@@ -1,0 +1,26 @@
+# サイトテーマを追加して SCSS で導入させる方法（ティラミス味）。
+- ティラミスはイタリア語で「私を元気付けて」が由来。
+***
+- **この方法は、CSP (Content Security Policy) にひっかかると反映しませんのでご注意下さい。**
+***
+
+## 導入についての注意
+- 導入は自己責任でお願いします。
+- こちらではサポートできませんので、実際に導入された皆さんに聞いてみて下さい（他力本願）。
+
+***
+
+### 導入事例 (GitHub の commit 例を見て習って下さい)
+- [Add Theme "InstanceTicker" · maa123/mastodon@74d014c](https://github.com/maa123/mastodon/commit/74d014ca645389db770547f811838e57630790db)
+- - [ますとどんちほー](https://mstdn.kemono-friends.info/) での 導入例。（[最速導入者？](https://library.kemono-friends.info/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%86%E3%83%BC%E3%83%9E)）。 
+
+***
+
+- [Add instance-ticker theme · noellabo/mastodon@431b267](https://github.com/noellabo/mastodon/commit/431b267752440c643b3a90ce0fb71332249bb63f)
+- - [dtp-mstdn.jp](https://dtp-mstdn.jp/) での 導入例。
+
+***
+
+# 味の由来
+- 豪華な味にしたかったので、ティラミス。
+- テーマの響きで思い出すアイスの味はティラミス味くらいかなと。
