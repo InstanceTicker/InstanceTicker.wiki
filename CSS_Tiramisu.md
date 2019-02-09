@@ -14,12 +14,12 @@
 
 ![ますとどんちほー](https://res.cloudinary.com/weep/image/upload/v1549698744/img/sitetheme.png)
 - [Add Theme "InstanceTicker" · maa123/mastodon@74d014c](https://github.com/maa123/mastodon/commit/74d014ca645389db770547f811838e57630790db)
-- - [ますとどんちほー](https://mstdn.kemono-friends.info/) での 導入例。（[最速導入者？](https://library.kemono-friends.info/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%86%E3%83%BC%E3%83%9E)）。 
+- - [ますとどんちほー](https://mstdn.kemono-friends.info/) での 導入例。（もしかして、[最速導入者？](https://library.kemono-friends.info/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%86%E3%83%BC%E3%83%9E)）。 
 
 ***
 
 - [Add instance-ticker theme · noellabo/mastodon@431b267](https://github.com/noellabo/mastodon/commit/431b267752440c643b3a90ce0fb71332249bb63f)
-- - [dtp-mstdn.jp](https://dtp-mstdn.jp/) での 導入例。
+- - [dtp-mstdn.jp](https://dtp-mstdn.jp/) での 導入例。（こちらでは CSP 対策も対処する方法も含まれてます）
 
 ***
 
