@@ -38,3 +38,8 @@
 # 味の由来
 - `@match` から、Matcha にした。
 - それ以外、特に抹茶要素はない。
+
+***
+- [DXユーザースクリプト](CSS_Matcha_DX) - Mastodon, Misskey 対応版。
+- [FEユーザースクリプト](CSS_Matcha_FE) - Pleroma 対応版。
+***
