@@ -1,5 +1,10 @@
 # サイトテーマで導入（ティラミス味）。
 - ティラミスって高そうな味するよね。
+
+***
+
+![ますとどんちほー](https://res.cloudinary.com/weep/image/upload/v1549698744/img/sitetheme.png)
+
 ***
 - **この方法は、CSP (Content Security Policy) にひっかかると反映しませんのでご注意下さい。**
 ***
@@ -12,7 +17,6 @@
 
 ### 導入事例 (GitHub の commit 例を見て習って下さい)
 
-![ますとどんちほー](https://res.cloudinary.com/weep/image/upload/v1549698744/img/sitetheme.png)
 - [Add Theme "InstanceTicker" · maa123/mastodon@74d014c](https://github.com/maa123/mastodon/commit/74d014ca645389db770547f811838e57630790db)
 - - [ますとどんちほー](https://mstdn.kemono-friends.info/) での 導入例。
 - - - もしかして、[最速](https://library.kemono-friends.info/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%86%E3%83%BC%E3%83%9E)導入者？
