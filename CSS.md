@@ -25,14 +25,11 @@
 ### 管理者向け
 * [ゴマ味](CSS_Goma) - 配信された外部CSS を読む込む方法（要 CSP 対策）。
 * [バニラ味](CSS_Vanilla) - Mastodon の管理画面の「カスタムCSS」欄にコピペする方法。
-
+* [ティラミス味](CSS_Tiramisu) - サイトテーマを追加して導入する方法。
 ### ユーザー向け
 * [抹茶味](CSS_Matcha) - user.js（ブラウザ拡張機能用）導入方法。
-* [抹茶味DX](CSS_Matcha_DX) - user.js（ブラウザ拡張機能用）導入方法（Misskey,Pleroma対応）。
 ***
 
 ## 表示タイプ設定
 - [Type](Type)
-- - [Type-0](Type0) - 原則[代替アイコン](ICON)表示。
-- - [Type-1](Type1) - [Favicon](FAVICON)表示。
 ***
