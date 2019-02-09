@@ -40,8 +40,8 @@
 ***
 
 - [ユーザースクリプト](CSS_Matcha)
-- - [DXユーザースクリプト](CSS_Matcha_DX)
-
+- - [Mastodon, Misskey](CSS_Matcha_DX)
+- - [Pleroma](CSS_Matcha_FE)
 ***
 
 
