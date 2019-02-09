@@ -3,7 +3,8 @@
 
 ***
 
-![ますとどんちほー](https://res.cloudinary.com/weep/image/upload/v1549698744/img/sitetheme.png)
+![ますとどんちほーでの導入画像](https://res.cloudinary.com/weep/image/upload/v1549698744/img/sitetheme.png)
+- 画像は、[ますとどんちほー](https://mstdn.kemono-friends.info/) のユーザー設定「サイトテーマ」より。
 
 ***
 - **この方法は、CSP (Content Security Policy) にひっかかると反映しませんのでご注意下さい。**
