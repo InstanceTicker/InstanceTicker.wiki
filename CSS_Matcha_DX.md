@@ -4,7 +4,7 @@
 ***
 
 ## 特徴
-- [Mastodon](https://joinmastodon.org/), [Misskey](https://joinmisskey.github.io/ja/), [Pleroma](https://pleroma.social/) 対応版で、とってもデラックスな user.js（[抹茶味](CSS_Matcha)）です。
+- [Mastodon](https://joinmastodon.org/), [Misskey](https://joinmisskey.github.io/ja/) 対応版で、とってもデラックスな user.js（[抹茶味](CSS_Matcha)）です。
 - 表示Typeは、[Type-1](Type1) に追従します。
 
 ***
@@ -20,15 +20,6 @@
 
 ### Misskey
 ![Misskey](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549058457/img/hguybhyt.png)
-
-### Pleroma (Pleroma LE)
-- 新しいバージョンでは、表示することができないため、未対応になります
-- 旧バージョンのみ対応。
-![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549144998/img/hguybhiijyt.png)
-
-### Pleroma (Mastodon LE)
-- 新旧バージョンともに対応。
-![Pleroma](https://res.cloudinary.com/weep/image/upload/c_scale,w_600/v1549582340/img/plrm_mastodon_fe.png)
 
 ***
 
