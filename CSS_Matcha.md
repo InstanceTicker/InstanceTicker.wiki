@@ -1,6 +1,11 @@
 # ユーザースクリプト（user.js）な「抹茶味」
 
 ***
+## 種類
+- 当記事 - Mastodon のみ対応
+- [DXユーザースクリプト](CSS_Matcha_DX) - Mastodon, Misskey 対応版。
+- [FEユーザースクリプト](CSS_Matcha_FE) - Pleroma 対応版。
+***
 
 ## 手順
 - [Tampermonkey](https://tampermonkey.net/) 推奨です。
@@ -40,6 +45,4 @@
 - それ以外、特に抹茶要素はない。
 
 ***
-- [DXユーザースクリプト](CSS_Matcha_DX) - Mastodon, Misskey 対応版。
-- [FEユーザースクリプト](CSS_Matcha_FE) - Pleroma 対応版。
-***
+
