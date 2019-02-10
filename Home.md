@@ -12,13 +12,20 @@
 ## カスタムCSS導入方法
 - [カスタムCSS](CSS)
 
-### 鯖缶向け
-- - [ゴマ味](CSS_Goma) - 配信された外部CSS を読む込む方法（要 CSP 対策）。
-- - [バニラ味](CSS_Vanilla) - Mastodon の管理画面の「カスタムCSS」欄にコピペする方法。
+***
+### サーバー管理者向け
+- [カスタムCSS](CSS)
+- - [外部CSSを読み込む](CSS_Goma)
+- - [CSSのコピペ使用](CSS_Vanilla)
+- - [サイトテーマ追加](CSS_Tiramisu)
 
-### ユーザー向け
-- - [抹茶味](CSS_Matcha) - user.js（ブラウザ拡張機能用）導入方法。
-- - [抹茶味DX](CSS_Matcha_DX) - Mastodon, Misskey, Pleroma 対応のデラックス版 user.js。
+***
+
+### (サーバー管理者以外の)利用者向け
+- [ユーザースクリプト](CSS_Matcha)
+- - [Mastodon, Misskey](CSS_Matcha_DX)
+- - [Pleroma](CSS_Matcha_FE)
+
 ***
 
 ## 表示タイプ設定
