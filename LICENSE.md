@@ -64,3 +64,15 @@ Q:問題ありませんが、誹謗中傷を目的としたアカウントや愚
 ```text
 #InstanceTicker wiki ©2019 weepjp CC BY 4.0
 ```
+
+***
+
+## #InstanceTicker PHP Source
+- 一時期、GitHub で公開しましたが、公開をとりやめました。
+- 現時点では、PHP ソースは、プロプライエタリです。
+- 今後、PHP ソースの公開予定はありません。
+```text
+#InstanceTicker PHP Source ©2019 weepjp
+```
+
+***
