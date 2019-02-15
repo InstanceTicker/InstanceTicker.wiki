@@ -59,13 +59,6 @@ Q:問題ありませんが、誹謗中傷を目的としたアカウントや愚
 
 ***
 
-## #InstanceTicker [Wiki](/weepjp/InstanceTicker/wiki)
-- 当 Wiki に書かれてる文書は、以下のライセンスです。
-```text
-#InstanceTicker wiki ©2019 weepjp CC BY 4.0
-```
-
-***
 
 ## #InstanceTicker PHP Source
 - 一時期、GitHub で公開しました（2018年12月10日～2019年01月15日）が、現在は公開をやめました。
@@ -73,6 +66,14 @@ Q:問題ありませんが、誹謗中傷を目的としたアカウントや愚
 - 今後、PHP ソースの公開予定はありませんが、公開希望者は[メールフォーム](https://weep.jp/mail/)のほうでお問い合わせ下さい。
 ```text
 #InstanceTicker PHP Source ©2019 weepjp
+```
+
+***
+
+## #InstanceTicker [Wiki](/weepjp/InstanceTicker/wiki)
+- 当 Wiki に書かれてる文書は、以下のライセンスです。
+```text
+#InstanceTicker wiki ©2019 weepjp CC BY 4.0
 ```
 
 ***
