@@ -26,7 +26,7 @@
 
 ***
 
-- [Add instance-ticker theme · noellabo/mastodon@431b267](https://github.com/noellabo/mastodon/commit/431b267752440c643b3a90ce0fb71332249bb63f)
+- [Add instance-ticker theme · noellabo/mastodon@f6cc06a](hhttps://github.com/noellabo/mastodon/commit/f6cc06a0b6dd391732ef5b0d58ac2bf7f8f69c2e)
 - - [dtp-mstdn.jp](https://dtp-mstdn.jp/) での 導入例。
 - - - こちらでは、[Type-0](Type0) と [Type-1](Type1) の両者を導入する手順です。
 - - - CSP の対処する方法も含まれてます。
