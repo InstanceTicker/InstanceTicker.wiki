@@ -42,8 +42,9 @@ Released under the MIT license https://opensource.org/licenses/MIT
 - 義務ではないですが、作ったり売ったりしたら、教えて下さい。おいらも見たいし買いたいよん。。。
 - MADはほどほどに（著作者自身が、MAD Flash職人なので、こうとしか言えない）。
 
-![(C) weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1549342468/img/ccby40.png)
-- 以上の画像を隅っこにちょこんと貼っ付けるとラクです（文字が読めない不鮮明なものは不可）。
+- 例：![アイコン](https://wee.jp/mastodon/favicon.png) #InstanceTicker ![(C) weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1549342468/img/ccby40.png)
+- 例：![アイコン](https://wee.jp/2/4.png) Myon ![(C) weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1549342468/img/ccby40.png)
+- - 画像をこうやって活用すると良いです（画像内の文字が不鮮明で読めないものは不可）。
 
 ### [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像（別版権）の扱いについて
 - [Type-1](Type1) で表示される 外部サイト [Favicon](FAVICON) は、対象外であり、各サイトの管理者等それぞれに著作権があります。
