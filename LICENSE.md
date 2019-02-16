@@ -44,7 +44,7 @@ Released under the MIT license https://opensource.org/licenses/MIT
 
 - 例： #InstanceTicker ![アイコン](https://wee.jp/mastodon/favicon.png) ![(C) weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1549342468/img/ccby40.png)
 - 例： Myon ![アイコン](https://wee.jp/2/4.png) ![(C) weepjp CC BY 4.0](https://res.cloudinary.com/weep/image/upload/v1549342468/img/ccby40.png)
-- - 画像をこうやって活用すると良いです（画像内の文字が不鮮明で読めないものは不可）。
+- - 画像を活用した表記もありがたいです（画像内の文字が不鮮明で読めないものは不可）。
 
 ### [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像（別版権）の扱いについて
 - [Type-1](Type1) で表示される 外部サイト [Favicon](FAVICON) は、対象外であり、各サイトの管理者等それぞれに著作権があります。
