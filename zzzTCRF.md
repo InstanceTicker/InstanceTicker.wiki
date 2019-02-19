@@ -25,7 +25,7 @@
 
 ***
 
-## 2019年デザインアイコン(改変中のもの)
+## 2019年デザインアイコンベータ版
 - 色数が多いと目に優しくなかったためボツとなったが、[代替アイコン](ICON)の原型となったもの。
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00_.png) - [GNU Social](https://gnu.io/social/)
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603492/it/201901beta/01.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/01_.png) - [Mastodon](https://joinmastodon.org/) For Japan
