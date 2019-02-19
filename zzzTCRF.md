@@ -25,6 +25,22 @@
 
 ***
 
+## ライセンス表示パーツ
+- 当初のもの
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539535079/it/it.png)
+- 汚染ライセンス時代
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it2.png)
+- 汚染ライセンス時代2
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it3.png)
+- 汚染ライセンス時代3
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it4.png)
+- MIT LICENSE に変更。
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604628/it/it5.png)![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604628/it/itl.png)
+- その後廃止。 
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604812/it/it6.png)
+
+***
+
 ## 2019年デザインアイコンベータ版
 - 色数が多いと目に優しくなかったためボツとなったが、[代替アイコン](ICON)の原型となったもの。
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00_.png) - [GNU Social](https://gnu.io/social/)
