@@ -1,0 +1,45 @@
+# TCRF 風な記事
+- いやんえっち。
+
+***
+
+# 概要
+- ボツになったデータやかつて使われていたけど諸事情でなくなったものを The Cutting Room Floor っぽく開発者本人が包み隠さず取り上げます。
+
+# そもそも、The Cutting Room Floor ってなんだ？
+- [https://tcrf.net/](https://tcrf.net/) のことです。
+- - ゲームデータ内にある未使用データやテキスト・画像・音楽等を晒す海外サイト。
+- - 発売前に雑誌やイベント映像等で公開されていた証拠までも公開するというゲームメーカーにとってはえっちな「Wikiサイト」です。
+- - ここではあのサボテンマークは使えません。あれはマリオ64のボツデータだし。
+
+***
+
+## 2018年デザインアイコン
+- ライセンス的に微妙だったので廃止されました（ここに載せるのもやばい）。
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539108814/it/gnus.png) - [GNU Social](https://gnu.io/social/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539015763/it/mstdn.png) - [Mastodon](https://joinmastodon.org/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539106660/it/plrm.png) - [Pleroma](https://pleroma.social/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539084936/it/msky.png) - [Misskey](https://joinmisskey.github.io/ja/)
+- 透過画像を使うことで透過部分には背景画像の色をつけ、使い回しする狙いもあった。
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603153/it/it2018_.png)
+
+***
+
+## 2019年デザインアイコン(改変中のもの)
+- 色数が多いと目に優しくなかったためボツとなったが、[代替アイコン](ICON)の原型となったもの。
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00_.png) - [GNU Social](https://gnu.io/social/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603492/it/201901beta/01.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/01_.png) - [Mastodon](https://joinmastodon.org/) For Japan
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/02.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/02_.png) - [Mastodon](https://joinmastodon.org/) For Global
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/03.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/03_.png) - [Pleroma](https://pleroma.social/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/04.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/04_.png) - [Misskey](https://joinmisskey.github.io/ja/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/05.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/05_.png) - [PeerTube](https://joinpeertube.org/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/06.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/06_.png) - [Juick](https://juick.com/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/07.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/07_.png) - [Write Freely](https://writefreely.org/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/08.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/08_.png) - [Pixelfed](https://pixelfed.org/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/09.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/09_.png) - [NextCloud](https://nextcloud.com/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/10.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/10_.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/11.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/11_.png) - [Osada](https://zotlabs.com/osada/)
+
+***
+
+
