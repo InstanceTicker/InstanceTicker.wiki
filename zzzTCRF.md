@@ -38,7 +38,7 @@
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/06.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/06_.png) - [Juick](https://juick.com/)
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/07.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/07_.png) - [Write Freely](https://writefreely.org/)
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/08.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/08_.png) - [Pixelfed](https://pixelfed.org/)
-- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/09.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/09_.png) - [NextCloud](https://nextcloud.com/)
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/09_.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/09.png) - [NextCloud](https://nextcloud.com/)
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/10.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/10_.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/11.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/11_.png) - [Osada](https://zotlabs.com/osada/)
 
