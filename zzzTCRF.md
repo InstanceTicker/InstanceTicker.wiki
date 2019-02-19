@@ -1,12 +1,12 @@
-# TCRF 風な記事
+# The Cutting Room Floor (TCRF) 風な記事
 - いやんえっち。
 
 ***
 
 # 概要
-- ボツになったデータやかつて使われていたけど諸事情でなくなったものを The Cutting Room Floor っぽく開発者本人が包み隠さず取り上げます。
+- ボツになったデータやかつて使われていたけど諸事情でなくなったものを TCRF っぽく開発者本人が包み隠さず取り上げます。
 
-# そもそも、The Cutting Room Floor ってなんだ？
+# そもそも、TCRF ってなんだ？
 - [https://tcrf.net/](https://tcrf.net/) のことです。
 - - ゲームデータ内にある未使用データやテキスト・画像・音楽等を晒す海外サイト。
 - - 発売前に雑誌やイベント映像等で公開されていた証拠までも公開するというゲームメーカーにとってはえっちな「Wikiサイト」です。
@@ -14,7 +14,7 @@
 
 ***
 
-## 2018年デザインアイコン
+## 2018年デザインアイコン(廃止)
 - ライセンス的に微妙だったので廃止されました（ここに載せるのもやばい）。
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539108814/it/gnus.png) - [GNU Social](https://gnu.io/social/)
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539015763/it/mstdn.png) - [Mastodon](https://joinmastodon.org/)
@@ -25,23 +25,8 @@
 
 ***
 
-## ライセンス表示パーツ
-- 当初のもの
-- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539535079/it/it.png)
-- 汚染ライセンス時代
-- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it2.png)
-- 汚染ライセンス時代2
-- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it3.png)
-- 汚染ライセンス時代3
-- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it4.png)
-- MIT LICENSE に変更。
-- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604628/it/it5.png)![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604628/it/itl.png)
-- その後廃止。 
-- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604812/it/it6.png)
 
-***
-
-## 2019年デザインアイコンベータ版
+## 2019年デザインアイコンベータ版(廃止)
 - 色数が多いと目に優しくなかったためボツとなったが、[代替アイコン](ICON)の原型となったもの。
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/00_.png) - [GNU Social](https://gnu.io/social/)
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603492/it/201901beta/01.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/01_.png) - [Mastodon](https://joinmastodon.org/) For Japan
@@ -57,5 +42,22 @@
 - - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/11.png) ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550603345/it/201901beta/11_.png) - [Osada](https://zotlabs.com/osada/)
 
 ***
+
+## ライセンス表示パーツ(廃止)
+- 当初のもの
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1539535079/it/it.png)
+- 汚染ライセンス時代
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it2.png)
+- 汚染ライセンス時代2
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it3.png)
+- 汚染ライセンス時代3
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550605187/it/it4.png)
+- MIT LICENSE に変更。
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604628/it/it5.png)![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604628/it/itl.png)
+- その後廃止。 
+- - ![アイコン](https://res.cloudinary.com/weep/image/upload/v1550604812/it/it6.png)
+
+***
+
 
 
