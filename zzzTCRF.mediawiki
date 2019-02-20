@@ -15,14 +15,24 @@
 * <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550607668/it/cactusss.png"> '''To do :'''
 ** TCRF の「サボテン」はマリオ64のボツデータ<ref>こういう未使用データにも果たして著作権はあるんだろうか? そして誰が気づくんだろうか?</ref>なので、おいらの描いた代替 <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550607668/it/cactusss.png"> で我慢して下さい。。
 
+----
 
-<references group="1" />
+== バージョンちがい - Version Reference ==
+=== 小田急don とのちがい===
+* そもそも、 [https://odakyu.app/about/ 小田急don] の CustomCSS を書き換えて #InstanceTicker が作られた経緯がある。
+* しかし、外観面においてはもはや原型を留めていないため、まるっきり別物である。
+** オリジナルCSS [https://odakyu.app/about/ 小田急don] (2019/02/20 現在)<br />※SU＝シングルユーザー（おひとりさまインスタンス）の略らしい。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_0.png">
+** #InstanceTicker(2019/02/20 現在)<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_1.png">
+* #InstanceTicker と名前がつく以前は、オリジナル同様 before: だった。
+** :before 時代の貴重なキャプチャー画像。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1538125245/mstdn/imgs/embed.png">
+* しかし、インスタンス「上」に存在するアカウントと表現する演出のため、after: へと変更した。
+* 両者は before: と after: で、それぞれ棲み分けをしているため、上書きされることなく兼用も可能となっている。 
+** 兼用した結果。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550655988/it/ref/ref_2.png">
 
 ----
 
-
-== 廃止 - abolition (あぼーん) ==
-* abolition って「あぼーん」の語源だったりしないの？
+== 廃止 - abolition (あぼ～ん) ==
+* abolition って「あぼ～ん」の真の語源だったりしないの<ref>「あぼ～ん」の元ネタは漫画「行け! 稲中卓球部」の大砲の擬音。このソースはラジ＠「うるサイゾー2ちゃんねる」(2001年配信)ひろゆきの発言によって明かされたもの。「1つの骨になる(a Born)」は2ちゃんねる用語を解説した個人サイト等が、スレの書き込みを参考に記載し修正されないまま浸透したデマ。</ref>？
 
 === 2018年デザインアイコン(廃止) ===
 * ライセンス的に微妙だったので廃止されました<ref>ここに載せるのもやばい。</ref>。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1539108814/it/gnus.png"> - [https://gnu.io/social/ GNU Social]<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1539015763/it/mstdn.png"> - [https://joinmastodon.org/ Mastodon]<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1539106660/it/plrm.png"> - [https://pleroma.social/ Pleroma]<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1539084936/it/msky.png"> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550645507/it/msky2.png"> - [https://joinmisskey.github.io/ja/ Misskey]
@@ -46,5 +56,5 @@
 ----
 
 = さいごに =
-* この記事は、LICENSE 的に際どいので、「"#InstanceTicker wiki" (C) 2019 weepjp CC BY 4.0」ではないかも。
+* この記事内にある画像については、LICENSE 的に際どいので、「"#InstanceTicker wiki" (C) 2019 weepjp CC BY 4.0」ではないかも知れないことに注意せよ。
 ----
