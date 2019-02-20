@@ -34,9 +34,15 @@
 - - - 9 == ![アイコン](https://wee.jp/2/9.png) - [NextCloud](https://nextcloud.com/)
 - - - 10 == ![アイコン](https://wee.jp/2/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
 - - - 11 == ![アイコン](https://wee.jp/2/11.png) - [Osada](https://zotlabs.com/osada/)
-- - - 12 == Diaspora? だか Friendica? の予定???
-- - - 13 == けつばん
-- - - 14 == ィ゛ゃゾ A
+- - - 12 == ![アイコン](https://wee.jp/2/12.png) - [friendi.ca](https://friendi.ca/)
+- - - 13 == 
+- - - 14 == 
+- - - 15 == 
+- - - 16 == 
+- - - 17 == 
+- - - 18 == 
+- - - 19 == 
+- - - 20 == 
 
 ### [1] インスタンス名（またはドメイン）
 - ティッカーに表示される名称です。
