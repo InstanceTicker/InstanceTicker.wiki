@@ -5,7 +5,7 @@
 
 ## 代替アイコンについて。
 
-![アイコン](https://res.cloudinary.com/weep/image/upload/v1548345156/img/i.png)
+![アイコン](https://wee.jp/2/0.png)![アイコン](https://wee.jp/2/1.png)![アイコン](https://wee.jp/2/2.png)![アイコン](https://wee.jp/2/3.png)![アイコン](https://wee.jp/2/4.png)![アイコン](https://wee.jp/2/5.png)![アイコン](https://wee.jp/2/6.png)![アイコン](https://wee.jp/2/7.png)![アイコン](https://wee.jp/2/8.png)![アイコン](https://wee.jp/2/9.png)![アイコン](https://wee.jp/2/10.png)![アイコン](https://wee.jp/2/11.png)![アイコン](https://wee.jp/2/12.png)
 
 - 著作権・ライセンス的に明確に問題なさげな「代替アイコン」をコチラで独自にアイコンを作成しました。
 - ぱっと見、分かりづらいですが、これも味だと思って下さい。
@@ -25,6 +25,7 @@
 - ![アイコン](https://wee.jp/2/9.png) - NineCloud - [NextCloud](https://nextcloud.com/)
 - ![アイコン](https://wee.jp/2/10.png) - Housezilla - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
 - ![アイコン](https://wee.jp/2/11.png) - Ship's wheel? - [Osada](https://zotlabs.com/osada/)
+- ![アイコン](https://wee.jp/2/12.png) - Key? - [friendi.ca](https://friendi.ca/)
 
 ## 代替アイコンのライセンス
 
