@@ -21,13 +21,13 @@
 === 小田急don とのちがい===
 * そもそも、 [https://odakyu.app/about/ 小田急don] の CustomCSS を書き換えて #InstanceTicker が作られた経緯がある。
 * しかし、外観面においてはもはや原型を留めていないため、まるっきり別物である。
-** オリジナルCSS [https://odakyu.app/about/ 小田急don] (2019/02/20 現在)<br />※SU＝シングルユーザー（おひとりさまインスタンス）の略らしい。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_0.png">
-** #InstanceTicker(2019/02/20 現在)<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_1.png">
+** オリジナルCSS [https://odakyu.app/about/ 小田急don] (2018年10月 当時)<br />※SU＝シングルユーザー（おひとりさまインスタンス）の略らしい。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_0.png">
+** #InstanceTicker(2019年02月20日 現在)<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_1.png">
 * #InstanceTicker と名前がつく以前は、オリジナル同様 before: だった。
-** :before 時代の貴重なキャプチャー画像。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1538125245/mstdn/imgs/embed.png">
+** :before 時代の貴重なキャプチャー画像。(2018年10月 当時)<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1538125245/mstdn/imgs/embed.png">
 * しかし、「インスタンス"上"に存在するアカウントである」と表現する演出のため、after: へと変更した。
 * 両者は before: と after: で、それぞれ棲み分けをしているため、上書きされることなく兼用も可能となっている。 
-** 兼用した結果。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550655988/it/ref/ref_2.png">
+** 兼用した結果 (2019年02月20日 現在)。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550655988/it/ref/ref_2.png">
 
 
 ----
