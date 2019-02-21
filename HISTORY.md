@@ -15,11 +15,8 @@
 - -  表示名・アイコン・色設定をクリアし、代替アイコンに差し替え（利便性のため「2019年デザイン」と称す）。
 - 2019年01月18日
 - -  作業が進まず弱音を吐く。
-
-![InstanceTicker Type 比較画像](https://res.cloudinary.com/weep/image/upload/v1548684732/img/it01.png)
-
 - 2019年01月21日
-- -  **Type-0(代替アイコン表示) / Type-1(Favicon表示)** 仕様「表示 Type」を決定する。
+- -  **Type-0(代替アイコン表示) / Type-1(Favicon表示)** 仕様「表示 Type」を決定する。<br>![InstanceTicker Type 比較画像](https://res.cloudinary.com/weep/image/upload/v1548684732/img/it01.png)
 - 2019年01月24日
 - -  Favicon キャッシュ機能が正常に動くようになり公開し、PHP構成もいろいろと複雑化したことと、状況をまとめるために、 InstanceTicker Wiki (GitHub Wiki上) を開設し、解説ページをすべてそこに移転。
 - 2019年01月27日
@@ -30,4 +27,5 @@
 - - Misskey に対応した「InstanceTickerDX.user.js」を配布開始[12]。
 - 2019年02月03日
 - - 「InstanceTickerDX.user.js」に Pleroma を仮対応させる（複数の問題があるため仮対応である）。
-
+- 2019年02月17日
+- - 関連商品ステッカー、 #InstanceTickerSTICKER1 と #InstanceTickerSTICKER2 発売開始。
