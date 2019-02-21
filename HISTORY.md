@@ -27,5 +27,7 @@
 - - Misskey に対応した「InstanceTickerDX.user.js」を配布開始[12]。
 - 2019年02月03日
 - - 「InstanceTickerDX.user.js」に Pleroma を仮対応させる（複数の問題があるため仮対応である）。
+- 2019年02月09日
+- - 「InstanceTickerDX.user.js」の Pleroma 対応を中断し、「InstanceTickerFE.user.js」で Pleroma を単独させる。
 - 2019年02月17日
 - - 関連商品ステッカー、 #InstanceTickerSTICKER1 と #InstanceTickerSTICKER2 [発売開始](https://weep.booth.pm/)。
