@@ -19,7 +19,7 @@
 
 == バージョンちがい - Version Reference ==
 === 小田急don とのちがい===
-* そもそも、 [https://odakyu.app/about/ 小田急don] の CustomCSS を書き換えて #InstanceTicker が作られた経緯がある。
+* そもそも、 [https://odakyu.app/about/ 小田急don] の CustomCSS を書き換えて #InstanceTicker が作られた経緯がある。<br />きっかけになったのトゥート<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550789097/it/ref/odakyu.png"><br><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550789351/it/ref/20180929.png">
 * しかし、外観面においてはもはや原型を留めていないため、まるっきり別物である。
 ** オリジナルCSS [https://odakyu.app/about/ 小田急don] (2018年10月 当時)<br />※SU＝シングルユーザー（おひとりさまインスタンス）の略らしい。<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_0.png">
 ** #InstanceTicker(2019年02月20日 現在)<br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550654895/it/ref/ref_1.png">
@@ -31,8 +31,18 @@
 
 
 ----
-* <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550607668/it/cactusss.png"> '''To do :'''
-:::: '''歴代のバージョンのキャプチャーの用意。'''
+
+== 歴代バージョン==
+<img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550607668/it/cactusss.png"> '''To do : 歴代のバージョンのキャプチャーの用意。(画像がいろいろとやばい)'''
+
+* 2018年10月04日当時<br><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550787015/it/ref/20181004.png">
+* 2018年10月08日当時<br><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550787568/it/ref/20181008.png">
+* 2018年10月08日当時<br><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550787938/it/ref/20181010.png">
+* 2018年10月08日当時<br><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550788074/it/ref/20181013.png">
+* 2018年10月26日当時<br><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550788906/it/ref/20181026.png">
+
+
+
 ----
 
 == 廃止 - abolition (あぼ～ん) ==
@@ -50,11 +60,11 @@
 * トゥートボタン直下にバージョンとライセンス情報を載せていたが、MIT LICENSE であるなら表示する義務はないだろうと言うことで廃止となった。
 * 現在はアイコンと外観としては、CC BY 4.0 だが、#InstanceTicker 利用目的であれば[[LICENSE|表示義務]]がないため表示していない。
 * 将来的には、バージョンだけでも表示させようか悩んでいる昨今。
-** 当初のもの(初公開当時) <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1539535079/it/it.png"> → <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550780737/it/2019-02-22T052501.042.png"><br />　
+** 当初のもの(初公開当時) <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1539535079/it/it.png"><br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550780737/it/2019-02-22T052501.042.png"><br />　
 ** CC BY-NC-ND 時代 <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550605187/it/it2.png"><br />　
-** CC BY-NC-ND 時代2 <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550605187/it/it3.png"><br />　
+** CC BY-NC-ND 時代2 <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550605187/it/it3.png"><br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550788460/it/20181021_.png"><br />　
 ** CC BY-NC-ND 時代3 <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550605187/it/it4.png"><br />　
-** MIT LICENSE に変更。 <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550604628/it/it5.png"> → <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550604628/it/itl.png"><br />　
+** MIT LICENSE に変更。 <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550604628/it/it5.png"><br /><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550604628/it/itl.png"><br />　
 ** ライセンス表示の廃止手前の状態。 <br /> <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550604812/it/it6.png"><br />　
 
 
