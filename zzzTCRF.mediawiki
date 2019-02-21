@@ -32,7 +32,7 @@
 
 ----
 
-== 歴代バージョン==
+===歴代バージョン===
 <img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550607668/it/cactusss.png"> '''To do : 歴代のバージョンのキャプチャーの用意。(画像がいろいろとやばい)'''
 
 * 2018年10月04日当時<br><img title="画像" alt="画像" src="https://res.cloudinary.com/weep/image/upload/v1550787015/it/ref/20181004.png">
