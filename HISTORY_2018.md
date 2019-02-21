@@ -4,15 +4,11 @@
 ***
 ## 沿革
 
-![2018年デザイン](https://res.cloudinary.com/weep/image/upload/c_scale,w_240/v1548881185/img/it2018.jpg)
-
 - 2018年09月27日
-- -  小田急donの[カスタムCSS](https://odakyu.app/@ars42525/100639281339598254)を見た weep が、それを参考に改造していったことが発端。
-
-![](https://res.cloudinary.com/weep/image/upload/v1548881842/img/sususu.png)
+- -  小田急donの[カスタムCSS](https://odakyu.app/@ars42525/100639281339598254)を見た weep が、それを参考に改造していったことが発端。<br>![オリジナルCSS](https://camo.githubusercontent.com/bf1014a71600bce64839eb79318306af0d226c27/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f776565702f696d6167652f75706c6f61642f76313535303635343839352f69742f7265662f7265665f302e706e67)<br>**画像はオリジナルCSS（小田急don）。**
 
 - 2018年10月02日
-- -  作業フォルダには「インスタンススステッカー」が仮称。
+- -  作業フォルダには「インスタンススステッカー」が仮称。<br>![](https://res.cloudinary.com/weep/image/upload/v1548881842/img/sususu.png)<br>**画像は作業フォルダ。**
 
 - 2018年10月05日
 - -  #InstanceTickerに名称変更。「ステッカー」だと座りが悪いということで、響きが近い「ティッカー」とされた。
@@ -24,16 +20,16 @@
 - -  CDNサーバーが、Firebase Hostingからウェブアクセラレータへ変更。
 
 - 2018年10月21日
-- -  禁止であったブラウザ拡張機能用途が全面的に許可、開放された。
+- -  禁止であったブラウザ拡張機能用途が全面的に許可、開放された。<br>![2018年デザイン](https://res.cloudinary.com/weep/image/upload/c_scale,w_240/v1548881185/img/it2018.jpg)<br>**画像は当時のデザイン。**
 
 - 2018年10月25日
 - -  ブラウザ拡張機能用スクリプト「Greasy Fork Version」が公開 (のちに GitHub に一本化)。
 
 - 2018年11月05日
-- -  Mastodon 2.6.x以降における「Content-Security-Policy」導入につき、外部鯖のCSS読み込みに難儀の意見が殺到したため、[コピペ用の発行ページ](https://wee.jp/css/html)。
+- -  Mastodon 2.6.x以降における「Content-Security-Policy」導入につき、外部鯖のCSS読み込みに難儀の意見が殺到したため、[コピペ用の発行ページ](https://wee.jp/css/html) を公開。
 
 - 2018年11月08日
-- -  小田急donとの協議により、GitHub で公開するとともに、「MITライセンス」に変更。
+- -  小田急donとの協議により、GitHub で公開するとともに、「MITライセンス」に変更。<br>![画像](https://camo.githubusercontent.com/34490733c069ae88fbdcb090fd48a3f1798b450d/68747470733a2f2f7265732e636c6f7564696e6172792e636f6d2f776565702f696d6167652f75706c6f61642f76313535303630343632382f69742f69746c2e706e67)<br>**画像は当時表示されていたライセンス表示（のちに表示廃止）**
 
 - 2018年11月18日
 - -  450箇所以上のインスタンス名の表示に対応。
