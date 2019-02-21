@@ -28,4 +28,4 @@
 - 2019年02月03日
 - - 「InstanceTickerDX.user.js」に Pleroma を仮対応させる（複数の問題があるため仮対応である）。
 - 2019年02月17日
-- - 関連商品ステッカー、 #InstanceTickerSTICKER1 と #InstanceTickerSTICKER2 発売開始。
+- - 関連商品ステッカー、 #InstanceTickerSTICKER1 と #InstanceTickerSTICKER2 [発売開始](https://weep.booth.pm/)。
