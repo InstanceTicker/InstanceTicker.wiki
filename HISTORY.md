@@ -32,6 +32,6 @@
 - **2019年02月17日**
 - - 関連商品ステッカー、 #InstanceTickerSTICKER1 と #InstanceTickerSTICKER2 [発売開始](https://weep.booth.pm/)。
 - **2019年02月28日**
-- - 文字数の多いインスタンス名では見切れる問題があるため、その対策として、いわゆる「MARQUEE」的なものを模索。<br>![mqee_bata_1_0](https://res.cloudinary.com/weep/image/upload/v1551511631/it/mqee_bata_1_0.gif)<br>ベータ版1-0 (目にやさしくないため廃止。)<br> <br>![mqee_bata_1_1](https://res.cloudinary.com/weep/image/upload/v1551511249/it/mqee_bata_1_1.gif)<br>ベータ版1-1 (文字が流れて見えなくなる時間が多いため廃止。速度はこれに追従。)<br> 
+- - 文字数の多いインスタンス名では見切れる問題があるため、その対策として、いわゆる「MARQUEE」的なものを模索。<br>![mqee_bata_1_0](https://res.cloudinary.com/weep/image/upload/v1551511631/it/mqee_bata_1_0.gif)<br>ベータ版1-0 (目にやさしくないため廃止。)<br> <br>![mqee_bata_1_1](https://res.cloudinary.com/weep/image/upload/v1551511249/it/mqee_bata_1_1.gif)<br>ベータ版1-1 (文字が流れて見えなくなる時間が多いため廃止。)<br> 
 - **2019年03月01日**
 - - 18文字以上のインスタンス名を対象に「ちょい MARQUEE」 （コードネーム：mqee）を導入開始。<br>![mqee_bate_2_3](https://res.cloudinary.com/weep/image/upload/v1551513904/it/mqee_bata_2_3.gif)<br>ベータ2-3「目にやさしい案3」(現在これを実装。)
