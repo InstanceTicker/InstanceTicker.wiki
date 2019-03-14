@@ -14,7 +14,7 @@ Copyright ©2018-2019 weepjp https://github.com/weepjp
 ORIGINAL CSS Copyright ©2018 kyori19 https://github.com/kyori19
 Released under the MIT license https://opensource.org/licenses/MIT
 ```
-- 画像ファイル（ロゴ・アイコン）は対象外で、後述参照を下さい。
+- 画像ファイル（ロゴ・アイコン）は対象外で、後述を参照してください。
 
 ***
 ## 画像と外観デザインに関する使用ライセンス
