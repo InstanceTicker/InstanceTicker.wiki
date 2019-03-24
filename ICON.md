@@ -29,7 +29,7 @@
 
 ## 代替アイコンのライセンス
 
-[LICENSE] を参照。
+[LICENSE](LICENSE) を参照下さい。
 
 ***
 ## Type
