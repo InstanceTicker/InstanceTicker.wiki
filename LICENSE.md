@@ -34,10 +34,10 @@ Released under the MIT license https://opensource.org/licenses/MIT
 #InstanceTicker Appearance Design by ©2019 https://fedpla.net/ CC BY 4.0
 ```
 - 「x次創作作品」は「x次創作者」に著作権が原則プラスされます。
-- - 例：二次創作イラストの場合は、 _**(C) https://fedpla.net/ CC BY 4.0 + ill. by 二次創作者**_
-- - 例：三次創作イラストの場合は、 _**(C) https://fedpla.net/ CC BY 4.0 + 二次創作者 + ill. by 三次創作者**_
+- - 例：二次創作イラストの場合は、 ```(C) https://fedpla.net/ CC BY 4.0 + ill. by 二次創作者```
+- - 例：三次創作イラストの場合は、 ```(C) https://fedpla.net/ CC BY 4.0 + 二次創作者 + ill. by 三次創作者```
 - - - Ill って、本来やべースラングの英単語ですが、ボカロ界隈の著作権表記で割りと見かけますのであやかりましょう。
-- - 例：3Dモデルの場合は、_**(C) https://fedpla.net/ CC BY 4.0 + 3D Medel by 二次創作者**_
+- - 例：3Dモデルの場合は、```(C) https://fedpla.net/ CC BY 4.0 + 3D Medel by 二次創作者```
 - 動画の場合は、該当する箇所が表示中にクレジットか、動画の最後にクレジット(Nintendo Direct 方式)かは、どちらでも良いです。 
 - CCライセンスさえ守って下されば、こちら(著作者)では原則関知しませんが、x次創作者自身や閲覧者の一部が不快になり傷つくことによってトラブルや紛争が発生しかねませんので、それを避ける目的として、初音ミク等でお馴染みの「[ピアプロ・キャラクター・ライセンス（PCL）](https://piapro.jp/license/pcl/summary)」の要約を参考にして、うまい感じに x次創作を行って下さい。初音ミクに関しては「白いクスリ騒動」が過去にあったので、紛争が起きるといろいろと面倒なことになります。詳しくはググって下さい。
 - - x次創作者同士のトラブルは「当事者同士」で解決して下さい。
