@@ -29,8 +29,7 @@
 - 作者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしい。
 
 # キャラクターのライセンス
-- 著作権表記は以下の通りですが、詳細は [ライセンス](LICENSE) を 参照して下さい。
-- "#InstanceTicker Myon" (C) weepjp [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
+- [LICENSE](LICENSE) を参照下さい。
 
 # 由来
 - #InstanceTicker [API](API_TSV) で、「Misskey」は、オフセット「4」として登録されてるため「よん」の響きから。
