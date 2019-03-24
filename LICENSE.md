@@ -73,7 +73,7 @@ Q:問題ありませんが、誹謗中傷を目的としたアカウントや愚
 ## #InstanceTicker [Wiki](/weepjp/InstanceTicker/wiki)
 - 当 Wiki に書かれてる文書は、以下のライセンスです。
 ```text
-#InstanceTicker wiki ©2019 weepjp CC BY 4.0
+#InstanceTicker wiki ©2019 https://fedpla.net/ CC BY 4.0
 ```
 
 ***
