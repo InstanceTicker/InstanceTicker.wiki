@@ -22,19 +22,19 @@
 - 分散SNSの種類(ソフトウェア)を数値で分類しています。
 - 予告なく、種類は追加されます。
 - - 種類の数値一覧
-- - - 0 == ![アイコン](https://wee.jp/2/0.png) - [GNU Social](https://gnu.io/social/)
-- - - 1 == ![アイコン](https://wee.jp/2/1.png) - [Mastodon](https://joinmastodon.org/) (Japan)
-- - - 2 == ![アイコン](https://wee.jp/2/2.png) - [Mastodon](https://joinmastodon.org/) (Global)
-- - - 3 == ![アイコン](https://wee.jp/2/3.png) - [Pleroma](https://pleroma.social/)
-- - - 4 == ![アイコン](https://wee.jp/2/4.png) - [Misskey](https://joinmisskey.github.io/ja/)
-- - - 5 == ![アイコン](https://wee.jp/2/5.png) - [PeerTube](https://joinpeertube.org/)
-- - - 6 == ![アイコン](https://wee.jp/2/6.png) - [Juick](https://juick.com/)
-- - - 7 == ![アイコン](https://wee.jp/2/7.png) - [Write Freely](https://writefreely.org/)
-- - - 8 == ![アイコン](https://wee.jp/2/8.png) - [Pixelfed](https://pixelfed.org/)
-- - - 9 == ![アイコン](https://wee.jp/2/9.png) - [NextCloud](https://nextcloud.com/)
-- - - 10 == ![アイコン](https://wee.jp/2/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
-- - - 11 == ![アイコン](https://wee.jp/2/11.png) - [Osada](https://zotlabs.com/osada/)
-- - - 12 == ![アイコン](https://wee.jp/2/12.png) - [friendi.ca](https://friendi.ca/)
+- - - 0 == [GNU Social](https://gnu.io/social/)
+- - - 1 == [Mastodon](https://joinmastodon.org/) (Japan)
+- - - 2 == [Mastodon](https://joinmastodon.org/) (Global)
+- - - 3 == [Pleroma](https://pleroma.social/)
+- - - 4 == [Misskey](https://joinmisskey.github.io/ja/)
+- - - 5 == [PeerTube](https://joinpeertube.org/)
+- - - 6 == [Juick](https://juick.com/)
+- - - 7 == [Write Freely](https://writefreely.org/)
+- - - 8 == [Pixelfed](https://pixelfed.org/)
+- - - 9 == [NextCloud](https://nextcloud.com/)
+- - - 10 == [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
+- - - 11 == [Osada](https://zotlabs.com/osada/)
+- - - 12 == [friendi.ca](https://friendi.ca/)
 - - - 13 == [WordPress](https://wordpress.org/plugins/activitypub/)
 - - - 14 == 
 - - - 15 == 
@@ -43,6 +43,8 @@
 - - - 18 == 
 - - - 19 == 
 - - - 20 == 
+
+アイコンについては、[代替アイコン](ICON) を参照して下さい。
 
 ### [1] インスタンス名（またはドメイン）
 - ティッカーに表示される名称です。
