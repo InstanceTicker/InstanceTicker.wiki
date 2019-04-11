@@ -24,7 +24,7 @@
 - - PHP版:
 - - - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
 - - - [Type-1 (インストール)
-](https://wee.jp/userjs/0.user.js) （Misskey対応）
+](https://wee.jp/userjs/1.user.js) （Misskey対応）
 - の**いずれか1つを選び、アクセスすると「ユーザースクリプト」のインストール画面になるはずなので、インストールボタン押下。
 - **※ 表示違いの詳細は [DX](CSS_Matcha_DX) と [Type-0](Type0) と [Type-1](Type1) を、参照されたい。**
 
