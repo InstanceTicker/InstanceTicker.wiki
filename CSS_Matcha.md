@@ -14,21 +14,22 @@
 - - Safari: [Tampermonkey](http://tampermonkey.net/?browser=safari)
 - - Microsoft Edge: [Tampermonkey](https://www.microsoft.com/store/p/tampermonkey/9nblggh5162s)
 - - Opera: [Tampermonkey](https://addons.opera.com/extensions/details/tampermonkey-beta/)
-- 拡張機能(アドオン)の 
-[Tampermonkey](https://tampermonkey.net/) をブラウザに入れることができたら・・・
-- - GitHub版: 
+
+- ブラウザの拡張機能(アドオン)に 
+[Tampermonkey](https://tampermonkey.net/) を、入れることができたら・・・
+- - PHP版(リアルタイムに更新されます):
+- - - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
+- - - [Type-1 (インストール)
+](https://wee.jp/userjs/1.user.js) （Misskey対応）
+- - GitHub版(あまり更新されず古いです): 
 - - - [Type-0 (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js)
 - - - [Type-1 (インストール)
 ](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker1.user.js)
 - - - [DX (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTickerDX.user.js)（Misskey対応版 Type-1）
-- - PHP版:
-- - - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
-- - - [Type-1 (インストール)
-](https://wee.jp/userjs/1.user.js) （Misskey対応）
-- の**いずれか1つを選び**、アクセスすると「ユーザースクリプト」のインストール画面になるはずなので、インストールボタン押下。
+- の**いずれか1つを選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
 - **※ 表示違いの詳細は [DX](CSS_Matcha_DX) と [Type-0](Type0) と [Type-1](Type1) を、参照されたい。**
 
-## もしも、お使いのインスタンスに対応していない場合
+## もしも、お使いのインスタンスの反映されなかったら・・・
 - 各自で [Tampermonkey](https://tampermonkey.net/) の編集画面で
 ```javascript
 // @match        https://example.com/*
@@ -42,6 +43,7 @@
 // @match        https://*.example.net/*
 ```
 - と、言う感じにお使いのインスタンスに合わせた設定をして下さい。
+- もしくは、[表示エントリー](ENTRY)して下さい。
 
 ## 利点と欠点
 - ブラウザの拡張ありきなので、互換性はマチマチかも知れません。
