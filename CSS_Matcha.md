@@ -14,7 +14,8 @@
 - - Safari: [Tampermonkey](http://tampermonkey.net/?browser=safari)
 - - Microsoft Edge: [Tampermonkey](https://www.microsoft.com/store/p/tampermonkey/9nblggh5162s)
 - - Opera: [Tampermonkey](https://addons.opera.com/extensions/details/tampermonkey-beta/)
-- [Tampermonkey](https://tampermonkey.net/) をブラウザ入れたら
+- 拡張機能(アドオン)の 
+[Tampermonkey](https://tampermonkey.net/) をブラウザに入れることができたら・・・
 - - GitHub版: 
 - - - [Type-0 (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js)
 - - - [Type-1 (インストール)
