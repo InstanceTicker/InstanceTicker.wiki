@@ -21,9 +21,9 @@
 - - [サイトテーマ追加](CSS_Tiramisu)
 ***
 
-- <s>[ユーザースクリプト](CSS_Matcha)</s>
-- - <s>[Mastodon, Misskey](CSS_Matcha_DX)</s>
-- - <s>[Pleroma](CSS_Matcha_FE)</s>
+- <s>ユーザースクリプト</s>
+- - <s>Mastodon, Misskey</s>
+- - <s>Pleroma</s>
 - [新ユーザースクリプト](CSS_Matcha_Mix)
 ***
 
