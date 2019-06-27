@@ -1,13 +1,8 @@
-# ユーザースクリプト（user.js）な「抹茶味」
-
-***
-## 種類
-- 当記事 - Mastodon のみ対応
-- [DXユーザースクリプト](CSS_Matcha_DX) - Mastodon, Misskey 対応版。
-- [FEユーザースクリプト](CSS_Matcha_FE) - Pleroma 対応版。
+# ユーザースクリプト（user.js）な「抹茶ミックス味」
+- 抹茶味からの抹茶ミックス味。
 ***
 
-## 手順
+## 導入手順
 - [Tampermonkey](https://tampermonkey.net/) 推奨です。
 - - Chrome, Chromium, Vivaldi: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 - - Firefox: [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/)
@@ -17,45 +12,42 @@
 
 - ブラウザの拡張機能(アドオン)に 
 [Tampermonkey](https://tampermonkey.net/) を、入れることができたら・・・
-- - PHP版(リアルタイムに更新されます):
-- - - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
-- - - [Type-1 (インストール)
-](https://wee.jp/userjs/1.user.js) （Misskey対応）
-- - GitHub版(あまり更新されず古いです): 
-- - - [Type-0 (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker.user.js)
-- - - [Type-1 (インストール)
-](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTicker1.user.js)
-- - - [DX (インストール)](https://github.com/weepjp/InstanceTicker/raw/master/InstanceTickerDX.user.js)（Misskey対応版 Type-1）
+- - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
+- - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)（Misskey対応）
+
 - の**いずれか1つを選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
-- **※ 表示違いの詳細は [DX](CSS_Matcha_DX) と [Type-0](Type0) と [Type-1](Type1) を、参照されたい。**
+- **※ 表示違いの詳細は [Type-0](Type0) と [Type-1](Type1) を、参照されたい。**
 
 ## もしも、お使いのインスタンスにユーザースクリプト反映されなかったら・・・
-- 各自で [Tampermonkey](https://tampermonkey.net/) の編集画面で
+- 各自で [Tampermonkey](https://tampermonkey.net/) のダッシュボードから
 ```javascript
 // @match        https://example.com/*
 ```
 - とか
 ```javascript
-// @match        https://mstdn.example.net/*
+// @match        https://mstdn.example.com/*
 ```
 - とか
 ```javascript
-// @match        https://*.example.net/*
+// @match        https://*.example.com/*
 ```
 - と、言う感じにお使いのインスタンスに合わせた設定が手動でできるのですが、面倒だったり #InstanceTicker 上で共有させたい場合は、鯖缶問わずに[表示エントリー](ENTRY)して下さい。
 
 ## 利点と欠点
 - ブラウザの拡張ありきなので、互換性はマチマチかも知れません。お使いの機種環境ではうまく表示しない場合もあります。
-- スマホブラウザ非推奨です（[Ohajiki](http://ohajiki.ios-web.com/) ではうまく動かせませんでした）。
-- - スマホブラウザ用途を想定する場合は、[ゴマ味](CSS_Goma) [バニラ味](CSS_Vanilla) [ティラミス味](CSS_Tiramisu) のいずれかの導入が必須です。
-- インスタンスごとの独自設定や仕様によって、うまく表示しない場合もあります。
-- - 例：[アスタルテ](https://kirishima.cloud/about) では、チラリズムを感じさせる表示になることを既に確認しています。
+- スマホブラウザ非推奨です。というか表示させる解決法募集中。。。
+- - Android版「Dolphin Browser」向け Tampermonkey では、おそらくCSP的な理由でうまく反映しませんでした。
+- - iOS アプリ [Ohajiki](http://ohajiki.ios-web.com/) では、おそらくCSP的な理由でうまく反映しませんでした。
+- スマホブラウザ用途を想定する場合は、[ゴマ味](CSS_Goma) [バニラ味](CSS_Vanilla) [ティラミス味](CSS_Tiramisu) のいずれかの導入が必須ということです。
+- サーバーによっての独自設定やデザインの仕様によって、うまく表示しない場合もあります。鯖缶さんに使えるように交渉してみて下さい。
 
 ***
 
 # 味の由来
-- `@match` から、Matcha にした。
-- それ以外、特に抹茶要素はない。
+- `@match` から、抹茶。 
+- さらに、[バニラ味](CSS_Vanilla)のPHPをいじったものを使用しているため、バニラ＋抹茶で、抹茶ミックス味とした。
+- それ以外、特に抹茶やバニラ要素はない。
+- 最後に余談だが、「抹茶ミックス」は、weep が個人的に最も好きなソフトクリームの味である。
 
 ***
 
