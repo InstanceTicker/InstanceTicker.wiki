@@ -9,9 +9,7 @@
 
 ***
 
-- [ユーザースクリプト](CSS_Matcha)
-- - [DXユーザースクリプト](CSS_Matcha_DX) - Mastodon, Misskey 対応版
-- - [FEユーザースクリプト](CSS_Matcha_FE) - Pleroma 対応版。
+- [新ユーザースクリプト](CSS_Matcha_Mix)
 
 ***
 
