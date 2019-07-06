@@ -41,6 +41,6 @@
 - - [抹茶ミックス味](CSS_Matcha_Mix) を注力すべく、GitHub上にある[抹茶味](CSS_Matcha) の廃止(7月)と削除(8月)を決定。
 - **2019年07月05日**
 - - [抹茶味](CSS_Matcha) の廃止。
-- - ![versionview1](https://si.pmpm.pw/multimedia/media_attachments/files/000/432/848/original/645bb72a5527be69.png)<br>バージョン情報表示の復活(トゥートボタン下部)。
+- - バージョン情報表示の復活(トゥートボタン下部)。<br>![versionview1](https://camo.githubusercontent.com/6a30c94dadfd417e5dc9b8e7c886ab7bef984563/68747470733a2f2f73692e706d706d2e70772f6d756c74696d656469612f6d656469615f6174746163686d656e74732f66696c65732f3030302f3433322f3834382f6f726967696e616c2f363435626237326135353237626536392e706e67)
 - **2019年07月05日**
-- - ![versionview2](https://si.pmpm.pw/multimedia/media_attachments/files/000/434/697/original/9b30375d5481a1ca.png)<br>バージョン情報表示をスタート画面下部に変更。
+- - バージョン情報表示をスタート画面下部に変更。<br>![versionview2](https://camo.githubusercontent.com/d8b584e5b26f21e21741e8430e2b2053426f945d/68747470733a2f2f73692e706d706d2e70772f6d756c74696d656469612f6d656469615f6174746163686d656e74732f66696c65732f3030302f3433342f3639372f6f726967696e616c2f396233303337356435343831613163612e706e67)
