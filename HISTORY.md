@@ -41,3 +41,6 @@
 - - [抹茶ミックス味](CSS_Matcha_Mix) を注力すべく、GitHub上にある[抹茶味](CSS_Matcha) の廃止(7月)と削除(8月)を決定。
 - **2019年07月05日**
 - - [抹茶味](CSS_Matcha) の廃止。
+- - ![versionview1](https://si.pmpm.pw/multimedia/media_attachments/files/000/432/848/original/645bb72a5527be69.png)<br>バージョン情報表示の復活(トゥートボタン下部)。
+- **2019年07月05日**
+- - ![versionview2](https://si.pmpm.pw/multimedia/media_attachments/files/000/434/697/original/9b30375d5481a1ca.png)<br>バージョン情報表示をスタート画面下部に変更。
