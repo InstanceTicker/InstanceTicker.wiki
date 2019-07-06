@@ -30,7 +30,7 @@
 - **2019年02月09日**
 - - 「InstanceTickerDX.user.js」の Pleroma 対応を中断し、「InstanceTickerFE.user.js」で Pleroma を単独させる。
 - **2019年02月17日**
-- - 関連商品ステッカー、 #InstanceTickerSTICKER1 と #InstanceTickerSTICKER2 [発売開始](https://weep.booth.pm/)。
+- - 関連商品ステッカー、 #InstanceTickerSTICKER1 と #InstanceTickerSTICKER2 [発売開始](https://weep.booth.pm/)（のちに発売中止）。
 - **2019年02月28日**
 - - 文字数の多いインスタンス名では見切れる問題があるため、その対策として、いわゆる「MARQUEE」的なものを模索。
 - **2019年03月01日**
