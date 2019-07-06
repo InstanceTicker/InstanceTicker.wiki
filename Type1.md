@@ -22,7 +22,7 @@
 - [ここにアクセス](https://wee.jp/css/html/1)して、「CSS」を発行し、コピペして下さい。
 
 ### [抹茶ミックス味](CSS_Matcha_Mix) - .user.js
-
+- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://wee.jp/userjs/1.user.js)し、インストールボタンを押下。
 
 ***
 
