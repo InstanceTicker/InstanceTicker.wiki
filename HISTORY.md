@@ -24,7 +24,7 @@
 - **2019年01月29日**
 - - 「TSV(API)」、「user.js」も、「表示 Type」の機能の追加し仕様変更完了。
 - **2019年02月02日**
-- - Misskey に対応した「InstanceTickerDX.user.js」を配布開始[12]。
+- - Misskey に対応した「InstanceTickerDX.user.js」を配布開始。
 - **2019年02月03日**
 - - 「InstanceTickerDX.user.js」に Pleroma を仮対応させる（複数の問題があるため仮対応である）。
 - **2019年02月09日**
@@ -35,3 +35,9 @@
 - - 文字数の多いインスタンス名では見切れる問題があるため、その対策として、いわゆる「MARQUEE」的なものを模索。
 - **2019年03月01日**
 - - 18文字以上のインスタンス名を対象に「ちょい MARQUEE」 （コードネーム：mqee）を導入開始。<br>![mqee_bate_2_3](https://res.cloudinary.com/weep/image/upload/v1551513904/it/mqee_bata_2_3.gif)<br>ベータ2-3「目にやさしい案3」(現在これを実装。)
+- **2019年04月10日**
+- - ユーザースクリプトをPHPで出力させた [抹茶ミックス味]{CSS_Matcha_Mix) を個人的に新設。
+- **2019年06月27日**
+- - [抹茶ミックス味]{CSS_Matcha_Mix) を注力すべく、GitHub上にある[抹茶味]{CSS_Matcha) の廃止(7月)と削除(8月)を決定。
+- **2019年07月05日**
+- - [抹茶味]{CSS_Matcha) の廃止。
