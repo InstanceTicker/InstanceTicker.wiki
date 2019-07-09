@@ -1,6 +1,8 @@
 ***
 - [TOP](Home)
 
+- - [お問い合わせ](Contact_Me)
+
 - - [更新履歴](HISTORY)
 
 - - [LICENSE](LICENSE)
