@@ -4,7 +4,7 @@
 
 ## お問い合わせ先リスト
 - 以下の通りです。
-- - Mastodon: <a target="_blank" rel="me" href="https://mastodon.social/@weepjp">@weepjp@mastodon.social</a> (お気軽に)
-- - Discord: [鯖缶工場内の #InstanceTicker テキストチャット](https://discord.gg/tCgghdP) (アプリ開発さん向け)
-- - Twitter: [@weepjp](https://twitter.com/weepjp) (Twitterアカウントしかない人向け)
-- - メールフォーム: [コチラ](https://weep.jp/mail) (アカウント晒したくない人向け)
+- - Mastodon: **<a target="_blank" rel="me" href="https://mastodon.social/@weepjp">@weepjp@mastodon.social</a>** (お気軽に)
+- - Discord: **[鯖缶工場内の #InstanceTicker テキストチャット](https://discord.gg/tCgghdP)** (アプリ開発さん向け)
+- - Twitter: **[@weepjp](https://twitter.com/weepjp)** (Twitterアカウントしかない人向け)
+- - メールフォーム: **[コチラ](https://weep.jp/mail)** (アカウント晒したくない人向け)
