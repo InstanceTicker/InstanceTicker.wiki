@@ -4,4 +4,4 @@
 
 ## 現在のアカウントは
 - 以下の通りです。
- <a target="_blank" rel="me" href="https://mastodon.social/@weepjp">@weepjp@mastodon.social</a> 
+- -  <a target="_blank" rel="me" href="https://mastodon.social/@weepjp">@weepjp@mastodon.social</a> 
