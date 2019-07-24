@@ -8,4 +8,3 @@
 
 この Wiki は [クリエイティブ・コモンズ 表示 4.0 国際](http://creativecommons.org/licenses/by/4.0/) ライセンスの下に[提供されて](LICENSE#instanceticker-wiki)います。
 
-<a rel="me" href="https://i--i.net/@weep">Mastodon</a>
