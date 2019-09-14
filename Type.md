@@ -9,7 +9,7 @@
 # Type の一覧
 - [Type-0](Type0) - [代替アイコン](ICON)表示（いわゆる #InstanceTicker0 ）
 - [Type-1](Type1) - [Favicon](FAVICON) 表示（いわゆる #InstanceTicker1 ）
-
+- [Type-x](Typex) - 上記2つのアニメーションの無効。
 ***
 
 - [代替アイコン](ICON)
