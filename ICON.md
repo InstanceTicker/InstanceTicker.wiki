@@ -24,11 +24,11 @@
 - ![アイコン](https://wee.jp/i/10.png) - Housezilla - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
 - ![アイコン](https://wee.jp/i/11.png) - Ship's wheel? - [Osada](https://zotlabs.com/osada/)
 - ![アイコン](https://wee.jp/i/12.png) - ? - [friendi.ca](https://friendi.ca/)
-- ![アイコン](https://wee.jp/i/13.png) - 
-- ![アイコン](https://wee.jp/i/14.png) - 
+- ![アイコン](https://wee.jp/i/13.png) - [diaspora*](https://diasporafoundation.org/)
+- ![アイコン](https://wee.jp/i/14.png) - [WordPress ActivityPub](https://ja.wordpress.org/plugins/activitypub/)
 - ![アイコン](https://wee.jp/i/15.png) - 
 - ![アイコン](https://wee.jp/i/16.png) - 
-
+- ![アイコン](https://wee.jp/i/17.png) - 
 
 ## 代替アイコンのライセンス
 
