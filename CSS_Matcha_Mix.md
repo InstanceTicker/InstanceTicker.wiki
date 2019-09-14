@@ -20,7 +20,8 @@
 - [アニメーション無効](Typex)の場合は
 - - [Type-0x (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
 - - [Type-1x (インストール)](https://wee.jp/userjs/1.user.js)（Misskey対応）
-- - - 現在 Pleroma での対応は、見送っています。
+
+- 現在 Pleroma での対応は、見送っています。
 
 - の**いずれか1つを選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
 - **※ 表示違いの詳細は [Type-0](Type0) と [Type-1](Type1) を、参照されたい。**
