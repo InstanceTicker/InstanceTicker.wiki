@@ -9,7 +9,7 @@
 - となっています。
 
 ## 導入手順
-### [ゴマ味](CSS_Goma) - CSS URL
+### CSS URL
 - [Type-0](Type0)のアニメなしは ` https://wee.jp/css/0x ` または `  https://wee.jp/css/0x.css  `
 - [Type-1](Type1)はアニメなしは ` https://wee.jp/css/1x ` または `  https://wee.jp/css/1x.css  `
 - - これ以外のURLは推奨しません。
