@@ -37,8 +37,8 @@
 ***
 
 - [代替アイコン](ICON)
-- - [Favicon](FAVICON)
-- - [アイコン変更](ENTRY_ICON)
+- [Favicon](FAVICON)
+- [アイコン変更](ENTRY_ICON)
 
 ***
 - [開発者向け(API)](API)
