@@ -15,7 +15,6 @@ ORIGINAL CSS Copyright ©2018 kyori19 https://github.com/kyori19
 Released under the MIT license https://opensource.org/licenses/MIT
 ```
 
-TSV、ユーザースクリプトに
 ## #InstanceTicker [TSV](API_TSV) and [user.js](CSS_Matcha)
 - #InstanceTicker の CSS と TSV および user.js のソースコードは以下のライセンスです。
 ```text
