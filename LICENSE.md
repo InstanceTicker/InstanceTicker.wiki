@@ -6,14 +6,24 @@
 ## 各種ライセンス
 - ライセンスは「ソースコード」「外観および画像」で別途になってます。
 
-## CSS、TSV、ユーザースクリプトに関するライセンス
-## #InstanceTicker [CSS](CSS), [TSV](API_TSV) and [user.js](CSS_Matcha)
-- #InstanceTicker の CSS と TSV および user.js のソースコードは以下のライセンスです。
+## CSSに関するライセンス
+## #InstanceTicker [CSS](CSS)
+- #InstanceTicker の CSS のソースコードは以下のライセンスです。
 ```text
 Copyright ©2018-2019 weepjp https://github.com/weepjp
 ORIGINAL CSS Copyright ©2018 kyori19 https://github.com/kyori19
 Released under the MIT license https://opensource.org/licenses/MIT
 ```
+
+TSV、ユーザースクリプトに
+## #InstanceTicker [TSV](API_TSV) and [user.js](CSS_Matcha)
+- #InstanceTicker の CSS と TSV および user.js のソースコードは以下のライセンスです。
+```text
+Copyright ©2018-2019 weepjp https://github.com/weepjp
+Released under the MIT license https://opensource.org/licenses/MIT
+```
+
+
 - 画像ファイル（ロゴ・アイコン）は対象外で、後述を参照してください。
 
 ***
