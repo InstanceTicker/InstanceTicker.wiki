@@ -16,6 +16,6 @@
 
 - [表示Type](Type)
 - - Type-0(準備中)
-- - [Type-1](Type1)
+- - Type-1(準備中)
 
 ***
