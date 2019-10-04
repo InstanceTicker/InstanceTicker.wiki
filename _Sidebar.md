@@ -33,7 +33,7 @@
 - [表示Type](Type)
 - - [Type-0](Type0) - [代替アイコン](ICON)
 - - [Type-1](Type1) - [Favicon](FAVICON)
-- - [Type-x](Typex) - アニメの無効
+- - <s>Type-x - アニメの無効</s>
 ***
 
 - [代替アイコン](ICON)
