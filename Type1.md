@@ -33,7 +33,6 @@
 ***
 
 - [Type](Type)
-- [Type-x](Typex) - アニメーションの無効。
 ***
 - [代替アイコン](ICON)
 - [Favicon](FAVICON)
