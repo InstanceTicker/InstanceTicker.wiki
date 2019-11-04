@@ -17,9 +17,9 @@
 [Tampermonkey](https://tampermonkey.net/) を、入れることができたら・・・
 - - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
 - - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)（Misskey対応）
-- [アニメーション無効](Typex)の場合は
-- - [Type-0x (インストール)](https://wee.jp/userjs/0x.user.js)（Misskey対応）
-- - [Type-1x (インストール)](https://wee.jp/userjs/1x.user.js)（Misskey対応）
+- pla バージョン（実験用）
+- - [Type-0x (インストール)](https://pla.jp/userjs/0.user.js)（Misskey対応）
+- - [Type-1x (インストール)](https://pla.jp/userjs/1.user.js)（Misskey対応）
 
 - 現在 Pleroma での対応は、見送っています。
 
