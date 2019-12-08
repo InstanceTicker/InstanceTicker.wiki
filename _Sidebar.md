@@ -21,10 +21,7 @@
 - - [外部CSSを読み込む](CSS_Goma)
 - - [CSSのコピペ使用](CSS_Vanilla)
 - - [サイトテーマ追加](CSS_Tiramisu)
-***
-
-- <s>ユーザースクリプト</s>
-- [新ユーザースクリプト](CSS_Matcha_Mix)
+- - [新ユーザースクリプト](CSS_Matcha_Mix)
 ***
 
 
