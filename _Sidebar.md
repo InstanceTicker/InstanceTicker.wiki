@@ -32,9 +32,9 @@
 
 - [表示Type](Type)
 - - [Type-0](Type0) [代替アイコン](ICON)
-- - - [Type-10](Type10) ↑の通知プラス
+- - - [Type-10](Type10) 通知
 - - [Type-1](Type1) [Favicon](FAVICON)
-- - - [Type-11](Type11) ↑の通知プラス
+- - - [Type-11](Type11) 通知
 ***
 
 - [代替アイコン](ICON)
