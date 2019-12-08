@@ -24,8 +24,6 @@
 ***
 
 - <s>ユーザースクリプト</s>
-- - <s>Mastodon, Misskey</s>
-- - <s>Pleroma</s>
 - [新ユーザースクリプト](CSS_Matcha_Mix)
 ***
 
