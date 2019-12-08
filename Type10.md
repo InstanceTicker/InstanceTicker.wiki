@@ -1,7 +1,7 @@
 # #InstanceTicker10
 # Type-10
 ***
-[Type-0](Type0) の 通知プラス版（[くらげ丼](https://kurage.cc/about) 産）
+[Type-0](Type0) の プラス通知版（[くらげ丼](https://kurage.cc/about) 産）
 ***
 
 ## 特徴
