@@ -7,8 +7,10 @@
 - [Type-0](Type0) や [Type-1](Type1) ともに、[アイコン変更](ENTRY_ICON) が優先されます。
 
 # Type の一覧
-- [Type-0](Type0) - [代替アイコン](ICON)表示（いわゆる #InstanceTicker0 ）
-- [Type-1](Type1) - [Favicon](FAVICON) 表示（いわゆる #InstanceTicker1 ）
+- [Type-0](Type0) - [代替アイコン](ICON)表示
+- - - [Type-10](Type10) [Type-0](Type0) の通知プラス版
+- [Type-1](Type1) - [Favicon](FAVICON) 表示
+- - - [Type-11](Type11) [Type-1](Type1) の通知プラス版
 ***
 
 - [代替アイコン](ICON)
