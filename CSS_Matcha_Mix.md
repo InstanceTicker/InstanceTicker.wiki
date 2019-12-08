@@ -2,8 +2,9 @@
 - [抹茶味](CSS_Matcha)からの抹茶ミックス味。
 ***
 # 概要
-- 元々は GitHub で配信されていたユーザースクリプトですが、だんだんコミットするのがだるくなってしまい、開発者的に管理が容易であるPHP仕様に移行することにしました。
-- - ※ここで言う「PHP仕様」とは、PHPがユーザースクリプトを出力させる意味を表しています。
+- user.js に対応しました。
+- 2019年12月31日 Misskey,Dolphin 対応終了します。
+- Pleroma ほかは、対応予定ありません。
 
 ## 導入手順
 - [Tampermonkey](https://tampermonkey.net/) 推奨です。
@@ -15,13 +16,12 @@
 
 - ブラウザの拡張機能(アドオン)に 
 [Tampermonkey](https://tampermonkey.net/) を、入れることができたら・・・
-- - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（Misskey対応）
-- - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)（Misskey対応）
-- pla バージョン（実験用）
-- - [Type-0 pla (インストール)](https://pla.jp/userjs/0.user.js)（Misskey対応）
-- - [Type-1 pla (インストール)](https://pla.jp/userjs/1.user.js)（Misskey対応）
-
-- 現在 Pleroma での対応は、見送っています。
+- wee バージョン（通常）
+- - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
+- - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
+- pla バージョン（α版）
+- - [Type-0 pla (インストール)](https://pla.jp/userjs/0.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
+- - [Type-1 pla (インストール)](https://pla.jp/userjs/1.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
 
 - の**いずれか1つを選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
 - **※ 表示違いの詳細は [Type-0](Type0) と [Type-1](Type1) と [Type-x](Typex) を、参照されたい。**
@@ -48,7 +48,8 @@
 - - iOS アプリ [Ohajiki](http://ohajiki.ios-web.com/) では、おそらくCSP的な理由でうまく反映しませんでした。
 - スマホブラウザ用途を想定する場合は、[ゴマ味](CSS_Goma) [バニラ味](CSS_Vanilla) [ティラミス味](CSS_Tiramisu) のいずれかの導入が必須ということです。
 - サーバーによっての独自設定やデザインの仕様によって、うまく表示しない場合もあります。鯖缶様に使えるように交渉してみて下さい。
-- - 鯖缶様がそれに応じない場合は、残念ですがその独自設定を尊重し諦めて下さい。
+- - 鯖缶様がそれに応じない場合は、対応してるサーバーをお探し下さい。
+- - - 「[plustodon](https://plustodon.net/about)」「[ますとどんちほー](https://mstdn.kemono-friends.info/about)」 「[Fedibird](https://fedibird.com/about)」等で対応してるようです（実際にしてるかどうかは各自でご確認下さい）。
 
 ***
 
