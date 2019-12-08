@@ -4,7 +4,7 @@
 # 概要
 - user.js に対応しました。
 - 2019年12月31日 Misskey,Dolphin 対応終了します。
-- Pleroma ほかは、対応予定ありません。
+- Mastodon に対応しています。Pleroma ほかは、対応予定ありません。
 
 ## 導入手順
 - [Tampermonkey](https://tampermonkey.net/) 推奨です。
