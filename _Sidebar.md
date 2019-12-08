@@ -49,9 +49,9 @@
 
 - - [Mastodon](Mastodon)
 
-- - [Misskey](Misskey)
+- - <s>Misskey</s>
 
-- - [Pleroma](Pleroma)
+- - <s>Pleroma</s>
 
 - [対応アプリ](APP)
 
