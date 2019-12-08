@@ -27,9 +27,6 @@
 ***
 
 ### (サーバー管理者以外の)利用者向け
-- <s>ユーザースクリプト</s>
-- - <s>Mastodon, Misskey</s>
-- - <s>Pleroma</s>
 - [新ユーザースクリプト](CSS_Matcha_Mix)
 
 ***
