@@ -6,7 +6,7 @@
 
 ## 特徴
 - [Type-0](Type0) に 通知表示も対応したものです。
-- [くらげ丼](https://kurage.cc/about) からの提案と要望で追加されたもの。
+- [くらげ丼](https://kurage.cc/about) さんからの提案と要望で追加されたものです。
 - Special Thanks: [yi0713](https://github.com/yi0713)
 
 ## 導入手順
