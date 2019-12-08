@@ -36,8 +36,10 @@
 
 ## 表示タイプ設定
 - [Type](Type)
-- - [Type-0](Type0) - 原則[代替アイコン](ICON)表示。
-- - [Type-1](Type1) - [Favicon](FAVICON)表示。
+- - [Type-0](Type0) [代替アイコン](ICON)
+- - - [Type-10](Type10) 通知プラス
+- - [Type-1](Type1) [Favicon](FAVICON)
+- - - [Type-11](Type11) 通知プラス
 
 ***
 
