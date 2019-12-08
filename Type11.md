@@ -1,5 +1,5 @@
-# #InstanceTicker10
-# Type-10
+# #InstanceTicker11
+# Type-11
 ***
 [Type-1](Type1) の 通知プラス版
 ***
