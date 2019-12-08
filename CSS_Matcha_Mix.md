@@ -43,8 +43,9 @@
 - - Android アプリ [「Dolphin Browser」向け Tampermonkey](https://www.tampermonkey.net/) では、おそらくCSP的な理由でうまく反映しませんでした。
 - - iOS アプリ [Ohajiki](http://ohajiki.ios-web.com/) では、おそらくCSP的な理由でうまく反映しませんでした。
 - スマホブラウザ用途を想定する場合は、[ゴマ味](CSS_Goma) [バニラ味](CSS_Vanilla) [ティラミス味](CSS_Tiramisu) のいずれかの導入が必須ということです。
-- サーバーによっての独自設定やデザインの仕様によって、うまく表示しない場合もあります。ユーザースクリプトを使わなくとも、対応してるサーバーをお探し下さい。
-- - - 「[plustodon](https://plustodon.net/about)」「[ますとどんちほー](https://mstdn.kemono-friends.info/about)」 「[Fedibird](https://fedibird.com/about)」等で対応してるようです（実際にしてるかどうかは各自でご確認下さい）。
+- サーバーによっての独自設定やデザインの仕様によって、うまく表示しない場合もあります。
+- ユーザースクリプトを使わなくとも、対応してるサーバーをお探し下さい。
+- - 「[plustodon](https://plustodon.net/about)」「[ますとどんちほー](https://mstdn.kemono-friends.info/about)」 「[Fedibird](https://fedibird.com/about)」等で対応してるようです（実際にしてるかどうかは各自でご確認下さい）。
 
 ***
 
