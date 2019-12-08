@@ -2,11 +2,6 @@
 - 宇宙からのコーシン
 
 ***
-## 2018年デザイン
-
-- [2018年デザイン](HISTORY_2018)
-
-***
 
 ## 2019年デザイン
 ![Mastodon](https://res.cloudinary.com/weep/image/upload/c_scale,w_640/v1549221096/img/2019-02-04-03.png)
