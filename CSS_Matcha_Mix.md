@@ -20,7 +20,7 @@
 - - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
 
 - の**いずれか1つを選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
-- **※ 表示違いの詳細は [Type-0](Type0) と [Type-1](Type1) と [Type-x](Typex) を、参照されたい。**
+- **※ 表示違いの詳細は [Type-0](Type0) [Type-1](Type1) と [Type-10](Type10) [Type-11](Type11) を、参照されたい。**
 
 ## もしも、お使いのインスタンスにユーザースクリプト反映されなかったら・・・
 - 各自で [Tampermonkey](https://tampermonkey.net/) のダッシュボードから
