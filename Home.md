@@ -36,11 +36,10 @@
 
 ## 表示タイプ設定
 - [Type](Type)
-- - [Type-0](Type0) [代替アイコン](ICON)
-- - - [Type-10](Type10) 通知プラス
-- - [Type-1](Type1) [Favicon](FAVICON)
-- - - [Type-11](Type11) 通知プラス
-
+- [Type-0](Type0) - [代替アイコン](ICON)表示
+- - - [Type-10](Type10) - [Type-0](Type0) の通知プラス版
+- [Type-1](Type1) - [Favicon](FAVICON) 表示
+- - - [Type-11](Type11) - [Type-1](Type1) の通知プラス版
 ***
 
 ## アプリ開発者向け
