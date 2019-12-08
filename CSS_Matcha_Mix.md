@@ -2,9 +2,9 @@
 - [抹茶味](CSS_Matcha)からの抹茶ミックス味。
 ***
 # 概要
-- user.js に対応しました。
+- Mastodon 上での表示に対応する user.js です。
 - 2019年12月31日 Misskey,Dolphin 対応終了します。
-- Mastodon 上での対応しています。Pleroma ほかは、対応予定ありません。
+- Pleroma ほかは、対応予定ありません。
 
 ## 導入手順
 - [Tampermonkey](https://tampermonkey.net/) 推奨です。
