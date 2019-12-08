@@ -16,12 +16,8 @@
 
 - ブラウザの拡張機能(アドオン)に 
 [Tampermonkey](https://tampermonkey.net/) を、入れることができたら・・・
-- wee バージョン（通常）
 - - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
 - - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
-- pla バージョン（α版）
-- - [Type-0 pla (インストール)](https://pla.jp/userjs/0.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
-- - [Type-1 pla (インストール)](https://pla.jp/userjs/1.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
 
 - の**いずれか1つを選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
 - **※ 表示違いの詳細は [Type-0](Type0) と [Type-1](Type1) と [Type-x](Typex) を、参照されたい。**
