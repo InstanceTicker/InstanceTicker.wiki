@@ -45,13 +45,6 @@
 - - [TSV](API_TSV)
 
 ***
-- [対応状況](SNS)
-
-- - [Mastodon](Mastodon)
-
-- - <s>Misskey</s>
-
-- - <s>Pleroma</s>
 
 - [対応アプリ](APP)
 
