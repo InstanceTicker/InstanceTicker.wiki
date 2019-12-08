@@ -1,6 +1,9 @@
 # #InstanceTicker11
 # Type-11
 ***
+![Type-11](https://res.cloudinary.com/weep/image/upload/v1575777569/Type11.png)
+- Type-11 ＠ [くらげ丼](https://kurage.cc/about)
+***
 [Type-1](Type1) の 通知プラス版
 ***
 
