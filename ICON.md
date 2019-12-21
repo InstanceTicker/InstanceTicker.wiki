@@ -11,24 +11,24 @@
 ***
 ## 代替アイコン一覧（てきとーな名前もついてます）
 
-- ![アイコン](https://wee.jp/i/0.png) - Zeron - [GNU Social](https://gnu.io/social/)
-- ![アイコン](https://wee.jp/i/1.png) - Pin - [Mastodon](https://joinmastodon.org/) For Japan
-- ![アイコン](https://wee.jp/i/2.png) - Pon - [Mastodon](https://joinmastodon.org/) For Global
-- ![アイコン](https://wee.jp/i/3.png) - Romanée-conti - [Pleroma](https://pleroma.social/)
-- ![アイコン](https://wee.jp/i/4.png) - Myon [Misskey](https://joinmisskey.github.io/ja/)
-- ![アイコン](https://wee.jp/i/5.png) - Mitsu-uroko - [PeerTube](https://joinpeertube.org/)
-- ![アイコン](https://wee.jp/i/6.png) - White-socks? - [Juick](https://juick.com/)
-- ![アイコン](https://wee.jp/i/7.png) - w - [Write Freely](https://writefreely.org/)
-- ![アイコン](https://wee.jp/i/8.png) - EightHole -[Pixelfed](https://pixelfed.org/)
-- ![アイコン](https://wee.jp/i/9.png) - NineCloud - [NextCloud](https://nextcloud.com/)
-- ![アイコン](https://wee.jp/i/10.png) - Housezilla - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
-- ![アイコン](https://wee.jp/i/11.png) - Ship's wheel? - [Osada](https://zotlabs.com/osada/)
-- ![アイコン](https://wee.jp/i/12.png) - ? - [friendi.ca](https://friendi.ca/)
+- ![アイコン](https://wee.jp/i/0.png) - [GNU Social](https://gnu.io/social/)
+- ![アイコン](https://wee.jp/i/1.png) - [Mastodon](https://joinmastodon.org/) For Japan
+- ![アイコン](https://wee.jp/i/2.png) - [Mastodon](https://joinmastodon.org/) For Global
+- ![アイコン](https://wee.jp/i/3.png) - [Pleroma](https://pleroma.social/)
+- ![アイコン](https://wee.jp/i/4.png) - [Misskey](https://joinmisskey.github.io/ja/)
+- ![アイコン](https://wee.jp/i/5.png) - [PeerTube](https://joinpeertube.org/)
+- ![アイコン](https://wee.jp/i/6.png) - [Juick](https://juick.com/)
+- ![アイコン](https://wee.jp/i/7.png) - [Write Freely](https://writefreely.org/)
+- ![アイコン](https://wee.jp/i/8.png) - [Pixelfed](https://pixelfed.org/)
+- ![アイコン](https://wee.jp/i/9.png) - [NextCloud](https://nextcloud.com/)
+- ![アイコン](https://wee.jp/i/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
+- ![アイコン](https://wee.jp/i/11.png) - [Osada](https://zotlabs.com/osada/)
+- ![アイコン](https://wee.jp/i/12.png) - [friendi.ca](https://friendi.ca/)
 - ![アイコン](https://wee.jp/i/13.png) - [diaspora*](https://diasporafoundation.org/)
 - ![アイコン](https://wee.jp/i/14.png) - [WordPress ActivityPub](https://ja.wordpress.org/plugins/activitypub/)
-- ![アイコン](https://wee.jp/i/15.png) - 
-- ![アイコン](https://wee.jp/i/16.png) - 
-- ![アイコン](https://wee.jp/i/17.png) - 
+- ![アイコン](https://wee.jp/i/15.png) - [Plume](https://baptiste.gelez.xyz/)
+- ![アイコン](https://wee.jp/i/16.png) - [Gab](https://gab.com/)
+- ![アイコン](https://wee.jp/i/17.png) - [Dolphin](https://sns.xn--931a.moe/@syuilo)
 
 ## 代替アイコンのライセンス
 
