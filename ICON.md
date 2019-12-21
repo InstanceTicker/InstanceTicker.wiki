@@ -29,7 +29,7 @@
 - ![アイコン](https://wee.jp/i/15.png) - [prismo](https://prismo.xyz/)
 - ![アイコン](https://wee.jp/i/16.png) - [Plume](https://baptiste.gelez.xyz/)
 - ![アイコン](https://wee.jp/i/17.png) - [Gab](https://gab.com/)
-- ![アイコン](https://wee.jp/i/17.png) - [Dolphin](https://sns.xn--931a.moe/@syuilo)
+- ![アイコン](https://wee.jp/i/18.png) - [Dolphin](https://sns.xn--931a.moe/@syuilo)
 
 ## 代替アイコンのライセンス
 
