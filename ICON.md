@@ -9,7 +9,7 @@
 - ぱっと見、分かりづらいですが、これも味だと思って下さい。
 
 ***
-## 代替アイコン一覧（てきとーな名前もついてます）
+## 代替アイコン一覧
 
 - ![アイコン](https://wee.jp/i/0.png) - [GNU Social](https://gnu.io/social/)
 - ![アイコン](https://wee.jp/i/1.png) - [Mastodon](https://joinmastodon.org/) For Japan
