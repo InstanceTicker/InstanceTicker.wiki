@@ -26,8 +26,9 @@
 - ![アイコン](https://wee.jp/i/12.png) - [friendi.ca](https://friendi.ca/)
 - ![アイコン](https://wee.jp/i/13.png) - [diaspora*](https://diasporafoundation.org/)
 - ![アイコン](https://wee.jp/i/14.png) - [WordPress ActivityPub](https://ja.wordpress.org/plugins/activitypub/)
-- ![アイコン](https://wee.jp/i/15.png) - [Plume](https://baptiste.gelez.xyz/)
-- ![アイコン](https://wee.jp/i/16.png) - [Gab](https://gab.com/)
+- ![アイコン](https://wee.jp/i/15.png) - [prismo](https://prismo.xyz/)
+- ![アイコン](https://wee.jp/i/16.png) - [Plume](https://baptiste.gelez.xyz/)
+- ![アイコン](https://wee.jp/i/17.png) - [Gab](https://gab.com/)
 - ![アイコン](https://wee.jp/i/17.png) - [Dolphin](https://sns.xn--931a.moe/@syuilo)
 
 ## 代替アイコンのライセンス
