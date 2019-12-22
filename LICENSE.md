@@ -35,8 +35,7 @@ Released under the MIT license https://opensource.org/licenses/MIT
 ### 著作権表記の例
 
 ```text
-#InstanceTicker ICONS Design by ©2019 weepjp
-#InstanceTicker Myon Design by ©2019 weepjp
+#InstanceTicker Miyon Design by ©2019 weepjp
 #InstanceTicker Appearance Design by ©2019 weepjp
 ```
 
