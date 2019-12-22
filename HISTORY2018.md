@@ -17,7 +17,7 @@
 - -  小田急don管理者との協議の末、雑な配布は避け、CDNサーバー（Firebase Hosting）でCSSを設置し「インスタンス管理者向け」という形で配信開始。その際のライセンスはクリエイティブ・コモンズだった。
 
 - 2018年10月18日
-- -  CDNサーバーが、Firebase Hostingからウェブアクセラレータへ変更。
+- -  CDNサーバーを、Firebase Hosting からウェブアクセラレータへ変更。
 
 - 2018年10月21日
 - -  禁止であったブラウザ拡張機能用途が全面的に許可、開放された。<br>![2018年デザイン](https://res.cloudinary.com/weep/image/upload/c_scale,w_240/v1548881185/img/it2018.jpg)<br>**画像は当時のデザイン。**
