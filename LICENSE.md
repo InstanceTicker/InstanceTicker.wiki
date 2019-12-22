@@ -26,10 +26,10 @@ Released under the MIT license https://opensource.org/licenses/MIT
 - 画像ファイル（ロゴ・アイコン）は対象外で、後述を参照してください。
 
 ***
-## 画像と外観デザインに関する使用ライセンス
-## #InstanceTicker [Default ICON](ICON), [みよん](MIYON) and **Appearance Design**
+## 外観デザインに関する使用ライセンス
+## #InstanceTicker [みよんみよん](MIYON) and **Appearance Design**
 
-- #InstanceTicker 「[代替アイコン](ICON)」「[みよん](MIYON)」「外観デザイン」に関するライセンスは以下の通り。
+- #InstanceTicker 「[みよんみよん](MIYON)」「外観デザイン」に関するライセンスは以下の通り。
 - - 具体的には、2次創作(x次創作)、イラスト・映像作品用の素材、3Dモデル化、同人作品化、商品化の題材等の利用に関するライセンスです。
 
 ### 著作権表記の例
@@ -40,7 +40,8 @@ Released under the MIT license https://opensource.org/licenses/MIT
 #InstanceTicker Appearance Design by ©2019 weepjp
 ```
 
-### [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像（別版権）の扱いについて
+### [代替アイコン](ICON), [Favicon](FAVICON) および [アイコン変更](ENTRY_ICON)された画像（別版権）の扱いについて
+- [Type-0](Type0) で表示される [代替アイコン](ICON) は各 分散SNSソフトウェアで制定されたロゴを仕様のために 16x16 で表現されたものであり、ソフトウェアのライセンスまたは商標です。
 - [Type-1](Type1) で表示される 外部サイト [Favicon](FAVICON) は、対象外であり、各サイトの管理者等それぞれに著作権があります。
 - [Type-0](Type0) と [Type-1](Type1) ともに表示される [アイコン変更](ENTRY_ICON) された画像についても、各サイトの管理者等それぞれに著作権がありますが、詳細は [インスタンス・リスト](https://wee.jp/instance/) の著作権欄を参照下さい。
 - - 「管理者提出」のみの場合は、管理者に直接お問い合わせ下さい。
