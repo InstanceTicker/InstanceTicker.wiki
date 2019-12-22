@@ -1,12 +1,12 @@
-# みょん
-- みょん(仮)。
+# みよんみよん
+- みよんみよん(仮)。
 
-## みょんみょん
+## みよんみよん
 
-![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549293189/img/myon.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295157/img/_____1_2.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295157/img/_____1_3.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295158/img/_____1_4.png) 
+![みよんみよん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549293189/img/myon.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295157/img/_____1_2.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295157/img/_____1_3.png) ![みょん](https://res.cloudinary.com/weep/image/upload/c_scale,h_180/v1549295158/img/_____1_4.png) 
 
-- みょんみょんは、 [#InstanceTicker](https://github.com/weepjp/InstanceTicker) の 看板娘(仮)です。
-- 愛称はみょんみょん。
+- みよんみよんは、 [#InstanceTicker](https://github.com/weepjp/InstanceTicker) の 看板娘(仮)です。
+- 愛称はみよんみよん。
 - かぶりものは、ねこっぽいヘッドホン（Bluetooth 仕様）で、数年かけて自作したらしい。
 - 年齢は成人を超えてますが、かなり小柄で童顔です。
 - 職業はアルバイト。
