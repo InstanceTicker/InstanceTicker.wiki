@@ -2,7 +2,7 @@
 
 ![みよんみよん](https://res.cloudinary.com/weep/image/upload/c_scale,w_128/v1549292252/img/myonmyon.gif)
 
-- [みよんみよん](MYON)
+- [みよんみよん](MIYON)
 
 "[#InstanceTicker wiki](https://github.com/fedpla/InstanceTicker/wiki)" (C) 2019 [Ticker.jp](https://github.com/Tickerjp) CC BY 4.0 ![この Wiki は クリエイティブ・コモンズ 表示 4.0 国際 ライセンスの下に提供されています。](https://i.creativecommons.org/l/by/4.0/80x15.png)
 
