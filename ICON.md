@@ -28,7 +28,7 @@
 - ![アイコン](https://wee.jp/i/13.png) - [diaspora*](https://diasporafoundation.org/)
 - ![アイコン](https://wee.jp/i/14.png) - [WordPress ActivityPub](https://ja.wordpress.org/plugins/activitypub/)
 - ![アイコン](https://wee.jp/i/15.png) - [prismo](https://prismo.xyz/)
-- ![アイコン](https://wee.jp/i/16.png) - [Plume](https://baptiste.gelez.xyz/)
+- ![アイコン](https://wee.jp/i/16.png) - [Plume](https://joinplu.me/)
 - ![アイコン](https://wee.jp/i/17.png) - [Gab](https://gab.com/)
 - ![アイコン](https://wee.jp/i/18.png) - [Dolphin](https://github.com/syuilo/dolphin)
 - ![アイコン](https://wee.jp/i/19.png) - [Socialhome](https://socialhome.network/)
