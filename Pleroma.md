@@ -1,12 +1,8 @@
-# ユーザースクリプト（user.js）な抹茶(カ)フェ味
-- カフェのフェ。
+# Pleroma
+- ロマネコンティ
 
 ***
-
-「Mastodon FE」の変貌が激しかったため、開発とサポートを終了しました。
+- <s>[抹茶カフェ味](CSS_Matcha_FE) を参照。</s>
+-「Mastodon FE」の変貌が激しかったため、開発とサポートを終了しました。
 
 ***
-
-# 由来
-- Pleroma の「Pleroma FE」と「Mastodon FE」になぞらえて「InstanceTickerFE」に。
-- カフェのフェ。
