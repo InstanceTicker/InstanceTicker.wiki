@@ -38,7 +38,8 @@
 
 ***
 - [開発者向け(API)](API)
-- - [TSV](API_TSV)
+- - [InstanceTicker_list](LIST)
+- - [InstanceTicker_Design](DESIGN)
 
 ***
 
