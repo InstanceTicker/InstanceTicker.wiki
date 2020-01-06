@@ -1,21 +1,12 @@
-# Pleroma
-- Pleroma に対応する範囲 
+# ユーザースクリプト（user.js）な抹茶(カ)フェ味
+- カフェのフェ。
 
 ***
 
-- [カスタムCSS](CSS)
-- - 外部CSSを読み込む(準備中)
-- - CSSのコピペ使用(準備中)
+「Mastodon FE」の変貌が激しかったため、開発とサポートを終了しました。
 
 ***
 
-- ユーザースクリプト
-- - 対応未定。
-
-***
-
-- [表示Type](Type)
-- - Type-0(準備中)
-- - Type-1(準備中)
-
-***
+# 由来
+- Pleroma の「Pleroma FE」と「Mastodon FE」になぞらえて「InstanceTickerFE」に。
+- カフェのフェ。
