@@ -42,6 +42,7 @@ URL: https://github.com/MiyonMiyon/InstanceTicker_design/
 
 ```text
 #InstanceTicker MiyonMiyon by ©2019 MiyonMiyon CC BY 4.0
+URL: https://github.com/MiyonMiyon/MiyonMiyon
 ```
 
 
