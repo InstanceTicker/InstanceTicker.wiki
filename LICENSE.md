@@ -39,7 +39,7 @@ URL: https://github.com/MiyonMiyon/InstanceTicker_design/
 
 
 ## #InstanceTicker [MiyonMiyon](MIYON)
-
+- みよんみよんは、クリエイティブ・コモンズ BY 4.0 ライセンスですが、#InstanceTicker の使用目的に限り、表示の省略は認められています。
 ```text
 #InstanceTicker MiyonMiyon by ©2019 MiyonMiyon CC BY 4.0
 URL: https://github.com/MiyonMiyon/MiyonMiyon
