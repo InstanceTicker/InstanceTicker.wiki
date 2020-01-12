@@ -10,45 +10,48 @@
 ## #InstanceTicker [CSS](CSS)
 - #InstanceTicker の CSS のソースコードは以下のライセンスです。
 ```text
-Copyright ©2018-2019 weepjp https://github.com/weepjp
-ORIGINAL CSS Copyright ©2018 kyori19 https://github.com/kyori19
-Released under the MIT license https://opensource.org/licenses/MIT
+Copyright ©2018 kyori19, ©2018-2020 weepjp. Released under the MIT license https://opensource.org/licenses/MIT
+URL: https://github.com/MiyonMiyon/InstanceTicker/
 ```
 
-## #InstanceTicker [TSV](API_TSV) and [user.js](CSS_Matcha)
-- #InstanceTicker の CSS と TSV および user.js のソースコードは以下のライセンスです。
+## #InstanceTicker_list [TSV](API_TSV)
+- #InstanceTicker の TSV のソースコードは以下のライセンスです。
 ```text
-Copyright ©2018-2019 MiyonMiyon https://github.com/MiyonMiyon
-Released under the MIT license https://opensource.org/licenses/MIT
+Copyright ©2018-2019 MiyonMiyon.Released under the MIT license https://opensource.org/licenses/MIT
+URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
+```
+## #InstanceTicker_userjs [user.js](CSS_Matcha)
+- #InstanceTicker の TSV のソースコードは以下のライセンスです。
+```text
+Copyright ©2018-2019 MiyonMiyon.Released under the MIT license https://opensource.org/licenses/MIT
+URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ```
 
-
-- 画像ファイル（ロゴ・アイコン）は対象外で、後述を参照してください。
 
 ***
 ## 外観デザインに関する使用ライセンス
-
 ## #InstanceTicker 外観デザイン
+- 画像は対象外です。後述を参照してください。
 ```text
-Copyright ©2018-2019 MiyonMiyon https://github.com/MiyonMiyon
-Released under the MIT license https://opensource.org/licenses/MIT
+Copyright ©2018-2019 MiyonMiyon.Released under the MIT license https://opensource.org/licenses/MIT
+URL: https://github.com/MiyonMiyon/InstanceTicker_design/
 ```
 
 
-## #InstanceTicker [みよんみよん](MIYON)
+## #InstanceTicker [MiyonMiyon](MIYON)
 
 ```text
 #InstanceTicker MiyonMiyon by ©2019 MiyonMiyon CC BY 4.0
 ```
 
 
-### 画像の扱いについて
+### アイコン画像の扱いについて
 - アイコン画像についてはこちらの管轄外であり、こちらで作成したオリジナル画像除き著作権を主張しません。
 - [Type-0](Type0) で表示される [代替アイコン](ICON) は各分散SNSソフトウェアで制定されたロゴを、表示領域の仕様のためにこちらで 16x16 で表現したものであり、各分散SNSソフトウェアのライセンスに準じています。
 - [Type-1](Type1) で表示される 外部サイト [Favicon](FAVICON) は、対象外であり、各サイトの管理者等それぞれに著作権があります。
 - [Type-0](Type0) と [Type-1](Type1) ともに表示される [アイコン変更](ENTRY_ICON) された画像についても、各サイトの管理者等それぞれに著作権がありますが、詳細は [インスタンス・リスト](https://wee.jp/instance/) の著作権欄を参照下さい。
 - - 「管理者提出」のみの場合は、管理者に直接お問い合わせ下さい。
-- - 「(PD宣言)」と書かれた変更アイコンは、「パブリック・ドメイン」として宣言し提出されたもので、提出者・管理者の問い合わせは必要ないです。
+- - 「(PD宣言)」と書かれたiyon変更アイコンは、「パブリック・ドメイン」として宣言し提出されたもので、提出者・管理者の問い合わせは必要ないです。
 - 「(素材：[いらすとや](https://www.irasutoya.com/))」と、書かれたものは、そのサイトの管理者様に著作権があります。
 - - 詳細は「[ご利用について](https://www.irasutoya.com/p/terms.html)」の以下の重要点をチェックして下さい。
 ```
