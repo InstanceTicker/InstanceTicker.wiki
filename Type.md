@@ -9,7 +9,7 @@
 - [Type-1](Type1) - [Favicon](FAVICON) 表示
 - - [Type-11](Type11) - [Type-1](Type1) のプラス通知版
 - [Type-2](Type2) - [Favicon](FAVICON) v2 (白のアウトラインつき) 表示
-- - [Type-12](Type11) - [Type-2](Type2) のプラス通知版
+- - [Type-12](Type12) - [Type-2](Type2) のプラス通知版
 ***
 
 - [代替アイコン](ICON)
