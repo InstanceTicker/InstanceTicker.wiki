@@ -19,8 +19,6 @@
 - 2020/01/12 から、InstanceTicker に使用される画像はすべて Cloudinary に格納された。
 - - 従来は、wee.jp 上に画像をキャッシュ管理していたが、画像の大きさに一貫性がないケース(まれに16x15となる等)や、転送量肥大化の原因のひとつとなったため、かねてから Cloudinary の使用を模索していた。
 - InstanceTicker を PHP 制御させる以前の当時（2018年10月）は、Cloudinary 上に CSS や 画像をすべて設置して動作確認していたこともあるほど（本番は Firebase で配信）。
-- [Type-2](Type2)では、Cloudinary 上で白のアウトラインを入れる司令をして表示させている。
-- - 司令内容は (t というトランジションに司令を設定して) `/c_scale,co_rgb:ffffff,e_outline:1/` → `/t_t/`である。
 
 # まとめ
 - [Cloudinary](https://cloudinary.com/) あいしてる。
