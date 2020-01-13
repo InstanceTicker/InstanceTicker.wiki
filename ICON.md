@@ -43,7 +43,7 @@
 ## Type
 
 - [Type-0](Type0) - [アイコン変更](ENTRY_ICON)されない限りは全て「代替アイコン」が表示されます。
-- [Type-1](Type1) - [アイコン変更](ENTRY_ICON)や、[Favicon](FAVICON)の変更がない限りは全て「代替アイコン」が表示されます。
+- [Type-1](Type1) - [アイコン変更](ENTRY_ICON)や、[Favicon](FAVICON)が指定されてない場合は、「代替アイコン」が表示されます。
 
 ***
 
