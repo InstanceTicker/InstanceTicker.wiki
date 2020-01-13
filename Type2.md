@@ -1,7 +1,9 @@
 # #InstanceTicker2
 # Type-2
 ***
+![Type2.png](https://res.cloudinary.com/miy/p/Type2.png)
 
+***
 ## 特徴
 - [Type-2](Type2)では、[Cloudinary](Cloudinary) 上で白のアウトラインを入れる司令をして表示させている（[Cloudinary](Cloudinary) 参照）。
 - - 司令内容は (t というトランジションに司令を設定して) `/c_scale,co_rgb:ffffff,e_outline:1/` → `/t_t/`である。
