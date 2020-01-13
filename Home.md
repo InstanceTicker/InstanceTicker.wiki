@@ -37,6 +37,8 @@
 - - - [Type-10](Type10) - [Type-0](Type0) の通知プラス版
 - - [Type-1](Type1) - [Favicon](FAVICON) 表示
 - - - [Type-11](Type11) - [Type-1](Type1) の通知プラス版
+- - [Type-2](Type2) - [Favicon](FAVICON) 表示 v2
+- - - [Type-12](Type12) - [Type-2](Type2) の通知プラス版
 ***
 
 ## アプリ開発者向け
