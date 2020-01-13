@@ -44,14 +44,14 @@
 - - Android アプリ [「Dolphin Browser」向け Tampermonkey](https://www.tampermonkey.net/) では、おそらくCSP的な理由でうまく反映しませんでした。
 - - iOS アプリ [Ohajiki](http://ohajiki.ios-web.com/) では、おそらくCSP的な理由でうまく反映しませんでした。
 - スマホブラウザ用途を想定する場合は、[ゴマ味](CSS_Goma) [バニラ味](CSS_Vanilla) [ティラミス味](CSS_Tiramisu) のいずれかの導入が必須ということです。
-- サーバーによっての独自設定やデザインの仕様によって、うまく表示しない場合もあります。
-- ユーザースクリプトを使わなくとも、テーマから自由選択式で採用しているサーバーをお探し下さい。
-- - 「[plustodon](https://plustodon.net/about)」「[ますとどんちほー](https://mstdn.kemono-friends.info/about)」 「[Fedibird](https://fedibird.com/about)」等で対応してるようです（実際にしてるかどうかは各自でご確認下さい）。
+- サーバーによっての独自設定やデザインの仕様によって、うまく表示しない場合もあります（詳細後述）。
+- わざわざユーザースクリプトを使わなくとも、テーマに採用しているサーバーを探すと良いでしょう。
+- - [バニラ味](CSS_Vanilla) で採用されてる「[plustodon](https://plustodon.net/about)」や、 [ティラミス味](CSS_Tiramisu) で採用されてる「[ますとどんちほー](https://mstdn.kemono-friends.info/about)」 「[Fedibird](https://fedibird.com/about)」があります（実際にしてるかどうかは各自でご確認下さい）。
 
 ### 無保証事項
 - **一部の鯖缶さん側からこの手のユーザースクリプトの利用阻止を施してるインスタンスさんを少なからず確認しています。**
 - - そのため絶対に利用できるという保証はありません。バニラ(未改造)状態の Mastodon を推奨しております。
-- - 鯖缶さん側から阻止されるのも自由ですので、利用者さんは諦めてよそで使えるところを探して下さい。
+- - 鯖缶さん側が阻止することも自由ですので、利用者さんは諦めてよそで使えるところを探して下さい。
 
 ***
 
