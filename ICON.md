@@ -35,9 +35,9 @@
 - ![アイコン](https://res.cloudinary.com/miy/i/20.png) - [gup.pe](https://gup.pe/)
 - ![アイコン](https://res.cloudinary.com/miy/i/22.png) - [Soapbox](https://gitlab.com/soapbox-pub/soapbox)
 
-## 代替アイコンのライセンス
+## 代替アイコンの著作権及びライセンス
 
-[LICENSE](LICENSE) を参照下さい。
+- 利便上こちらで作成したものではありますが、ロゴの権利はこちらにはありません。
 
 ***
 ## Type
