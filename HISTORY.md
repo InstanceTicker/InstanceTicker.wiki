@@ -16,7 +16,7 @@
 - - [#InstanceTicker_list](https://github.com/MiyonMiyon/InstanceTicker_list) - [リスト(TSV)](LIST)
 - - [#InstanceTicker_design](https://github.com/MiyonMiyon/InstanceTicker_design) - デザイン
 - - [#InstanceTicker_userjs](https://github.com/MiyonMiyon/InstanceTicker_userjs) - [ユーザースクリプト](CSS_Matcha_Mix)
-- - Type-2/Type-12 の仕様書を書く。
+- Type-2/Type-12 の仕様書を書く。
 - - CSS で、画像に白のアウトラインをつける術がなく(仮につけたら文字と背景色すべてに反映される)、画像そのものにつける手しかなく、それがURL制御でできるのが [Cloudinary](Cloudinary) だったため、それなら画像をすべて [Cloudinary](Cloudinary) に格納しとこうとなった。
 - - #InstanceTicker 専用の [Cloudinary](Cloudinary) アカウントを取って（cloud name: `miy` ）すべての画像の大きさを調整し、実験した結果は素直にうまくいった。
 
