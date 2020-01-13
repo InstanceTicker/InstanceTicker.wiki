@@ -18,7 +18,7 @@ URL: https://github.com/MiyonMiyon/InstanceTicker/
 - #InstanceTicker の TSV のソースコードは以下のライセンスです。
 ```text
 Copyright ©2018-2019 MiyonMiyon.Released under the MIT license https://opensource.org/licenses/MIT
-URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
+URL: https://github.com/MiyonMiyon/InstanceTicker_list/
 ```
 ## #InstanceTicker_userjs [user.js](CSS_Matcha)
 - #InstanceTicker の TSV のソースコードは以下のライセンスです。
