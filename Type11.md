@@ -18,7 +18,7 @@
 - ` https://wee.jp/css/11 ` または `  https://wee.jp/css/11.css  `
 
 ### [バニラ味](CSS_Vanilla) - CSS コピペ
-- [ここにアクセス](https://wee.jp/css/html)して、「CSS」を発行し、コピペして下さい。
+- [ここにアクセス](https://wee.jp/css/html/11)して、「CSS」を発行し、コピペして下さい。
 
 ### [抹茶ミックス味](CSS_Matcha_Mix) - .user.js
 - [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://wee.jp/userjs/11.user.js)し、インストールボタンを押下。
