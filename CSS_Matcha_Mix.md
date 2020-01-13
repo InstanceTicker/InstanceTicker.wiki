@@ -16,11 +16,12 @@
 
 - ブラウザの拡張機能(アドオン)に 
 [Tampermonkey](https://tampermonkey.net/) を、入れることができたら・・・
-- - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
-- - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)（2019年12月31日 Misskey,Dolphin 対応終了）
+- - [Type-0 (インストール)](https://wee.jp/userjs/0.user.js)
+- - [Type-1 (インストール)](https://wee.jp/userjs/1.user.js)
+- - [Type-2 (インストール)](https://wee.jp/userjs/2.user.js)
 
-- の**いずれか1つを選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
-- **※ 表示違いの詳細は [Type-0](Type0) [Type-1](Type1) と [Type-10](Type10) [Type-11](Type11) を、参照されたい。**
+- の** い ず れ か 1 つ を選び**、アクセスすると「ユーザースクリプトのインストール画面」になるはずなので、インストールボタン押下。
+- **※ 表示違いの詳細は [Type-0](Type0)/[Type-10](Type10) と [Type-1](Type1)/[Type-11](Type11) と [Type-2](Type2)/[Type-2](Type12) を、参照されたい。**
 
 ## もしも、お使いのインスタンスにユーザースクリプト反映されなかったら・・・
 - 各自で [Tampermonkey](https://tampermonkey.net/) のダッシュボードから
@@ -44,8 +45,11 @@
 - - iOS アプリ [Ohajiki](http://ohajiki.ios-web.com/) では、おそらくCSP的な理由でうまく反映しませんでした。
 - スマホブラウザ用途を想定する場合は、[ゴマ味](CSS_Goma) [バニラ味](CSS_Vanilla) [ティラミス味](CSS_Tiramisu) のいずれかの導入が必須ということです。
 - サーバーによっての独自設定やデザインの仕様によって、うまく表示しない場合もあります。
-- ユーザースクリプトを使わなくとも、採用しているサーバーをお探し下さい。
+- ユーザースクリプトを使わなくとも、テーマから自由選択式で採用しているサーバーをお探し下さい。
 - - 「[plustodon](https://plustodon.net/about)」「[ますとどんちほー](https://mstdn.kemono-friends.info/about)」 「[Fedibird](https://fedibird.com/about)」等で対応してるようです（実際にしてるかどうかは各自でご確認下さい）。
+- 一部の鯖缶さん側からこの手のユーザースクリプト利用阻止を施してるインスタンスさんを少なからず確認しています。
+- - そのため絶対に利用できるという保証はありませんし、なるべくならバニラ(未改造)状態の Mastodon を推奨しております。
+- - 鯖缶さん側から阻止されるのも自由ですので、利用者さんは諦めてよそで使えるところを探して下さい。
 
 ***
 
