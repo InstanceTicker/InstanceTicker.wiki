@@ -2,11 +2,8 @@
 - [TOP](Home)
 
 - - [お問い合わせ](Contact_Me)
-
 - - [更新履歴](HISTORY)
-
 - - [LICENSE](LICENSE)
-
 - - [投げ銭](ZENINAGE)
 
 ***
@@ -30,6 +27,8 @@
 - - - [Type-10](Type10) 通知
 - - [Type-1](Type1) [Favicon](FAVICON)
 - - - [Type-11](Type11) 通知
+- - [Type-2](Type2) [Favicon](FAVICON) v2
+- - - [Type-12](Type12) 通知
 ***
 
 - [代替アイコン](ICON)
