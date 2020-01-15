@@ -104,6 +104,6 @@
 
 ***
 
-# ライセンス
+# リポジトリ
 
-- このTSVデータは [MIT License が適用されます](LICENSE#instanceticker-css-tsv-and-userjs)。
+- [#InstanceTicker_list](https://github.com/MiyonMiyon/InstanceTicker_list)
