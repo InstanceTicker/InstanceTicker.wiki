@@ -28,7 +28,8 @@
 * [ティラミス味](CSS_Tiramisu) - サイトテーマを追加して導入する方法（要 CSP 対策）。
 ### ユーザー向け
 * <s>[抹茶味](CSS_Matcha) - user.js（ブラウザ拡張機能用）導入方法。</s>
-* [抹茶ミックス味](CSS_Matcha_Mix) - user.js（ブラウザ拡張機能用）導入方法。
+* <s>[抹茶ミックス味](CSS_Matcha_Mix) - user.js（ブラウザ拡張機能用）導入方法。</s>
+* [#InstanceTicker_userjs](userjs) - user.js（ブラウザ拡張機能用）導入方法。
 ***
 
 ## 表示タイプ設定
