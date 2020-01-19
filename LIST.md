@@ -19,27 +19,28 @@
 
 ## データの説明。
 ### [0] SNSの種類オフセット
-- 0 - ![アイコン](https://wee.jp/i/0.png) - [GNU Social](https://gnu.io/social/)
-- 1 - ![アイコン](https://wee.jp/i/1.png) - [Mastodon](https://joinmastodon.org/) For Japan
-- 2 - ![アイコン](https://wee.jp/i/2.png) - [Mastodon](https://joinmastodon.org/) For Global
-- 3 - ![アイコン](https://wee.jp/i/3.png) - [Pleroma](https://pleroma.social/)
-- 4 - ![アイコン](https://wee.jp/i/4.png) - [Misskey](https://joinmisskey.github.io/ja/)
-- 5 - ![アイコン](https://wee.jp/i/5.png) - [PeerTube](https://joinpeertube.org/)
-- 6 - ![アイコン](https://wee.jp/i/6.png) - [Juick](https://juick.com/)
-- 7 - ![アイコン](https://wee.jp/i/7.png) - [Write Freely](https://writefreely.org/)
-- 8 - ![アイコン](https://wee.jp/i/8.png) - [Pixelfed](https://pixelfed.org/)
-- 9 - ![アイコン](https://wee.jp/i/9.png) - [NextCloud](https://nextcloud.com/)
-- 10 - ![アイコン](https://wee.jp/i/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
-- 11 - ![アイコン](https://wee.jp/i/11.png) - [Osada](https://zotlabs.com/osada/)
-- 12 - ![アイコン](https://wee.jp/i/12.png) - [friendi.ca](https://friendi.ca/)
-- 13 - ![アイコン](https://wee.jp/i/13.png) - [diaspora*](https://diasporafoundation.org/)
-- 14 - ![アイコン](https://wee.jp/i/14.png) - [WordPress ActivityPub](https://ja.wordpress.org/plugins/activitypub/)
-- 15 - ![アイコン](https://wee.jp/i/15.png) - [prismo](https://prismo.xyz/)
-- 16 - ![アイコン](https://wee.jp/i/16.png) - [Plume](https://joinplu.me/)
-- 17 - ![アイコン](https://wee.jp/i/17.png) - [Gab Social](https://gab.com/)
-- 18 - ![アイコン](https://wee.jp/i/18.png) - [Dolphin](https://github.com/syuilo/dolphin)
-- 19 - ![アイコン](https://wee.jp/i/19.png) - [Socialhome](https://socialhome.network/)
-- 20 - ![アイコン](https://wee.jp/i/20.png) - [gup.pe](https://gup.pe/) 
+- 0 - ![アイコン](https://res.cloudinary.com/miy/i/0.png) - [GNU Social](https://gnu.io/social/)
+- 1 - ![アイコン](https://res.cloudinary.com/miy/i/1.png) - [Mastodon](https://joinmastodon.org/) For Japan
+- 2 - ![アイコン](https://res.cloudinary.com/miy/i/2.png) - [Mastodon](https://joinmastodon.org/) For Global
+- 3 - ![アイコン](https://res.cloudinary.com/miy/i/3.png) - [Pleroma](https://pleroma.social/)
+- 4 - ![アイコン](https://res.cloudinary.com/miy/i/4.png) - [Misskey](https://joinmisskey.github.io/ja/)
+- 5 - ![アイコン](https://res.cloudinary.com/miy/i/5.png) - [PeerTube](https://joinpeertube.org/)
+- 6 - ![アイコン](https://res.cloudinary.com/miy/i/6.png) - [Juick](https://juick.com/)
+- 7 - ![アイコン](https://res.cloudinary.com/miy/i/7.png) - [Write Freely](https://writefreely.org/)
+- 8 - ![アイコン](https://res.cloudinary.com/miy/i/8.png) - [Pixelfed](https://pixelfed.org/)
+- 9 - ![アイコン](https://res.cloudinary.com/miy/i/9.png) - [NextCloud](https://nextcloud.com/)
+- 10 - ![アイコン](https://res.cloudinary.com/miy/i/10.png) - [Hubzilla](https://project.hubzilla.org/page/hubzilla/hubzilla-project)
+- 11 - ![アイコン](https://res.cloudinary.com/miy/i/11.png) - [Osada](https://zotlabs.com/osada/)
+- 12 - ![アイコン](https://res.cloudinary.com/miy/i/12.png) - [friendi.ca](https://friendi.ca/)
+- 13 - ![アイコン](https://res.cloudinary.com/miy/i/13.png) - [diaspora*](https://diasporafoundation.org/)
+- 14 - ![アイコン](https://res.cloudinary.com/miy/i/14.png) - [WordPress ActivityPub](https://ja.wordpress.org/plugins/activitypub/)
+- 15 - ![アイコン](https://res.cloudinary.com/miy/i/15.png) - [prismo](https://prismo.xyz/)
+- 16 - ![アイコン](https://res.cloudinary.com/miy/i/16.png) - [Plume](https://joinplu.me/)
+- 17 - ![アイコン](https://res.cloudinary.com/miy/i/17.png) - [Gab Social](https://gab.com/)
+- 18 - ![アイコン](https://res.cloudinary.com/miy/i/18.png) - [Dolphin](https://github.com/syuilo/dolphin)
+- 19 - ![アイコン](https://res.cloudinary.com/miy/i/19.png) - [Socialhome](https://socialhome.network/)
+- 20 - ![アイコン](https://res.cloudinary.com/miy/i/20.png) - [gup.pe](https://gup.pe/)
+- 22 - ![アイコン](https://res.cloudinary.com/miy/i/22.png) - [Soapbox](https://gitlab.com/soapbox-pub/soapbox)
 
 ### [1] インスタンス名（またはドメイン）
 - ティッカーに表示される名称です。
