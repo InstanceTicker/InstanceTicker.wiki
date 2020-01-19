@@ -1,7 +1,8 @@
 # #InstanceTicker_userjs
 ***
 # 概要
-- Greasy Fork → GitHub 設置版（[抹茶味](CSS_Matcha)）から、wee.jp 設置版（[抹茶ミックス味](CSS_Matcha_Mix)）を経て、リポジトリ分割を機に再び、[抹茶味](CSS_Matcha) 形式に戻した上でライセンスを GPL-3.0 に変更。利用者にフォーク＆編集させることにする流れを想定。
+- Greasy Fork → GitHub 設置版（[抹茶味](CSS_Matcha)）から、wee.jp 設置版（[抹茶ミックス味](CSS_Matcha_Mix)）を経て、リポジトリ分割を機に再び [抹茶味](CSS_Matcha) 形式に戻した上でライセンスを GPL-3.0 に変更。
+- - 利用者にフォーク＆編集させることにする流れを想定。
 - 内容に変化はなく従来のまま。
 - 特に更新や修正することはない。
 
