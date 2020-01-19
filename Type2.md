@@ -10,6 +10,7 @@
 - - アイコン画像 URL から `/t_t/` を取れば、アウトラインなし（[Type-1](Type1)）ということになります。
 - そのため、従来のものから領域が 4px 増加してるので、配慮が必要。
 - - フォントも大きめに設定されている。
+- [アイコン変更](ENTRY)されたものもアウトラインがつきます。
 
 
 ***
@@ -21,8 +22,8 @@
 ### [バニラ味](CSS_Vanilla) - CSS コピペ
 - [ここにアクセス](https://wee.jp/css/html/2)して、「CSS」を発行し、コピペして下さい。
 
-### [抹茶ミックス味](CSS_Matcha_Mix) - .user.js
-- [Tampermonkey](https://tampermonkey.net/) をブラウザに入れた状態で、 [ここにアクセス](https://wee.jp/userjs/2.user.js)し、インストールボタンを押下。
+### ユーザースクリプト
+- [#InstanceTicker_userjs](userjs) - .user.js
 
 ***
 
