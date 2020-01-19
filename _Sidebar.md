@@ -38,7 +38,8 @@
 ***
 - [開発者向け(API)](API)
 - - [InstanceTicker_list](LIST)
-- - [InstanceTicker_Design](DESIGN)
+- - [InstanceTicker_design](DESIGN)
+- - [InstanceTicker_userjs](userjs)
 
 ***
 
