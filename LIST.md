@@ -8,7 +8,7 @@
 - TSV (タブ区切りのデータ配列) を配信しています。
 - この API 配信のきっかけは「[Subway Tooter](https://play.google.com/store/apps/details?id=jp.juggler.subwaytooter&hl=ja)」と「[TheDesk](https://thedesk.top/)」での機能導入に向けての話し合いによって、公開したものです。
 - API 使用についてのご質問・ご相談は、その話し合いの場になった「[鯖缶工場内の #InstanceTicker テキストチャット](https://discord.gg/tCgghdP)」(Discord)にて行われておりますので、チェックして下さい。
-- 「URLどこ？」って開発者様は、とりあえず「[鯖缶工場内の #InstanceTicker テキストチャット](https://discord.gg/tCgghdP)」(Discord)までお問い合わせ下さい。
+- 「URLどこ？」って開発者様は、[お問い合わせ](Contact_Me)下さい。
 
 ## CSV (カンマ区切りのデータ配列) での配信は？
 - 配信の予定はありません。
