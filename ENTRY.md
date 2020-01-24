@@ -10,6 +10,17 @@
 ## 変更依頼テンプレ
 - テンプレを使うと面倒なあいさつもお礼も要りませんので、気軽に受付できます。
 - 変更希望テンプレは以下の通りです。
+- - English
+```text
+--- Entry Template ---
+DMN==(Server Domain)
+TXT==(InstanceTicker Display Name Text)
+TXC==#(Display Name Text Color)
+TXS==#(Display Name Text Shadow Color)
+BGC==#(Backgound Color to transparent)
+------
+```
+- - 日本語で
 ```text
 DMN==ドメイン名
 TXT==ここに表示名
