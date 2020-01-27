@@ -12,7 +12,7 @@
 ***
 ## 代替アイコン一覧
 
-- [#InstanceTicker_list](LIST) 参照
+- [#InstanceTicker_list](LIST) SNSの種類を参照
 
 ## 代替アイコンの著作権及びライセンス
 
