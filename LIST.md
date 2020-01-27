@@ -18,7 +18,8 @@
 - TSVで我慢して下さい。
 
 ## データの説明。
-### [0] SNSの種類オフセット [0][0]にはバージョンとライセンスが載ります。
+### [0] SNSの種類オフセット 
+- - [0][0]にはバージョンとライセンスが載ります。
 - 0 - ![アイコン](https://res.cloudinary.com/miy/i/0.png) - [GNU Social](https://gnu.io/social/)
 - 1 - ![アイコン](https://res.cloudinary.com/miy/i/1.png) - [Mastodon](https://joinmastodon.org/) For Japan
 - 2 - ![アイコン](https://res.cloudinary.com/miy/i/2.png) - [Mastodon](https://joinmastodon.org/) For Global
