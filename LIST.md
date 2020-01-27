@@ -17,8 +17,8 @@
 - (今のところは)配信の予定はありません。
 - TSVで我慢して下さい。
 
-## データの説明。
-### [0] SNSの種類オフセット 
+## データのオフセット。
+### [0] SNSの種類(FSNS)
 - - [0][0]にはバージョンとライセンスが載ります。
 - 0 - ![アイコン](https://res.cloudinary.com/miy/i/0.png) - [GNU Social](https://gnu.io/social/)
 - 1 - ![アイコン](https://res.cloudinary.com/miy/i/1.png) - [Mastodon](https://joinmastodon.org/) For Japan
