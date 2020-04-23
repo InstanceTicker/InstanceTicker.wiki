@@ -1,4 +1,8 @@
 # #InstanceTicker Wiki
+
+- 現在、Wiki 更新はストップ気味です。
+- 古い情報だったりするので、ご了承下さい。
+
 ![インスタンス・ティッカー](https://res.cloudinary.com/weep/image/upload/v1565850152/it/title.png)
 ![InstanceTicker](https://res.cloudinary.com/weep/image/upload/v1551123733/it/InstanceTicker.png)
 
