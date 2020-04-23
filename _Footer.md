@@ -1,3 +1,7 @@
+# 重要なお知らせ
+- 現在、Wiki 更新はストップ気味です。
+- 古い情報だったりするので、ご了承下さい。
+
 # みよんみよん
 
 ![みよんみよん](https://res.cloudinary.com/weep/image/upload/c_scale,w_128/v1549292252/img/myonmyon.gif)
