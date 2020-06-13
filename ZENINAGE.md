@@ -3,9 +3,6 @@
 
 ***
 
-
-- <a href="https://liberapay.com/" target="_blank"><img src="https://res.cloudinary.com/weep/image/upload/c_scale,w_16/v1580098724/icon/lp.png" border="0" title="Liberapay" alt="Liberapay"></a> : [weep](https://liberapay.com/weep/donate) (Liberapay)
-
 - <a href="https://liberapay.com/" target="_blank"><img src="https://res.cloudinary.com/weep/image/upload/c_scale,w_16/v1547097118/icon/kyash.png" border="0" title="kyash" alt="kyash"></a> : [weep](https://res.cloudinary.com/weep/image/upload/c_scale,w_512/v1554298532/icon/kyashqr.jpg) (kyash)
 
 - <a href="https://www.bitcoin.org/" target="_blank"><img src="https://res.cloudinary.com/weep/image/upload/c_scale,w_16/v1514034102/icon/bitc.png" border="0" title="Bitcoin" alt="Bitcoin"></a> : `32iENukys65NAgDAw51Htk3Lx3jemJVNEv` (Bitcoin / Bitcoin cash)
