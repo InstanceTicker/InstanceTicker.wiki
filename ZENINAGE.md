@@ -3,6 +3,4 @@
 
 ***
 
-- ここに書くと修正面倒だったので、以下のページからお願いします。
-
-- <a href="https://weep.jp/tip" target="_blank">支援方法一覧</a>
+- <a href="https://weep.jp/tip" target="_blank">weepjp への 支援方法</a>
