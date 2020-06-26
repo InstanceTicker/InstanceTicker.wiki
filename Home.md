@@ -11,8 +11,4 @@
 ***
 ![InstanceTicker Wiki タイトルデザイン案（１）](https://res.cloudinary.com/weep/image/upload/v1549301084/img/InstanceTickerWiki.png)
 
-
-***
-![Mastodon](https://res.cloudinary.com/weep/image/upload/c_scale,w_640/v1549221096/img/2019-02-04-03.png)
-
 ***
