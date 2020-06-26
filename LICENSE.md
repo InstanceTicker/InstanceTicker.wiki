@@ -4,13 +4,14 @@
 ***
 
 ## 各種ライセンス
-- ライセンスは「ソースコード」「外観および画像」で別途になってます。
+- ライセンスは、モノによって別途になってますのご注意下さい。
 
 ## ソースコードに関するライセンス
 ## #InstanceTicker CSS
 - #InstanceTicker の CSS のソースコードは以下のライセンスです。
 ```text
 Copyright ©2018 kyori19, ©2018-2020 weepjp. Released under the MIT license https://opensource.org/licenses/MIT
+Special Thanks 
 URL: https://github.com/MiyonMiyon/InstanceTicker/
 ```
 
@@ -21,9 +22,9 @@ Copyright ©2018-2019 MiyonMiyon. Released under the MIT license https://opensou
 URL: https://github.com/MiyonMiyon/InstanceTicker_list/
 ```
 ## #InstanceTicker_userjs 
-- #InstanceTicker の TSV のソースコードは以下のライセンスです。
+- #InstanceTicker の ユーザースクリプトのソースコードは以下のライセンスです。
 ```text
-Copyright ©2018-2019 MiyonMiyon. Released under the MIT license https://opensource.org/licenses/MIT
+Copyright ©2018-2019 MiyonMiyon. GPL-3.0 License https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ```
 
@@ -31,7 +32,7 @@ URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ***
 ## 外観デザインに関する使用ライセンス
 ## #InstanceTicker 外観デザイン
-- 画像は対象外です。後述を参照してください。
+- ※画像は対象外です。後述を参照してください。
 ```text
 Copyright ©2018-2019 MiyonMiyon. Released under the MIT license https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_design/
@@ -39,7 +40,7 @@ URL: https://github.com/MiyonMiyon/InstanceTicker_design/
 
 
 ## #InstanceTicker [MiyonMiyon](MIYON)
-- みよんみよんは、クリエイティブ・コモンズ BY 4.0 ライセンスですが、#InstanceTicker の使用目的に限り、表示の省略は認められています。
+- みよんみよんは、クリエイティブ・コモンズ BY 4.0 ライセンスです。
 ```text
 #InstanceTicker MiyonMiyon by ©2019 MiyonMiyon. CC BY 4.0
 URL: https://github.com/MiyonMiyon/MiyonMiyon
@@ -56,8 +57,7 @@ URL: https://github.com/MiyonMiyon/MiyonMiyon
 
 ## #InstanceTicker PHP Source
 - 一時期、GitHub で公開しました（2018年12月10日～2019年01月15日）が、現在は公開をやめました。
-- 現時点では、PHP ソースの範囲は、プロプライエタリライセンスです。
-- 今後、PHP ソースの公開予定はありませんが、公開希望者は[メールフォーム](https://weep.jp/mail/)のほうでお問い合わせ下さい。
+- 今後、PHP ソースの公開予定はありません。
 ```text
 #InstanceTicker PHP Source ©2019 weepjp
 ```
