@@ -10,6 +10,3 @@
 - - ここでは、 #InstanceTicker をあらゆる方面から解説しています。
 
 ***
-![InstanceTicker Wiki タイトルデザイン案（１）](https://res.cloudinary.com/weep/image/upload/v1549301084/img/InstanceTickerWiki.png)
-
-***
