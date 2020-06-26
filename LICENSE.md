@@ -21,17 +21,17 @@ URL: https://github.com/MiyonMiyon/InstanceTicker/
 Copyright ©2018-2019 MiyonMiyon. Released under the MIT license https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_list/
 ```
-## #InstanceTicker_userjs 
+### #InstanceTicker_userjs 
 - #InstanceTicker の ユーザースクリプトのソースコードは以下のライセンスです。
 ```text
 Copyright ©2018-2019 MiyonMiyon. GPL-3.0 License https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ```
 
-
 ### #InstanceTicker PHP Source
-- 一時期、GitHub で公開しました（2018年12月10日～2019年01月15日）が、現在は公開をやめました。
-- 今後、PHP ソースの公開予定はありません。
+- #InstanceTicker 本体の PHP ソースコード。
+- - 一時期、GitHub で公開しました（2018年12月10日～2019年01月15日）が、現在は公開をやめました。
+- - 今後、PHP ソースの公開予定はありません。
 ```text
 #InstanceTicker PHP Source ©2019 weepjp
 ```
