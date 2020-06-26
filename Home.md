@@ -1,5 +1,6 @@
 # 重要なお知らせ
-- Wiki まとめ直し中につき、記事減らしました。
+- Wiki まとめ直し中につき、しばらくお待ち下さい。
+- 過去の記事は git clone して手元にありますが、大幅に事情が変更しているので、当分絶賛作成中です。
 
 # #InstanceTicker Wiki
 ![インスタンス・ティッカー](https://res.cloudinary.com/weep/it/title.png)
