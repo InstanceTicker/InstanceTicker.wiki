@@ -2,7 +2,7 @@
 
 # みよんみよん
 
-![みよんみよん](https://res.cloudinary.com/weep/image/upload/c_scale,w_128/v1549292252/img/myonmyon.gif)
+![InstanceTicker Wiki](https://res.cloudinary.com/weep/image/upload/v1549301084/img/InstanceTickerWiki.png)
 
 - [みよんみよん](MIYON)
 
