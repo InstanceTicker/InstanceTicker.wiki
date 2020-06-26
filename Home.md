@@ -1,6 +1,5 @@
 # 重要なお知らせ
-- 現在、Wiki 更新はストップ気味です。
-- 古い情報だったりするので、ご了承下さい。
+- Wiki まとめ直し中につき、記事減らしました。
 
 # #InstanceTicker Wiki
 ![インスタンス・ティッカー](https://res.cloudinary.com/weep/image/upload/v1565850152/it/title.png)
