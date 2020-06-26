@@ -1,1 +1,0 @@
-- [InstanceTicker_list](LIST) に移動しました。。。
