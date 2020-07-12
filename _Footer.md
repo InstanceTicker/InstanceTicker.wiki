@@ -1,6 +1,10 @@
-
-# #InstanceTicker Wiki
+# メニュー
 ![インスタンス・ティッカー](https://res.cloudinary.com/weep/it/title.png)
+- [InstanceTicker](InstanceTicker)
+- - [InstanceTicker_list](InstanceTicker_list)
+- [InstanceTicker_design](InstanceTicker_design)
+- - [InstanceTicker_type](InstanceTicker_type)
+- - [InstanceTicker_userjs](InstanceTicker_userjs)
 
 # お知らせ
 - 現在筆記中。。。
