@@ -2,9 +2,9 @@
 
 # みよんみよん
 
-![InstanceTicker Wiki](https://res.cloudinary.com/weep/image/upload/v1549301084/img/InstanceTickerWiki.png)
+![InstanceTicker](https://res.cloudinary.com/weep/c_scale,h_360,w_640/v1593187493/it/it0020_1.png)
 
-- [みよんみよん](MIYON)
+- [みよんみよん](MiyonMiyon)
 
 "[#InstanceTicker wiki](/MiyonMyon/InstanceTicker/wiki)" (C) 2019 [MiyonMiyon](https://github.com/MiyonMiyon) CC BY 4.0 ![この Wiki は クリエイティブ・コモンズ 表示 4.0 国際 ライセンスの下に提供されています。](https://i.creativecommons.org/l/by/4.0/80x15.png)
 
