@@ -7,6 +7,7 @@
 - [InstanceTicker_design](InstanceTicker_design)
 - - [InstanceTicker_type](InstanceTicker_type)
 - - [InstanceTicker_userjs](InstanceTicker_userjs)
+- [LICENSE](LICENSE)
 
 ***
 
