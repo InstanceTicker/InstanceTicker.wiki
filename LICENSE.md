@@ -67,5 +67,3 @@ URL: https://github.com/MiyonMiyon/MiyonMiyon
 ```text
 #InstanceTicker wiki ©2019 MiyonMiyon CC BY 4.0
 ```
-
-***
