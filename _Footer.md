@@ -2,6 +2,8 @@
 
 # メニュー
 ![インスタンス・ティッカー](https://res.cloudinary.com/weep/it/title.png)
+
+- [Home](Home)
 - [InstanceTicker](InstanceTicker)
 - - [InstanceTicker_list](InstanceTicker_list)
 - [InstanceTicker_design](InstanceTicker_design)
