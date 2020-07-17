@@ -10,21 +10,23 @@
 ### #InstanceTicker CSS
 - #InstanceTicker の CSS のソースコードは以下のライセンスです。
 ```text
-Copyright ©2018 kyori19, ©2018-2020 weepjp. Released under the MIT license https://opensource.org/licenses/MIT
-Special Thanks 
+Copyright ©2018 kyori19, ©2018-2020 weepjp.
+Released under the MIT license https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker/
 ```
 
 ### #InstanceTicker_list
 - #InstanceTicker の TSV のソースコードは以下のライセンスです。
 ```text
-Copyright ©2018-2019 MiyonMiyon. Released under the MIT license https://opensource.org/licenses/MIT
+Copyright ©2018-2019 MiyonMiyon.
+Released under the MIT license https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_list/
 ```
 ### #InstanceTicker_userjs 
 - #InstanceTicker の ユーザースクリプトのソースコードは以下のライセンスです。
 ```text
-Copyright ©2018-2019 MiyonMiyon. GPL-3.0 License https://opensource.org/licenses/MIT
+Copyright ©2018-2019 MiyonMiyon.
+GPL-3.0 License https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ```
 
@@ -41,7 +43,8 @@ URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ### #InstanceTicker 外観デザイン
 - ※画像は対象外です。後述を参照してください。
 ```text
-Copyright ©2018-2019 MiyonMiyon. Released under the MIT license https://opensource.org/licenses/MIT
+Copyright ©2018-2019 MiyonMiyon.
+Released under the MIT license https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_design/
 ```
 
