@@ -4,17 +4,13 @@
 ![インスタンス・ティッカー](https://res.cloudinary.com/weep/it/title.png)
 
 - [Home](Home)
-- [InstanceTicker](InstanceTicker)
-- - [InstanceTicker_list](InstanceTicker_list)
-- [InstanceTicker_design](InstanceTicker_design)
-- - [InstanceTicker_type](InstanceTicker_type)
-- - [InstanceTicker_userjs](InstanceTicker_userjs)
 - [LICENSE](LICENSE)
 
 ***
 
 # お知らせ
-- 現在筆記中。。。
+- Wiki の更新は終了しました。
+- [リポジトリ](https://github.com/MiyonMiyon/InstanceTicker)を参照下さい
 
 ***
 
