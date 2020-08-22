@@ -50,9 +50,9 @@ URL: https://github.com/MiyonMiyon/InstanceTicker_design/
 
 
 ### #InstanceTicker [MiyonMiyon](MIYON)
-- みよんみよんは、クリエイティブ・コモンズ BY 4.0 ライセンスです。
+- みよんみよんは、クリエイティブ・コモンズ BY-NC 4.0 ライセンスです。
 ```text
-#InstanceTicker MiyonMiyon by ©2019 MiyonMiyon. CC BY 4.0
+#InstanceTicker MiyonMiyon by ©2020 MiyonMiyon. CC-NC BY 4.0
 URL: https://github.com/MiyonMiyon/MiyonMiyon
 ```
 
