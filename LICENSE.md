@@ -10,7 +10,7 @@
 ### #InstanceTicker CSS
 - #InstanceTicker の CSS のソースコードは以下のライセンスです。
 ```text
-Copyright ©2018 kyori19, ©2018-2020 weepjp.
+Copyright ©2018 kyori19, ©2018-2020 MiyonMiyon.
 Released under the MIT license https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker/
 ```
