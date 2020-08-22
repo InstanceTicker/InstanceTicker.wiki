@@ -18,14 +18,14 @@ URL: https://github.com/MiyonMiyon/InstanceTicker/
 ### #InstanceTicker_list
 - #InstanceTicker の TSV のソースコードは以下のライセンスです。
 ```text
-Copyright ©2018-2019 MiyonMiyon.
+Copyright ©2020 MiyonMiyon.
 Released under the MIT license https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_list/
 ```
 ### #InstanceTicker_userjs 
 - #InstanceTicker の ユーザースクリプトのソースコードは以下のライセンスです。
 ```text
-Copyright ©2018-2019 MiyonMiyon.
+Copyright ©2020 MiyonMiyon.
 GPL-3.0 License https://opensource.org/licenses/MIT
 URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ```
@@ -39,18 +39,10 @@ URL: https://github.com/MiyonMiyon/InstanceTicker_userjs/
 ```
 
 ***
-## 外観デザインに関する使用ライセンス
-### #InstanceTicker 外観デザイン
-- ※画像は対象外です。後述を参照してください。
-```text
-Copyright ©2018-2019 MiyonMiyon.
-Released under the MIT license https://opensource.org/licenses/MIT
-URL: https://github.com/MiyonMiyon/InstanceTicker_design/
-```
 
-
-### #InstanceTicker [MiyonMiyon](MIYON)
-- みよんみよんは、クリエイティブ・コモンズ BY-NC 4.0 ライセンスです。
+### #InstanceTicker [MiyonMiyon](https://github.com/MiyonMiyon/MiyonMiyon)
+- <s>みよんみよんは、クリエイティブ・コモンズ BY 4.0 ライセンスです。</s>
+- みよんみよんは、クリエイティブ・コモンズ BY-NC 4.0 ライセンスです(2020年8月22日～)。
 ```text
 #InstanceTicker MiyonMiyon by ©2020 MiyonMiyon. CC-NC BY 4.0
 URL: https://github.com/MiyonMiyon/MiyonMiyon
@@ -68,5 +60,5 @@ URL: https://github.com/MiyonMiyon/MiyonMiyon
 ### #InstanceTicker [Wiki](/MiyonMiyon/InstanceTicker/wiki)
 - 当 Wiki に書かれてる文書は、以下のライセンスです。
 ```text
-#InstanceTicker wiki ©2019 MiyonMiyon CC BY 4.0
+#InstanceTicker wiki ©2019-2020 MiyonMiyon CC BY 4.0
 ```
