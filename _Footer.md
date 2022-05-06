@@ -4,13 +4,11 @@
 ![インスタンス・ティッカー](https://res.cloudinary.com/weep/it/title.png)
 
 - [Home](Home)
-- [LICENSE](LICENSE)
+- [みよんみよん](MiyonMiyon)
 
 ***
 
 # お知らせ
-- Wiki の更新は終了しました。
-- 今までの経緯につきましては、[#InstanceTicker - マストドン日本語ウィキ](https://ja.mstdn.wiki/InstanceTicker)を参照してください。
 - [リポジトリ](https://github.com/MiyonMiyon/InstanceTicker)を参照下さい。
 
 ***
