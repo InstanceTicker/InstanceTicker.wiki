@@ -54,9 +54,9 @@
 - 2020年01月03日 - 著者名を看板娘の MiyonMiyon とし、weep は committer となる。 Cloudinary アカウントを取って（cloud name: miy ）すべての画像をそこに設置。
 - 2020年01月10日 - Cloudinary の 機能を使って アイコンに白枠をつけた Type-2/Type-12 を試験的に追加。
 - 2020年01月12日 - #InstanceTicker のすべての画像を Cloudinary 上に切替完了。　Mastodon 公式アカウントを開設する。
-- 2020年01月13日 - Type-2/Type-12 を正式に追加。。
+- 2020年01月13日 - GitHub Wiki での更新をとりやめ、「マストドン日本語ウィキ」（閉鎖済み）にて、更新履歴を移動させる。 Type-2/Type-12 を正式に追加。。
 - 2020年01月15日 - ユーザースクリプト の ライセンスを GPL v3 に変更。
-- 2020年01月末 - 日本国外インスタンス大手の [QOTO](https://qoto.org/about/) や [koyu.space](https://koyu.space/about/) にて #InstanceTicker が導入された。QOTO が、Favicon がアニメーションしているため、#InstanceTicker では、初アニメーションアイコン設定となった。
+- 2020年01月末日 - 日本国外インスタンス大手の [QOTO](https://qoto.org/about/) や [koyu.space](https://koyu.space/about/) にて #InstanceTicker が導入された。QOTO が、Favicon がアニメーションしているため、#InstanceTicker では、初アニメーションアイコン設定となった。
 - 2020年02月10日 - 通知表示(プラス通知)をデフォルトに設定し、Type-0/Type-1/Type-2 と Type-10/Type-11/Type-12 の差別化はなくなった。
 - 2020年04月01日 - 初のエイプリルフールバージョンを試みる（全てのインスタンスが閉鎖状態の表示になる）。不評につき20時前後で元に戻すこととなった。
 - 2020年06月01日 - CSS配信ドメインを「miy.pw」に変更。。
@@ -112,3 +112,4 @@
 - 2022年03月28日 - 開発者入院につき更新凍結を報告。
 - 2022年04月26日 - 開発者退院につき更新再開を報告。
 - 2022年04月29日 - Mastodon にて数年間タイムライン上に浮上が確認できなかった「Hubzilla」と「Juick」をリストから除外。[リストデータ専用のリポジトリ instances](https://github.com/InstanceTicker/instances)を別途で新設し、非公開であった画像データを公開することとした。画像データの著作権の事情でライセンスは制定していない。
+- 2022年05月07日 - 「マストドン日本語ウィキ」の閉鎖に伴い、更新履歴を当Wiki（GitHub Wiki ）上に復活。
