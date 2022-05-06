@@ -1,3 +1,8 @@
+# #InstanceTicker 更新履歴
+
+![image](https://user-images.githubusercontent.com/3696720/167214130-5101e3d2-4b5e-49e6-8185-f545d076a39a.png)
+
+
 # menu
 - [menu](#menu)
 - [1G #InstanceTicker](#1g--instanceticker)
@@ -13,6 +18,8 @@
 # 1G #InstanceTicker
 
 ## 2018年
+
+![image](https://user-images.githubusercontent.com/3696720/167214867-e1059b30-e980-48fb-bbd7-2c9d8ff8039e.png) ![image](https://user-images.githubusercontent.com/3696720/167213267-9199d6e2-f1a8-4ee0-84b2-5c3d1184f167.png) 
 
 
 - 2018年09月27日 - [小田急don](https://odakyu.app/) のカスタムCSSを見た weepjp が、それを参考に改造していったことが発端となっている。
@@ -30,17 +37,23 @@
 
 
 ## 2019年
+
+![image](https://user-images.githubusercontent.com/3696720/167215450-ec08d35f-1b19-4c5a-acc9-bace043bd8b6.png)
+
 - 2019年01月09日 - 連合タイムライン上で「インスタンス・ステッカー」というグッズ展開が注目されてたため、便乗して InstanceTickerSticker 発売を模索する(翌日の件で模索はたち消えとなる)。
 - 2019年01月10日 - ライセンス問題および、管理者独断設定により第三者の権利や管理が自由ではない問題があるため、やり方を変える必要がある等の指摘がされ、問題解決に向けて方針を変えることに主力を向ける。
 - 2019年01月11日 - ライセンス問題を避けるために、まずは無難な代替アイコンの作成を始める。
 - 2019年01月12日 - 妥協案として、Favicon を表示させることを思いつくが、負荷対策を考慮するためにキャッシュ機能の開発を始める。
 - 2019年01月15日 - 表示名・アイコン・色設定をクリアし、代替アイコンに差し替え。
-- 2019年01月21日 - '''Type-0(代替アイコン表示) / Type-1(Favicon表示)''' 仕様「表示 Type」を決定する。
+- 2019年01月21日 - **Type-0(代替アイコン表示) / Type-1(Favicon表示)** 仕様「表示 Type」を決定する。「Type」の由来は「それぞれ好きなタイプを選べばいい」から。
 - 2019年01月24日 - Favicon キャッシュ機能が正常に動くようになり公開し、PHP構成もいろいろと複雑化したことと、状況をまとめるために、「[InstanceTicker Wiki](https://github.com/InstanceTicker/InstanceTicker/wiki)」(GitHub Wiki上) を開設し、解説ページをすべてそこに移転。
 - 2019年02月02日 - Misskey 用のCSSを作成。
 - 2019年02月03日 - Pleroma 用のCSSを仮作成（複数の問題があるため仮）。
 - 2019年02月09日 - Pleroma 用のCSSの対応を断念し廃止。
 - 2019年02月17日 - 関連商品ステッカー発売（のちに発売中止）。
+
+![image](https://res.cloudinary.com/weep/image/upload/v1551511631/it/mqee_bata_1_0.gif)
+
 - 2019年02月28日 - 文字数の多いインスタンス名では見切れる問題があるため、その対策として、文字が流れるアニメーションを模索。
 - 2019年03月01日 - 文字が流れるアニメーションを導入。
 - 2019年09月28日 - 利便性のためにやむを得ず、代替アイコンを本家のロゴに変更。
@@ -51,6 +64,9 @@
 
 
 ## 2020年
+
+![image](https://res.cloudinary.com/weep/image/upload/v1580104533/it/miyonr.gif) ![image](https://user-images.githubusercontent.com/3696720/167215718-3608cf30-d688-47a6-a0b9-fdfa16d63167.png)
+
 - 2020年01月03日 - 著者名を看板娘の MiyonMiyon とし、weep は committer となる。 Cloudinary アカウントを取って（cloud name: miy ）すべての画像をそこに設置。
 - 2020年01月10日 - Cloudinary の 機能を使って アイコンに白枠をつけた Type-2/Type-12 を試験的に追加。
 - 2020年01月12日 - #InstanceTicker のすべての画像を Cloudinary 上に切替完了。　Mastodon 公式アカウントを開設する。
@@ -92,9 +108,10 @@
 
 ## 2020年
 
-かねてより 1から作り直す意向があり、#Instance'''s'''ticker などの適当な仮名をつけて計画していたが、現在の #MiyonTicker に至っている。
+かねてより 1から作り直す意向があり、#Instance**s**ticker などの適当な仮名をつけて計画していたが、現在の #MiyonTicker に至っている。
 
 - 2020年12月24日 - 後継である #MiyonTicker の開発を発表。
+
 ## 2021年
 
 - 2021年08月31日 - (実際は 30日の 23:55 頃) #InstanceTicker を #MiyonTicker の仕様に移行が完了。名称は #InstanceTicker のまま継続された。
@@ -102,14 +119,19 @@
 - 2021年11月21日 - Lemmy および BookWyrm のインスタンスを追加。
 - 2021年12月09日 - チームとしての MiyonMiyon は解散。ライセンス表記の MiyonMiyon から weepjp に戻った。
 - 2021年12月31日 - 海外からの要望で CloudFlare 無しバージョンの「Ticker Blue」を開設（のちに閉鎖）。
+
 ## 2022年
+
+![image](https://res.cloudinary.com/weep/it/miyon/miyon2022_023.gif)
 
 - 2022年01月07日 - 末尾に CSS 容量を記載。
 - 2022年02月11日 - リストデータの TSV ファイルを GitHub で公開する。[現在の instances](https://github.com/InstanceTicker/instances)。
 - 2022年02月20日 - 「Ticker Blue」の使用状況がゼロであることと、「miy.pw」との並列運営が困難であると判断し、両者ともCloudFlare 無しの「inst.ance.tk」を新設しドメイン移行を発表。
 - 2022年02月25日 - 「itk.pw」ドメインを画像用ドメインに新設。
 - 2022年03月04日 - 「inst.ance.tk」に完全移行完了。
+- 2022年03月12日 - [みよんみよん](MiyonMiyon)のデザインを3Dに一新。
+- 2022年03月23日 - トップページをリニュアル。
 - 2022年03月28日 - 開発者入院につき更新凍結を報告。
 - 2022年04月26日 - 開発者退院につき更新再開を報告。
 - 2022年04月29日 - Mastodon にて数年間タイムライン上に浮上が確認できなかった「Hubzilla」と「Juick」をリストから除外。[リストデータ専用のリポジトリ instances](https://github.com/InstanceTicker/instances)を別途で新設し、非公開であった画像データを公開することとした。画像データの著作権の事情でライセンスは制定していない。
-- 2022年05月07日 - 「マストドン日本語ウィキ」の閉鎖に伴い、更新履歴を当Wiki（GitHub Wiki ）上に復活。
+- 2022年05月07日 - 2020年01月13日 より「マストドン日本語ウィキ」にて、更新履歴の記述をその都度行っていたが、そのサイトが閉鎖に伴い更新履歴をGitHub Wiki上に復活させた。
