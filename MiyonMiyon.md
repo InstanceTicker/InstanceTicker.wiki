@@ -28,7 +28,8 @@
 - 作者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしい。
 
 # キャラクターのライセンス
-- (C)2019-2022 MiyonMiyon.
+- &copy;2022 MiyonMiyon.
+- - ( ※ &copy; weepjp ではありませんので注意してください。)
 
 # 由来
 - #InstanceTicker [API](API_TSV) で、「Misskey」は、オフセット「4」として登録されてるため「よん」の響きから。
