@@ -4,11 +4,11 @@
 ![image](https://user-images.githubusercontent.com/3696720/167214130-5101e3d2-4b5e-49e6-8185-f545d076a39a.png)
 
 
-- [menu](#menu)
-- [2G #MiyonTicker](#2g--miyonticker)
-  * [2020年](#2020-)
-  * [2021年](#2021-)
-  * [2022年](#2022-)
+# Menu
+- [2G #MiyonTicker](#2g-miyonticker)
+  * [2020年](#2020年)
+  * [2021年](#2021年)
+  * [2022年](#2022年)
 
 
 # 2G #MiyonTicker
