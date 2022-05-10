@@ -29,7 +29,7 @@
 
 - 2018年10月06日 - [小田急don](https://odakyu.app/)管理者との協議の末、雑な配布は避け、Firebase Hosting でCSSを設置し「インスタンス管理者向け」という形で配信開始。その際のライセンスはクリエイティブ・コモンズだった。
 
-![image](https://user-images.githubusercontent.com/3696720/167595152-236f63c8-1534-4ba9-8c3e-d9ff47b9c1a9.png)
+![image](https://user-images.githubusercontent.com/3696720/167605573-bb7af1e8-9d03-44a6-8907-f3f944ec23bc.png) ![image](https://user-images.githubusercontent.com/3696720/167595152-236f63c8-1534-4ba9-8c3e-d9ff47b9c1a9.png)
 
 - 2018年10月18日 - 使用サーバーを、Firebase Hosting から スターサーバーとさくらサーバーのウェブアクセラレータへ変更。
 - 2018年10月21日 - ブラウザ拡張機能（ユーザースクリプト）にも用途拡大。
