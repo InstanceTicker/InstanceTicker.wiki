@@ -25,6 +25,9 @@
 ![image](https://user-images.githubusercontent.com/3696720/167607360-d72c9b08-94b7-46cd-a95b-7838e5ae5bce.png) ![image](https://user-images.githubusercontent.com/3696720/167599926-3d7a5ad4-a1f6-4560-8820-7336cb1fabb0.png)
 
 - 2018年09月27日 - [小田急don](https://odakyu.app/) のカスタムCSSを見た weepjp が、それを参考に改造していったことが発端となっている。
+
+![image](https://user-images.githubusercontent.com/3696720/167705995-657be2c9-310c-4b32-b90a-bb1371fe15e5.png)
+
 - 2018年10月02日 - 作業フォルダには「インスタンススステッカー」と仮称をつけていた。実験に使用したサーバーは Cloudinary だった。
 - 2018年10月05日 - #InstanceTickerに名称変更。「ステッカー」だと座りが悪いということで、響きが近い「ティッカー」とされた。
 
