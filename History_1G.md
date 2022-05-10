@@ -1,5 +1,7 @@
 # #InstanceTicker (1世代目) 更新履歴
 - 最初の名前は「インスタンススステッカー」だった。
+- 当記事は「1世代目」当時の更新履歴であり、現在の状況とは異なる事情となっておりますので、ご了承下さい。
+- - OpenSticker と TheDesk に対応していた時代は懐かしいな。。。
 
 
 ![image](https://user-images.githubusercontent.com/3696720/167214130-5101e3d2-4b5e-49e6-8185-f545d076a39a.png)
