@@ -38,7 +38,8 @@
 
 - 2018年11月27日 - インスタンスリスト数が500箇所以上に。
 
-![image](https://user-images.githubusercontent.com/3696720/167588505-14e42e9e-2566-4f38-822e-8eeda4f0e1c1.png)
+![image](https://user-images.githubusercontent.com/3696720/167625215-b14275c7-7ec0-4415-9fa7-19a90b949dd3.png) 
+![image](https://user-images.githubusercontent.com/3696720/167624856-252a65cf-7196-445d-a51e-cc08c395b57d.png)
 
 - 2018年12月09日 - 鯖缶工場 の Discord でのやり取りがきっかけで、閲覧アプリでの搭載の実現化に向け、API （ただの tsv (タブ文字区切り)方式のテキストファイル。）を急遽用意し、Android用クライアントの Subway Tooter さらには、デスクトップ用クライアントの TheDesk の表示機能として搭載された。
 
