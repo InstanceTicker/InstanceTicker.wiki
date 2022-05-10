@@ -3,16 +3,17 @@
 
 ![image](https://user-images.githubusercontent.com/3696720/167214130-5101e3d2-4b5e-49e6-8185-f545d076a39a.png)
 
-# 
-
-![image](https://user-images.githubusercontent.com/3696720/167689285-9a274c85-b4a9-4b83-87dd-f6c7eed591e0.png)
 
 # Menu
+- [Typeリスト表](#Typeリスト表)
 - [更新履歴](#更新履歴)
   * [2020年](#2020年)
   * [2021年](#2021年)
   * [2022年](#2022年)
 
+# Typeリスト表
+
+![image](https://user-images.githubusercontent.com/3696720/167691209-66b3a595-52b7-4740-b8fc-4ac80392e49f.png)
 
 # 更新履歴
 
