@@ -15,7 +15,7 @@
 
 # Typeリスト表
 
-![image](https://user-images.githubusercontent.com/3696720/167690653-8f9fd4fc-4a0e-4a73-a4f3-9d042fbf0656.png)
+![image](https://user-images.githubusercontent.com/3696720/167690837-0806794e-e321-4eb7-8a3c-a7d15ab06364.png)
 
 
 # 更新履歴
