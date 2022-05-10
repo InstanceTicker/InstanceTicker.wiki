@@ -52,7 +52,7 @@
 - 2019年02月09日 - Pleroma 用のCSSの対応を断念し廃止。
 - 2019年02月17日 - 関連商品ステッカー発売（のちに発売中止）。
 
-![image](https://res.cloudinary.com/weep/image/upload/v1551511631/it/mqee_bata_1_0.gif)
+![image](https://res.cloudinary.com/weep/it/mqee_bata_1_0_.gif)
 
 - 2019年02月28日 - 文字数の多いインスタンス名では見切れる問題があるため、その対策として、文字が流れるアニメーションを模索。
 - 2019年03月01日 - 文字が流れるアニメーションを導入。
@@ -65,7 +65,7 @@
 
 ## 2020年
 
-![image](https://res.cloudinary.com/weep/image/upload/v1580104533/it/miyonr.gif) ![image](https://user-images.githubusercontent.com/3696720/167215718-3608cf30-d688-47a6-a0b9-fdfa16d63167.png)
+![image](https://res.cloudinary.com/weep/it/miyon_g1.gif)
 
 - 2020年01月03日 - 著者名を看板娘の MiyonMiyon とし、weep は committer となる。 Cloudinary アカウントを取って（cloud name: miy ）すべての画像をそこに設置。
 - 2020年01月10日 - Cloudinary の 機能を使って アイコンに白枠をつけた Type-2/Type-12 を試験的に追加。
@@ -80,12 +80,11 @@
 - 2020年07月16日 - CSS変数を採用し、1.4MB 超えから 1MB未満の容量削減に成功。
 - 2020年07月18日 - 「wee.jp」がアクセスできない状態となり、予定より早く23日頃から 410 を返すこととなった。
 - 2020年07月18日 - 画像URLを miy.pw 上に変更。
-- 2020年07月28日 - TheDesk の作者 Cutls P 氏が、代替となる「OpenSticker」を公開したことに伴い、TheDesk は「OpenSticker」に移行。
+- 2020年07月28日 - TheDesk の作者 Cutls P 氏が、代替となる「OpenSticker」を公開したことに伴い、TheDesk および SubwayTooter は「OpenSticker」に移行された。
 - 2020年07月30日 - Misskey フォークの「めいすきー」 が「インスタンス情報」として #InstanceTicker の代替機能が搭載された。
 - 2020年07月31日 - 「OpenSticker」が公開したことに伴い API を 2020年10月06日に廃止することを告知。Type 個別にバージョン表示用イラストが設定される。
-- 2020年09月01日 - 鯖の不調によってたびたび投稿できなくなる致命的な現象に陥り、Mastodon「miyon.miyon.org」を開設し公式アカウントを移転。
+- 2020年09月01日 - 「miyon.net」鯖の不調によってたびたび投稿できなくなる致命的な現象に陥り、Mastodon「miyon.miyon.org」を開設し公式アカウントを移転。
 - 2020年09月21日 - 「Prismo」「Plume」「Dolphin」「PSH」「gup.pe」をリストから除外（「Prismo」「Plume」「Dolphin」はのちにリストに再浮上）。
-- 2020年09月30日 - API 廃止に先駆けて、SubwayTooter は「OpenSticker」に移行された。
 - 2020年10月06日 - 2周年。API を廃止（多忙であったため、廃止の完了は11日なった）。これにより、CSS のみの提供となる。
 - 2020年10月11日 - セキュリティソフト(ESET)および、ブラウザのブラックリストに掲載されたドメインについては、非表示とする判断を下した。
 - 2020年10月16日 - 画像を WebP 形式にする課題を打ち出した。
@@ -108,12 +107,11 @@
 
 ## 2020年
 
-かねてより 1から作り直す意向があり、#Instance**s**ticker などの適当な仮名をつけて計画していたが、現在の #MiyonTicker に至っている。
-
+- かねてより 1から作り直す意向があり、#Instance**s**ticker などの適当な仮名をつけて計画していたが、#MiyonTicker に至っている。
 - 2020年12月24日 - 後継である #MiyonTicker の開発を発表。
 
 ## 2021年
-
+- 2021年02月09日 - インスタンスリストのデータベース（SQLite）移植作業が行われた。エントリー日（entry）が未確定の場合はこの日付になっている。[現在の instances](https://github.com/InstanceTicker/instances) である。
 - 2021年08月31日 - (実際は 30日の 23:55 頃) #InstanceTicker を #MiyonTicker の仕様に移行が完了。名称は #InstanceTicker のまま継続された。
 - 2021年11月01日 - みよんみよんが運営チームから卒業し、ただのマスコットキャラクターとなる。
 - 2021年11月21日 - Lemmy および BookWyrm のインスタンスを追加。
@@ -122,13 +120,13 @@
 
 ## 2022年
 
-![image](https://res.cloudinary.com/weep/it/miyon/miyon2022_023.gif)
-
-- 2022年01月07日 - 末尾に CSS 容量を記載。
+- 2022年01月07日 - CSSの末尾に CSS 容量を記載（たまに数値がおかしくなるバグがある）。
 - 2022年02月11日 - リストデータの TSV ファイルを GitHub で公開する。[現在の instances](https://github.com/InstanceTicker/instances)。
 - 2022年02月20日 - 「Ticker Blue」の使用状況がゼロであることと、「miy.pw」との並列運営が困難であると判断し、両者ともCloudFlare 無しの「inst.ance.tk」を新設しドメイン移行を発表。
 - 2022年02月25日 - 「itk.pw」ドメインを画像用ドメインに新設。
 - 2022年03月04日 - 「inst.ance.tk」に完全移行完了。
+
+![image](https://res.cloudinary.com/weep/it/miyon_3d.gif)
 - 2022年03月12日 - [みよんみよん](MiyonMiyon)のデザインを3Dに一新。
 - 2022年03月23日 - トップページをリニュアル。
 - 2022年03月28日 - 開発者入院につき更新凍結を報告。
