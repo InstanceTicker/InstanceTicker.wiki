@@ -31,6 +31,8 @@
 
 ## 2022年
 
+![image](https://user-images.githubusercontent.com/3696720/167602716-ba3764b3-5955-4e6e-8115-b579093aff28.png)
+
 - 2022年01月07日 - CSSの末尾に CSS 容量を記載（たまに数値がおかしくなるバグがある）。
 - 2022年02月11日 - リストデータの TSV ファイルを GitHub で公開する。[現在の instances](https://github.com/InstanceTicker/instances)。
 - 2022年02月20日 - 「Ticker Blue」の使用状況がゼロであることと、「miy.pw」との並列運営が困難であると判断し、両者ともCloudFlare 無しの「inst.ance.tk」を新設しドメイン移行を発表。
