@@ -17,8 +17,7 @@
 
 ## 2018年
 
-![image](https://user-images.githubusercontent.com/3696720/167214867-e1059b30-e980-48fb-bbd7-2c9d8ff8039e.png) ![image](https://user-images.githubusercontent.com/3696720/167213267-9199d6e2-f1a8-4ee0-84b2-5c3d1184f167.png) 
-
+![image](https://user-images.githubusercontent.com/3696720/167214867-e1059b30-e980-48fb-bbd7-2c9d8ff8039e.png)
 
 - 2018年09月27日 - [小田急don](https://odakyu.app/) のカスタムCSSを見た weepjp が、それを参考に改造していったことが発端となっている。
 - 2018年10月02日 - 作業フォルダには「インスタンススステッカー」と仮称をつけていた。実験に使用したサーバーは Cloudinary だった。
@@ -29,8 +28,10 @@
 - 2018年10月25日 - greasyfork で、ブラウザ拡張機能用スクリプトを公開。
 - 2018年11月05日 - Mastodon 2.6.x以降における「Content-Security-Policy」導入につき、外部鯖のCSS読み込みに難儀の意見が殺到したため、コピペ用の発行ページを開放。開発者のweepは、自身のお一人様インスタンスではこの発行ページを個人的に利用していた。
 - 2018年11月08日 - [小田急don](https://odakyu.app/)との協議により、GitHub でリポジトリ公開するとともに、「MITライセンス」に変更。
-- 2018年11月18日 - 450箇所以上のインスタンス名の表示に対応。
-- 2018年11月27日 - 500箇所以上のインスタンス名の表示に対応。
+
+![image](https://user-images.githubusercontent.com/3696720/167213267-9199d6e2-f1a8-4ee0-84b2-5c3d1184f167.png) 
+
+- 2018年11月27日 - インスタンスリスト数が500箇所以上に。
 
 ![image](https://user-images.githubusercontent.com/3696720/167588505-14e42e9e-2566-4f38-822e-8eeda4f0e1c1.png)
 
