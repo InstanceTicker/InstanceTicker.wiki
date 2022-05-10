@@ -5,14 +5,20 @@
 
 ![image](https://user-images.githubusercontent.com/3696720/167214130-5101e3d2-4b5e-49e6-8185-f545d076a39a.png)
 
-# menu
-- [1G #InstanceTicker](#1g-instanceticker)
+# Menu
+- [Typeリスト表](#Typeリスト表)
+- [更新履歴](#更新履歴)
   * [2018年](#2018年)
   * [2019年](#2019年)
   * [2020年](#2020年)
   * [2021年](#2021年)
 
-# 1G #InstanceTicker
+# Typeリスト表
+
+![image](https://user-images.githubusercontent.com/3696720/167690653-8f9fd4fc-4a0e-4a73-a4f3-9d042fbf0656.png)
+
+
+# 更新履歴
 
 ## 2018年
 
