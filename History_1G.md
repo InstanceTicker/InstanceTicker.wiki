@@ -8,12 +8,11 @@
 
 
 # menu
-- [menu](#menu)
-- [1G #InstanceTicker](#1g--instanceticker)
-  * [2018年](#2018-)
-  * [2019年](#2019-)
-  * [2020年](#2020-)
-  * [2021年](#2021-)
+- [1G #InstanceTicker](#1g-instanceticker)
+  * [2018年](#2018年)
+  * [2019年](#2019年)
+  * [2020年](#2020年)
+  * [2021年](#2021年)
 
 # 1G #InstanceTicker
 
