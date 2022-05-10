@@ -19,11 +19,14 @@
 
 ## 2018年
 
-![image](https://user-images.githubusercontent.com/3696720/167214867-e1059b30-e980-48fb-bbd7-2c9d8ff8039e.png)
+![image](https://user-images.githubusercontent.com/3696720/167599926-3d7a5ad4-a1f6-4560-8820-7336cb1fabb0.png)
 
 - 2018年09月27日 - [小田急don](https://odakyu.app/) のカスタムCSSを見た weepjp が、それを参考に改造していったことが発端となっている。
 - 2018年10月02日 - 作業フォルダには「インスタンススステッカー」と仮称をつけていた。実験に使用したサーバーは Cloudinary だった。
 - 2018年10月05日 - #InstanceTickerに名称変更。「ステッカー」だと座りが悪いということで、響きが近い「ティッカー」とされた。
+
+![image](https://user-images.githubusercontent.com/3696720/167214867-e1059b30-e980-48fb-bbd7-2c9d8ff8039e.png)
+
 - 2018年10月06日 - [小田急don](https://odakyu.app/)管理者との協議の末、雑な配布は避け、Firebase Hosting でCSSを設置し「インスタンス管理者向け」という形で配信開始。その際のライセンスはクリエイティブ・コモンズだった。
 
 ![image](https://user-images.githubusercontent.com/3696720/167595152-236f63c8-1534-4ba9-8c3e-d9ff47b9c1a9.png)
