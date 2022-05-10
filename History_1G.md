@@ -3,9 +3,7 @@
 - 当記事は「1世代目」当時の更新履歴であり、現在の状況とは異なる事情となっておりますので、ご了承下さい。
 - - 当時は、 SubwayTooter と TheDesk に対応していた時代でした（現在は異なります）。。。
 
-
 ![image](https://user-images.githubusercontent.com/3696720/167214130-5101e3d2-4b5e-49e6-8185-f545d076a39a.png)
-
 
 # menu
 - [1G #InstanceTicker](#1g-instanceticker)
@@ -18,7 +16,7 @@
 
 ## 2018年
 
-![image](https://user-images.githubusercontent.com/3696720/167599926-3d7a5ad4-a1f6-4560-8820-7336cb1fabb0.png)
+![image](https://user-images.githubusercontent.com/3696720/167607360-d72c9b08-94b7-46cd-a95b-7838e5ae5bce.png) ![image](https://user-images.githubusercontent.com/3696720/167599926-3d7a5ad4-a1f6-4560-8820-7336cb1fabb0.png)
 
 - 2018年09月27日 - [小田急don](https://odakyu.app/) のカスタムCSSを見た weepjp が、それを参考に改造していったことが発端となっている。
 - 2018年10月02日 - 作業フォルダには「インスタンススステッカー」と仮称をつけていた。実験に使用したサーバーは Cloudinary だった。
