@@ -1,4 +1,4 @@
-# #InstanceTicker 更新履歴
+# #InstanceTicker (1世代目) 更新履歴
 
 ![image](https://user-images.githubusercontent.com/3696720/167214130-5101e3d2-4b5e-49e6-8185-f545d076a39a.png)
 
