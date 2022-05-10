@@ -15,10 +15,13 @@
 
 ## 2020年
 
-- かねてより 1から作り直す意向があり、#Instance**s**ticker などの適当な仮名をつけて計画していたが、#MiyonTicker に至っている。
+- かねてより 1から作り直す意向があり、#Instance<u>s</u>ticker などの適当な仮名をつけて計画していたが、#MiyonTicker に至っている。
 - 2020年12月24日 - 後継である #MiyonTicker の開発を発表。
 
 ## 2021年
+
+![image](https://user-images.githubusercontent.com/3696720/167601804-82851d3a-ded4-4e71-ac53-605f9b27eca8.png)
+
 - 2021年02月09日 - インスタンスリストのデータベース（SQLite）移植作業が行われた。エントリー日（entry）が未確定の場合はこの日付になっている。[現在の instances](https://github.com/InstanceTicker/instances) である。
 - 2021年08月31日 - (実際は 30日の 23:55 頃) #InstanceTicker を #MiyonTicker の仕様に移行が完了。名称は #InstanceTicker のまま継続された。
 - 2021年11月01日 - みよんみよんが運営チームから卒業し、ただのマスコットキャラクターとなる。
