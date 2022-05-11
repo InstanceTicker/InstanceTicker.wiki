@@ -25,7 +25,7 @@
 - Misskey の 代替アイコン として作成。
 - 猫耳ヘッドホンは、Misskey における「このアカウントはcatです」を有効にすると投稿文を猫語に変換し、アイコンには猫耳がつく仕様のため、その猫耳に由来する。
 - 当初は[藍ちゃ（Misskey の看板娘）](https://藍.moe/) 同様に茶髪だったが、差別化のため、Misskey の Favicon（Mi）の色をした髪の色にした。
-- キャラクター原案者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしい。
+- キャラクター原案者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしく、動画本編を見れば正体は深緑色のカツラをかぶった黒髪であることがわかる。
 
 # キャラクターのライセンス
 - &copy;2022 MiyonMiyon.
