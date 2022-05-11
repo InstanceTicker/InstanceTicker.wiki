@@ -5,7 +5,7 @@
 # #InstanceTicker サイトマップ
 
 - [inst.ance.tk](https://inst.ance.tk/) - トップページ。
-- [inst.ance.tk](https://inst.ance.tk/#about) - アバウト。 
+- [ABOUT](https://inst.ance.tk/#about) - 説明。
 - - Type:0 - [CSS](https://inst.ance.tk/css/0.htm#css) | [USER.JS](https://inst.ance.tk/css/0.htm#userjs) | [LIST](https://inst.ance.tk/css/0.php) | 
 - - Type:1 - [CSS](https://inst.ance.tk/css/1.htm#css) | [USER.JS](https://inst.ance.tk/css/1.htm#userjs) | [LIST](https://inst.ance.tk/css/1.php) | 
 - - Type:2 - [CSS](https://inst.ance.tk/css/2.htm#css) | [USER.JS](https://inst.ance.tk/css/2.htm#userjs) | [LIST](https://inst.ance.tk/css/2.php) | 
