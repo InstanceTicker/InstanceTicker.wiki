@@ -2,8 +2,18 @@
 
 ***
 
-# 稼働中のサーバー
+# #InstanceTicker サイトマップ
 
-  * [inst.ance.tk](https://inst.ance.tk/) - 2022年03月04日から稼働中の #InstanceTicker 設置サーバー。使用サーバーは純粋な mixhost である。
+- [inst.ance.tk](https://inst.ance.tk/) - トップページ。
+- [inst.ance.tk](https://inst.ance.tk/#about) - アバウト。 
+- - Type:0 - [CSS](https://inst.ance.tk/css/0.htm#css) | [USER.JS](https://inst.ance.tk/css/0.htm#userjs) | [LIST](https://inst.ance.tk/css/0.php) | 
+- - Type:1 - [CSS](https://inst.ance.tk/css/1.htm#css) | [USER.JS](https://inst.ance.tk/css/1.htm#userjs) | [LIST](https://inst.ance.tk/css/1.php) | 
+- - Type:2 - [CSS](https://inst.ance.tk/css/2.htm#css) | [USER.JS](https://inst.ance.tk/css/2.htm#userjs) | [LIST](https://inst.ance.tk/css/2.php) | 
+- - Type:3 - [CSS](https://inst.ance.tk/css/3.htm#css) | [USER.JS](https://inst.ance.tk/css/3.htm#userjs) | [LIST](https://inst.ance.tk/css/3.php) | 
+
+# Typeリスト表
+
+![image](https://user-images.githubusercontent.com/3696720/167691209-66b3a595-52b7-4740-b8fc-4ac80392e49f.png)
+
 
 ***
