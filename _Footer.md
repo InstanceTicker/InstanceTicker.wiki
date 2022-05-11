@@ -6,7 +6,7 @@
 
 ***
 
-- [Wiki Home](Home)
+- [ウィキメニュー](Home)
 - [更新履歴](History)
   * [1世代目](1stGeneration) - 2018年10月～2021年8月
   * [2世代目](2ndGeneration) - 2021年～
