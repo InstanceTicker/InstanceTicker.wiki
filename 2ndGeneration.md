@@ -51,4 +51,10 @@
 - 2022年04月26日 - 開発者退院につき更新再開を報告。
 - 2022年04月29日 - Mastodon にて数年間タイムライン上に浮上が確認できなかった「Hubzilla」と「Juick」をリストから除外。[リストデータ専用のリポジトリ instances](https://github.com/InstanceTicker/instances)を別途で新設し、非公開であった画像データを公開することとした。画像データの著作権の事情でライセンスは制定していない。
 - 2022年05月07日 - 「マストドン日本語ウィキ」において 2020年01月13日 から、「#InstanceTicker」の更新履歴やあらゆる解説の記述をその都度おこなってっていたが、そのサイトが閉鎖されたことに伴い、更新履歴を GitHub Wiki 上に復活させた（内容は「マストドン日本語ウィキ」の記述を参考に修正・加筆したものとなっている）。
-- 2022年06月08日 (miy.pw)[https://miy.pw/]を復帰。[Qoto.org](https://qoto.org/) がための措置。基本的に [inst.ance.tk](https://inst.ance.tk/) と同様だがCSS や ユーザースクリプトのURLは、[inst.ance.tk](https://inst.ance.tk/) に誘導するようになっている。
+- 2022年05月20日 - スタートボタンメニュー下部のバージョン表示に、みよんみよんを表示させるテスト。
+
+![image](https://user-images.githubusercontent.com/3696720/173625910-b32a138b-780d-4158-8072-1c8971d1881a.png)
+- 2022年06月04日 - スタートボタンメニュー下部のバージョン表示に、みよんみよんをランダム表示させ、アップデートが確認されると「UPDATE!」と表示される。
+
+![image](https://user-images.githubusercontent.com/3696720/173625013-9b64a9f4-3191-4851-b643-bdea7869947d.png)
+- 2022年06月08日 - [miy.pw](https://miy.pw/)を復帰。[Qoto.org](https://qoto.org/) がための措置。基本的に [inst.ance.tk](https://inst.ance.tk/) と同様だがCSS や ユーザースクリプトのURLは、[inst.ance.tk](https://inst.ance.tk/) に誘導するようになっている。
