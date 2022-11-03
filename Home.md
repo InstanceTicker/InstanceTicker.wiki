@@ -2,7 +2,7 @@
 
 ***
 
-<img src="https://raw.githubusercontent.com/InstanceTicker/InstanceTicker/master/itk.svg"  width="64" height="64">
+<img src="https://raw.githubusercontent.com/InstanceTicker/InstanceTicker/master/itk.svg"  width="128" height="128">
 
 ***
 
