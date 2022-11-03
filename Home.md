@@ -1,4 +1,8 @@
-#　<img src="https://raw.githubusercontent.com/InstanceTicker/InstanceTicker/master/itk.svg"  width="32" height="32">  #InstanceTicker Wiki
+#　#InstanceTicker Wiki
+
+***
+
+<img src="https://raw.githubusercontent.com/InstanceTicker/InstanceTicker/master/itk.svg"  width="64" height="64">
 
 ***
 
