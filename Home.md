@@ -1,4 +1,4 @@
-#　#InstanceTicker Wiki
+# #InstanceTicker Wiki
 
 ***
 
