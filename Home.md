@@ -13,7 +13,7 @@
 
 ***
 
-- mod:css
+- [[mod#mod330|mod330]]
 - - Type:0 | [CSS](https://inst.ance.tk/css/0.htm#css) | [USER.JS](https://inst.ance.tk/css/0.htm#userjs) | [LIST](https://inst.ance.tk/css/0.php) | 
 - - Type:1 | [CSS](https://inst.ance.tk/css/1.htm#css) | [USER.JS](https://inst.ance.tk/css/1.htm#userjs) | [LIST](https://inst.ance.tk/css/1.php) | 
 - - Type:2 | [CSS](https://inst.ance.tk/css/2.htm#css) | [USER.JS](https://inst.ance.tk/css/2.htm#userjs) | [LIST](https://inst.ance.tk/css/2.php) | 
@@ -21,7 +21,7 @@
 
 ***
 
-- mod:402
+- [[mod#mod402|mod402]]
 - - Type:0 | [CSS](https://inst.ance.tk/402/0.htm#css) | [USER.JS](https://inst.ance.tk/402/0.htm#userjs) | [LIST](https://inst.ance.tk/402/0.php) | 
 - - Type:1 | [CSS](https://inst.ance.tk/402/1.htm#css) | [USER.JS](https://inst.ance.tk/402/1.htm#userjs) | [LIST](https://inst.ance.tk/402/1.php) | 
 - - Type:2 | [CSS](https://inst.ance.tk/402/2.htm#css) | [USER.JS](https://inst.ance.tk/402/2.htm#userjs) | [LIST](https://inst.ance.tk/402/2.php) | 
