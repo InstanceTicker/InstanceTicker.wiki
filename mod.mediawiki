@@ -29,9 +29,11 @@ mod330 とは、#InstanceTicker の デフォルト mod である。
 
 mod402 とは、#InstanceTicker の mod で、2022年11月17日作成。
 
-=== mod330 の 概要 ===
+=== mod402 の 概要 ===
 
 Mastodon v.4.0.2 に対応させたもの。
+
+mod330 と mod402 とでは、CSSセレクタがまったく異なっている<ref>前者では設置ドメインで且つPunycode変換済みであるもので、後者はスクリーンネームドメインで且つPunycode変換していない文字列であるなど、互換性がない。</ref>。
 
 402 の数値は、Mastodon v.4.0.2 。
 
