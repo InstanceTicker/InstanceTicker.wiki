@@ -58,3 +58,5 @@
 
 ![image](https://user-images.githubusercontent.com/3696720/173625013-9b64a9f4-3191-4851-b643-bdea7869947d.png)
 - 2022年06月08日 - [miy.pw](https://miy.pw/)を復帰。[Qoto.org](https://qoto.org/) がための措置。基本的に [inst.ance.tk](https://inst.ance.tk/) と同様だがCSS や ユーザースクリプトのURLは、[inst.ance.tk](https://inst.ance.tk/) に誘導するようになっている。
+
+- 2022年11月17日- Mastodon v4.0.2 に対応した [[mod#402|mod402]] を追加。
