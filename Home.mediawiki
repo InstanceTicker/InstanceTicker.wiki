@@ -34,7 +34,7 @@
 ! .USER.JS
 ! LIST
 |- 
-| rowspan="4" | [[mod#mod300|mod300]]
+| rowspan="4" | [[mod#mod330|mod330]]
 | 0
 | [https://inst.ance.tk/css/0.htm#css CSS]
 | [https://inst.ance.tk/css/0.htm#userjs userjs]
