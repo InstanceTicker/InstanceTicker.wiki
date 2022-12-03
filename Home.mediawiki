@@ -22,14 +22,68 @@
 
 <hr>
 
-= modリスト =
+== modリスト ==
 
-* [[mod#mod330|mod330]]
-* [[mod#mod402|mod402]]
 
-= typeリスト =
+{| class="wikitable" style="text-align:center;"
+!colspan="5"|typeリスト
+|-
+! mod
+! type
+! CSS
+! .USER.JS
+! LIST
+|- 
+| rowspan="4" | [[mod#mod300|mod300]]
+| 0
+| [https://inst.ance.tk/css/0.htm#css CSS]
+| [https://inst.ance.tk/css/0.htm#userjs userjs]
+| [https://inst.ance.tk/css/0.php LIST]
+|- 
+| 1
+| [https://inst.ance.tk/css/1.htm#css CSS]
+| [https://inst.ance.tk/css/1.htm#userjs userjs]
+| [https://inst.ance.tk/css/1.php LIST]
+|- 
+| 2
+| [https://inst.ance.tk/css/2.htm#css CSS]
+| [https://inst.ance.tk/css/2.htm#userjs userjs]
+| [https://inst.ance.tk/css/2.php LIST]
+|- 
+| 3
+| [https://inst.ance.tk/css/3.htm#css CSS]
+| [https://inst.ance.tk/css/3.htm#userjs userjs]
+| [https://inst.ance.tk/css/3.php LIST]
+|- 
+| rowspan="4" | [[mod#mod402|mod402]]
+| 0
+| [https://inst.ance.tk/402/0.htm#css CSS]
+| [https://inst.ance.tk/402/0.htm#userjs userjs]
+| [https://inst.ance.tk/402/1.php LIST]
+|- 
+| 1
+| [https://inst.ance.tk/402/1.htm#css CSS]
+| [https://inst.ance.tk/402/1.htm#userjs userjs]
+| [https://inst.ance.tk/402/2.php LIST]
+|- 
+| 2
+| [https://inst.ance.tk/402/2.htm#css CSS]
+| [https://inst.ance.tk/402/2.htm#userjs userjs]
+| [https://inst.ance.tk/402/3.php LIST]
+|- 
+| 3
+| [https://inst.ance.tk/402/3.htm#css CSS]
+| [https://inst.ance.tk/402/3.htm#userjs userjs]
+| [https://inst.ance.tk/402/4.php LIST]
+|}
 
-{| class="wikitable sortable"
+<hr>
+
+== typeリスト ==
+
+{| class="wikitable" style="text-align:center;"
+!colspan="8"|typeリスト
+|-
 ! Type !! アイコン !! アイコン背景色 !! アイコン個別設定の反映 !! 背景色個別設定の反映 !! 稼働日 !! 廃止日 !! 備考
 |-
 | Type:0 !! ロゴ !! 透明<br> !! ❌ !! ❌ !! 2021/08/30 !! - !! -
@@ -40,9 +94,5 @@
 |-
 | Type:3 !! ロゴ or favicon !! 黒<br> !! ⭕ !! ⭕ !! 2021/08/30 !! - !! -
 |}
-
-
-
-
 
 <hr>
