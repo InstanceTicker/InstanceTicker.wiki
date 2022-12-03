@@ -12,6 +12,12 @@
 - [ABOUT](https://inst.ance.tk/#about) - 説明。
 
 ***
+# お知らせと周知の不具合など
+
+- Mastodon v.4.0.x から、カスタムCSS欄に気軽にコピペができなくなった（コピペできる文字数の制限か？）。
+  - 推奨はしないが、 iPhone Safari からコピペはできるみたい。
+
+***
 
 - [mod330](mod#mod330)
 - - Type:0 | [CSS](https://inst.ance.tk/css/0.htm#css) | [USER.JS](https://inst.ance.tk/css/0.htm#userjs) | [LIST](https://inst.ance.tk/css/0.php) | 
