@@ -29,6 +29,17 @@
 
 = typeリスト =
 
+{| class="wikitable sortable"
+! Type !! アイコン !! アイコン背景色 !! アイコン個別設定の反映 !! 背景色個別設定の反映 !! 稼働日 !! 廃止日 !! 備考
+|-
+| Type:0 !! ロゴ !! 透明<br> !! ❌ !! ❌ !! 2021/08/30 !! - !! -
+|-
+| Type:1 !! ロゴ or favicon !! 透明<br> !! ❌ !! ⭕ !! 2021/08/30 !! - !! -
+|-
+| Type:2 !! ロゴ or favicon !! 白<br> !! ⭕ !! ⭕ !! 2021/08/30 !! - !! -
+|-
+| Type:3 !! ロゴ or favicon !! 黒<br> !! ⭕ !! ⭕ !! 2021/08/30 !! - !! -
+|}
 
 
 <img src="https://user-images.githubusercontent.com/3696720/167691209-66b3a595-52b7-4740-b8fc-4ac80392e49f.png">
