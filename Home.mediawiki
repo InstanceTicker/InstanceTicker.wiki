@@ -1,4 +1,4 @@
-= #InstanceTicker Wiki =
+== #InstanceTicker Wiki ==
 
 <img src="https://user-images.githubusercontent.com/3696720/205445997-5a2ca7dc-d0ac-41d9-8fc7-cf8fffbd75d0.png">
 
@@ -6,7 +6,7 @@
 
 <hr>
 
-= お知らせと周知の不具合など =
+== お知らせと周知の不具合など ==
 
 * Mastodon v.4.0.x から、カスタムCSS欄に気軽にコピペができなくなった（コピペできる文字数の制限か？）。
 ** 推奨はしないが、 iPhone Safari からコピペはできるみたい。
@@ -15,14 +15,14 @@
 
 <hr>
 
-= #InstanceTicker サイトマップ =
+== #InstanceTicker サイトマップ ==
 
 * [https://inst.ance.tk/ inst.ance.tk] - トップページ。
 * [https://inst.ance.tk/#about ABOUT] - 説明。
 
 <hr>
 
-== modリスト ==
+=== modリスト ===
 
 
 {| class="wikitable" style="text-align:center;"
@@ -79,7 +79,7 @@
 
 <hr>
 
-== typeリスト ==
+=== typeリスト ===
 
 {| class="wikitable" style="text-align:center;"
 !colspan="8"|typeリスト
