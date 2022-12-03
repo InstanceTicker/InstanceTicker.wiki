@@ -22,12 +22,14 @@
 
 <hr>
 
-
+= modリスト =
 
 * [[mod#mod330|mod330]]
 * [[mod#mod402|mod402]]
 
-= Typeリスト表 =
+= typeリスト =
+
+
 
 <img src="https://user-images.githubusercontent.com/3696720/167691209-66b3a595-52b7-4740-b8fc-4ac80392e49f.png">
 
