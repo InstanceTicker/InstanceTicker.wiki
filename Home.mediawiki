@@ -8,8 +8,8 @@
 
 = お知らせと周知の不具合など =
 
-- Mastodon v.4.0.x から、カスタムCSS欄に気軽にコピペができなくなった（コピペできる文字数の制限か？）。
-  - 推奨はしないが、 iPhone Safari からコピペはできるみたい。
+* Mastodon v.4.0.x から、カスタムCSS欄に気軽にコピペができなくなった（コピペできる文字数の制限か？）。
+  * 推奨はしないが、 iPhone Safari からコピペはできるみたい。
 
 
 
@@ -17,15 +17,15 @@
 
 = #InstanceTicker サイトマップ =
 
-- [https://inst.ance.tk/ inst.ance.tk] - トップページ。
-- [https://inst.ance.tk/#about ABOUT] - 説明。
+* [https://inst.ance.tk/ inst.ance.tk] - トップページ。
+* [https://inst.ance.tk/#about ABOUT] - 説明。
 
 <hr>
 
 
 
-- [mod#mod330 mod330]
-- [mod#mod402 mod402]
+* [mod#mod330 mod330]
+* [mod#mod402 mod402]
 
 = Typeリスト表 =
 
