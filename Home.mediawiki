@@ -55,7 +55,7 @@
 | [https://inst.ance.tk/css/3.htm#userjs userjs]
 | [https://inst.ance.tk/css/3.php LIST]
 |- 
-| rowspan="4" | [[mod#mod402|mod402]]
+| rowspan="4" | [[mod#mod402|mod402]]<br>(402)
 | 0
 | [https://inst.ance.tk/402/0.htm#css CSS]
 | [https://inst.ance.tk/402/0.htm#userjs userjs]
