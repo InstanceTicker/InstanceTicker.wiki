@@ -33,7 +33,7 @@
 ! mod
 ! type
 ! CSS
-! .USER.JS
+! userjs
 ! LIST
 |- 
 | rowspan="4" | [[mod#mod330|mod330]]<br>(css)
