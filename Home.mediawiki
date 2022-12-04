@@ -61,22 +61,22 @@
 | 0
 | [https://inst.ance.tk/402/0.htm#css CSS]
 | [https://inst.ance.tk/402/0.htm#userjs userjs]
-| [https://inst.ance.tk/402/1.php LIST]
+| [https://inst.ance.tk/402/0.php LIST]
 |- 
 | 1
 | [https://inst.ance.tk/402/1.htm#css CSS]
 | [https://inst.ance.tk/402/1.htm#userjs userjs]
-| [https://inst.ance.tk/402/2.php LIST]
+| [https://inst.ance.tk/402/1.php LIST]
 |- 
 | 2
 | [https://inst.ance.tk/402/2.htm#css CSS]
 | [https://inst.ance.tk/402/2.htm#userjs userjs]
-| [https://inst.ance.tk/402/3.php LIST]
+| [https://inst.ance.tk/402/2.php LIST]
 |- 
 | 3
 | [https://inst.ance.tk/402/3.htm#css CSS]
 | [https://inst.ance.tk/402/3.htm#userjs userjs]
-| [https://inst.ance.tk/402/4.php LIST]
+| [https://inst.ance.tk/402/3.php LIST]
 |}
 
 <hr>
