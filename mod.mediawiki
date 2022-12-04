@@ -12,6 +12,90 @@
 
 <hr>
 
+=== mod and type list ===
+
+
+{| class="wikitable" style="text-align:center;"
+!colspan="5"|mod and type list
+|-
+! mod
+! type
+! CSS
+! userjs
+! LIST
+|- 
+| rowspan="4" | [[mod#mod330|mod330]]<br>(css)
+| 0
+| [https://inst.ance.tk/css/0.htm#css CSS]
+| [https://inst.ance.tk/css/0.htm#userjs userjs]
+| [https://inst.ance.tk/css/0.php LIST]
+|- 
+| 1
+| [https://inst.ance.tk/css/1.htm#css CSS]
+| [https://inst.ance.tk/css/1.htm#userjs userjs]
+| [https://inst.ance.tk/css/1.php LIST]
+|- 
+| 2
+| [https://inst.ance.tk/css/2.htm#css CSS]
+| [https://inst.ance.tk/css/2.htm#userjs userjs]
+| [https://inst.ance.tk/css/2.php LIST]
+|- 
+| 3
+| [https://inst.ance.tk/css/3.htm#css CSS]
+| [https://inst.ance.tk/css/3.htm#userjs userjs]
+| [https://inst.ance.tk/css/3.php LIST]
+|- 
+| rowspan="4" | [[mod#mod402|mod402]]<br>(402)
+| 0
+| [https://inst.ance.tk/402/0.htm#css CSS]
+| [https://inst.ance.tk/402/0.htm#userjs userjs]
+| [https://inst.ance.tk/402/0.php LIST]
+|- 
+| 1
+| [https://inst.ance.tk/402/1.htm#css CSS]
+| [https://inst.ance.tk/402/1.htm#userjs userjs]
+| [https://inst.ance.tk/402/1.php LIST]
+|- 
+| 2
+| [https://inst.ance.tk/402/2.htm#css CSS]
+| [https://inst.ance.tk/402/2.htm#userjs userjs]
+| [https://inst.ance.tk/402/2.php LIST]
+|- 
+| 3
+| [https://inst.ance.tk/402/3.htm#css CSS]
+| [https://inst.ance.tk/402/3.htm#userjs userjs]
+| [https://inst.ance.tk/402/3.php LIST]
+|}
+
+<hr>
+
+=== type list ===
+
+{| class="wikitable" style="text-align:center;"
+!colspan="5"|typeリスト
+|-
+! Type !! Type:0 !! Type:1 !! Type:2 !! Type:3
+|-
+| BG color <br>individual setting !! ❌ !! ⭕ !! ⭕ !! ⭕
+|-
+| icon !! Software logo !!colspan="3"|Software logo or favicon
+|-
+| icon individual setting !! ❌ !! ❌ !! ⭕ !! ⭕
+|-
+| icon BG color <br>individual setting !!colspan="2"| transparent !! White !! Black
+|-
+| [[mod#mod330|mod330]] (For <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.x.x)<br> Start Day !!colspan="4"|2021/08/30 (JST)
+|-
+| [[mod#mod402|mod402]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.x.x)<br> Start Day !!colspan="4"|2022/11/17 (JST) 
+|-
+| 備考 || - || - || - || -
+|}
+
+
+
+
+<hr>
+
 === mod330 ===
 
 　mod330 とは、#InstanceTicker の デフォルト mod である。
@@ -20,28 +104,36 @@
 
 ==== mod330 の 概要 ====
 
+　CSSの構文は、[[1stGeneration|1世代目]]からの後継であるが、いちおー見直しがされている。
+
+　概ね、Mastodon <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.x.x に対応するが、それ以前のバージョンでは保証できない。
+
 　2021年当初は「mod3」と称していたが、2022年に「mod4」とした。
 
 　しかし、2022年11月17日より「[[mod#mod402|mod402]]」を追加した時点で、「mod330」と改称した。
 
-　330 の数値は、Mastodon v.3.0.0 当時<ref>[[2ndGeneration|2世代目]] の作成開始日は 2021年02月09日である。</ref>に作成したことからその数値である。
+　330 の数値は、Mastodon <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.3.0 当時（[[2ndGeneration|2世代目]] の作成開始日は 2021年02月09日）に作成したことからその数値である。
 
 <hr>
 
 === mod402 ===
 
-　mod402 とは、#InstanceTicker の mod で、2022年11月17日作成。
+　mod402 とは、#InstanceTicker の mod である。
+
+　2022年11月17日に公開し、2022年11月30日までには概ね完成させた。
 
 ==== mod402 の 概要 ====
 
-　Mastodon v.4.0.2 に対応させたもの。
+　Mastodon <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.0.2 に対応させたもの。
 
-　[[mod#mod330|mod330]] と mod402 はCSSセレクタがまったく異なっており<ref>前者では設置ドメインで且つPunycode変換済みであるもので、後者はスクリーンネームドメインで且つPunycode変換していない文字列であるなど、互換性がない。</ref>、仕様としては別物である。
+　<img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.0.x では、 Misskey のように、外部サーバー参照でなくローカルサーバー上で参照できるようなリンクへと変更した事情から、かつて存在した Misskey バージョン（Dolphinにも対応した）を参考にし見直したものである。
 
-　402 の数値は先述の通り、Mastodon v.4.0.2 からの数値。
+　[[mod#mod330|mod330]] と mod402 では、CSSセレクタがまったく異なっており、330では設置ドメインで且つPunycode変換済みであるもので、402はスクリーンネームドメインで且つPunycode変換していない文字列であるなど、別物としてCSSを組む必要があったことから、330 と 402 で区別せざるを得なかった。
+
+　また、かつて存在した Misskey バージョン同様に現在地のサーバーには表示されなくなった。
+
+　402 の数値は先述の法則の通り、Mastodon v.4.0.2 からの数値。
 
 <hr>
 
-== 脚注 ==
 
-<references />
