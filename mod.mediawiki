@@ -146,10 +146,10 @@
 
 　このモデルは文春オンラインとか現代ビジネスの記事URL構成を見て参考にしたらしい。
 
-　例：<code>https://inst.ance.tk/-/19</code> → <img src="https://inst.ance.tk/-/19">
+　例：https://inst.ance.tk/-/19 → <img src="https://inst.ance.tk/-/19">
 
 ==== underscore ====
 
 　<code>/_/62進数</code> でアイコン画像を参照する。
 
-　例：<code>https://inst.ance.tk/_/j</code> → <img src="https://inst.ance.tk/_/j">
+　例：https://inst.ance.tk/_/j → <img src="https://inst.ance.tk/_/j">
