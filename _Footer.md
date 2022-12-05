@@ -16,13 +16,17 @@
 
 # 稼働中のサーバー
 
-  * [inst.ance.tk](https://inst.ance.tk/) - 2022年03月04日から稼働中の #InstanceTicker 設置サーバー。使用サーバーは純粋な mixhost である。
-  * [miy.pw](https://miy.pw/) - 2022年06月08日頃から復帰。[Qoto.org](https://qoto.org/) がための措置。基本的に [inst.ance.tk](https://inst.ance.tk/) と同様だが、[inst.ance.tk](https://inst.ance.tk/) に誘導するようになっている。
+* [inst.ance.tk](https://inst.ance.tk/)
+  * 2022年03月04日から稼働中の #InstanceTicker 設置サーバー。使用サーバーは純粋な mixhost である。
+* itk.pw
+  * 2022年02月頃から稼働した画像用サーバー。
+* 34.si
+  * 2022年07月頃から稼働した画像用サーバー。今後後継サービスに使用予定である。
 
 # かつて稼働していたサーバー
 
 * <s>miy.pw</s>
-  * 2020年06月 から 2022年03月 まで稼働。使用サーバーは mixhost で CloudFlare も使用していた。2022年12月廃止。
+  * 2020年06月 から 2022年03月 まで稼働。2022年06月08日頃復帰していたが、2022年12月廃止。
 * <s>wee.jp</s>
   * 2019年10月 から 2020年07月 まで稼働。使用サーバーは ConoHa WING だった。画像サーバーは Cloudinary を使用。2022年12月廃止。
 * <s>cdn.weep.me</s>
