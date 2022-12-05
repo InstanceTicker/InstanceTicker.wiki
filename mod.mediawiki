@@ -136,16 +136,20 @@
 
 <hr>
 
-=== minus ===
+=== 画像参照テスト用 ===
 
-　/-/10進数 でアイコン画像を参照する。
+　<code>/2文字の62進数</code> で画像参照できるような仕様だが、枯渇した場合は廃止して以下のパスに移行。
+
+==== minus ====
+
+　<code>/-/10進数</code> でアイコン画像を参照する。
 
 　このモデルは文春オンラインとか現代ビジネスの記事URL構成を見て参考にしたらしい。
 
-　例：https://inst.ance.tk/-/19 → <img src="https://inst.ance.tk/-/19">
+　例：<code>https://inst.ance.tk/-/19</code> → <img src="https://inst.ance.tk/-/19">
 
-=== underscore ===
+==== underscore ====
 
-　/_/62進数 でアイコン画像を参照する。
+　<code>/_/62進数</code> でアイコン画像を参照する。
 
-　例：https://inst.ance.tk/_/j → <img src="https://inst.ance.tk/_/j">
+　例：<code>https://inst.ance.tk/_/j</code> → <img src="https://inst.ance.tk/_/j">
