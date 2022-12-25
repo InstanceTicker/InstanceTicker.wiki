@@ -1,4 +1,4 @@
-== #InstanceTicker Wiki ==
+# #InstanceTicker Wiki
 
 <img src="https://user-images.githubusercontent.com/3696720/205445997-5a2ca7dc-d0ac-41d9-8fc7-cf8fffbd75d0.png">
 
@@ -6,7 +6,7 @@
 
 <hr>
 
-== info ==
+## info
 
 お知らせと周知の不具合など
 
@@ -19,7 +19,7 @@
 
 
 
-=== modリスト ===
+## modリスト
 
 
 {| class="wikitable" style="text-align:center;"
@@ -76,7 +76,7 @@
 
 <hr>
 
-=== typeリスト ===
+## typeリスト
 
 {| class="wikitable" style="text-align:center;"
 !colspan="5"|typeリスト
@@ -100,7 +100,7 @@
 
 <hr>
 
-== #InstanceTicker Fork ==
+## #InstanceTicker Fork
 
 * [https://34.si/about 34.si] - 34.si
 
