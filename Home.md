@@ -33,9 +33,9 @@
 
 **Type**                               | **type0**       | **type1**           | **type2**           | **type3**           
 :------------------------------------:|:-------------:|:-----------------:|:-----------------:|:-----------------:
- BG color<br>individual setting     | ❌           | ⭕               | ⭕               | ⭕               
  Icon                               | LOGO        | LOGO or favicon | LOGO or favicon | LOGO or favicon 
  Icon BGColor<br>individual setting | transparent | transparent     | White           | Black           
+ BG color<br>individual setting     | ❌           | ⭕               | ⭕               | ⭕               
  Icon individual setting            | ❌           | ❌               | ⭕               | ⭕    
 
 <hr>
