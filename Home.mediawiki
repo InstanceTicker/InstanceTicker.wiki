@@ -17,10 +17,10 @@
 
 <hr>
 
-== #InstanceTicker サイトマップ ==
+== #InstanceTicker Fork ==
 
-* [https://inst.ance.tk/ inst.ance.tk] - トップページ。
-* [https://inst.ance.tk/#about ABOUT] - 説明。
+* [https://34.si/ inst.ance.tk] - トップページ。
+* [https://34.si/about ABOUT] - 説明。
 
 <hr>
 
