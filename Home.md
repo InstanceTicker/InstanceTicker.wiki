@@ -22,7 +22,7 @@
 ## modリスト
 
 
- mod          | 稼働日        
+**mod**          | **稼働日**        
 --------------|------------
  [330](mod#mod330)<br>(css) | 2021/08/30 
  [402](mod#mod402)          | 2022/11/17 
@@ -31,7 +31,7 @@
 
 ## typeリスト
 
- Type                               | type0       | type1           | type2           | type3           
+**Type**                               | **type0**       | **type1**           | **type2**           | **type3**           
 ------------------------------------|-------------|-----------------|-----------------|-----------------
  BG color<br>individual setting     | ❌           | ⭕               | ⭕               | ⭕               
  Icon                               | LOGO        | LOGO or favicon | LOGO or favicon | LOGO or favicon 
