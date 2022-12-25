@@ -1,6 +1,8 @@
 # instances
 
-incetances (instances.db) とは、#InstanceTicker のインスタンスリストデータをまとめたファイルである。
+**incetances** (instances.db) とは、#InstanceTicker のインスタンスリストデータをまとめたファイルである。
+
+[リポジトリは別途にあり /InstanceTicker/instances にある。](/InstanceTicker/instances)
 
 旧名は用途である「インスタンス・リスト」である。
 
