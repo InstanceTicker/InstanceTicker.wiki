@@ -17,12 +17,7 @@
 
 <hr>
 
-== #InstanceTicker Fork ==
 
-* [https://34.si/ inst.ance.tk] - トップページ。
-* [https://34.si/about ABOUT] - 説明。
-
-<hr>
 
 === modリスト ===
 
@@ -102,5 +97,11 @@
 |-
 | 備考 || - || - || - || -
 |}
+
+<hr>
+
+== #InstanceTicker Fork ==
+
+* [https://34.si/about 34.si] - 34.si
 
 <hr>
