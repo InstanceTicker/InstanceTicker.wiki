@@ -22,16 +22,10 @@
 ## modリスト
 
 
- mod          | type | CSS | userjs | LIST | 稼働日        
---------------|------|-----|--------|------|------------
- 330<br>(css) | 0    | CSS | userjs | LIST | 2021/08/30 
- 330<br>(css) | 1    | CSS | userjs | LIST | 2021/08/30 
- 330<br>(css) | 2    | CSS | userjs | LIST | 2021/08/30 
- 330<br>(css) | 3    | CSS | userjs | LIST | 2021/08/30 
- 402          | 0    | CSS | userjs | LIST | 2022/11/17 
- 402          | 1    | CSS | userjs | LIST | 2022/11/17 
- 402          | 2    | CSS | userjs | LIST | 2022/11/17 
- 402          | 3    | CSS | userjs | LIST | 2022/11/17 
+ mod          | 稼働日        
+--------------|------------
+ [330](mod#mod330)<br>(css) | 2021/08/30 
+ [402](mod#mod402)          | 2022/11/17 
 
 <hr>
 
