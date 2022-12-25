@@ -16,7 +16,7 @@ SQLite に移行後のものを「[2代目](2stGeneration)」としている。
 
 # 仕様
 
-テーブルは
+テーブル「instance」内に、以下のカラムを格納している。
 
 | id | sns | sc | fav | lang | host | domain | sname | text | width | tcolor | bcolor | scolor | bicon | sicon | iicon | entry | exity | webp | avif |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
