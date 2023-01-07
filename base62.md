@@ -24,7 +24,7 @@ CSSの文字数を極力減らすことを想定し、[2代目](2ndGeneration) �
 
 ## instances での使用
 
-[instances](instances) の連番 'id' の値を62進数に変換し、画像URLに利用している。
+[instances](instances) の連番 `id` の値を62進数に変換し、画像URLに利用している。
 
 ### 1文字枠
 
