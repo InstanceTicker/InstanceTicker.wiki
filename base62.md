@@ -6,7 +6,7 @@ base-62 (x62) とは、#InstanceTicker で使用している「62進数」のこ
 
 ![image](https://user-images.githubusercontent.com/3696720/211174298-5e38d52e-3e9c-4cef-93b3-05464216fdfb.png)
 
-画像は、変換と復号のPHPソース。。。
+画像は、エンコードとデコードの処理が書かれたPHP。。。
 
 ***
 
