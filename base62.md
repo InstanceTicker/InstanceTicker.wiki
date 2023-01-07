@@ -28,7 +28,7 @@ CSSの文字数を極力減らすことを想定し、[2代目](2ndGeneration) �
 
 そのうち、`_` `-` は、[mod](mod) ファイル名用に使用する想定で省いている。
 
-## instances での使用
+## instances との関わり
 
 [instances](instances) の連番 `id` の値を62進数に変換し、画像URLに利用している。
 
