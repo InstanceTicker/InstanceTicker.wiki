@@ -10,7 +10,9 @@ CSSの文字数を極力減らすことを想定し、[2代目](2ndGeneration) �
 
 # 仕様
 
-数字 → 英小文字 → 英大文字 ( `123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ` ) という並びで、`Z` の次は `10` である。
+数字 → 英小文字 → 英大文字 ( `123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ` ) という並び。
+
+`Z` の次は `10` である。
 
 `3843` は `ZZ` となり、2桁、、、もとい2文字表記の最後の値である。
 
