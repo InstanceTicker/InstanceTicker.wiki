@@ -4,6 +4,12 @@ base-62 (x62) とは、#InstanceTicker で使用している「62進数」のこ
 
 # 概要
 
+![image](https://user-images.githubusercontent.com/3696720/211174298-5e38d52e-3e9c-4cef-93b3-05464216fdfb.png)
+
+画像は、変換と復号のPHPソース。。。
+
+***
+
 CSSの文字数を極力減らすことを想定し、[2代目](2ndGeneration) に作成。
 
 62進数にすることで、 `3843` まで2桁、、、もとい2文字以下で表記できるため、画像URL文字数を極限まで削減している。
