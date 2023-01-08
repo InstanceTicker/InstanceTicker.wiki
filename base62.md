@@ -36,15 +36,15 @@ CSSの文字数を極力減らすことを想定し、[2代目](2ndGeneration) �
 
 ソフトウェアのロゴ画像データを格納している。
 
-実質、`61` 件しか格納を想定していないため、乱立するであろう亜種(フォーク)の区別はしない方針である。
+実質、`61` 件しか格納を想定していないため、乱立するであろう Fork (亜種)の区別はしない方針である。
 
-個々のサーバーの favicon 設定に委ねており、亜種固有の favicon であれば（type1 ～ type3 で 表示され）区別が可能。
+個々のサーバーの favicon 設定に委ねており、Forkロゴ favicon であれば（type1 ～ type3 で 表示され）区別できる。
 
-例えば、Mastodon フォーク「[Hometown](https://github.com/hometown-fork/hometown)」は、固有の favicon ( ![image](https://user-images.githubusercontent.com/3696720/211174558-f4fe211f-6d44-4dde-a339-686e9bc98114.png) ) が制定されているため、区別しやすくなっているので、亜種開発者さんは固有の favicon を制定してくださるとありがたいかも（鯖缶に変更されたら意味がないですが）。
+例えば、Mastodon Fork「[Hometown](https://github.com/hometown-fork/hometown)」は、固有の favicon ( ![image](https://user-images.githubusercontent.com/3696720/211174558-f4fe211f-6d44-4dde-a339-686e9bc98114.png) ) を制定しているため、区別しやすくなっているので、Fork開発者さんは固有の favicon を制定してくださるとありがたいかも（鯖缶に変更されたら意味がないですが）。
 
 なお、枠は柔軟に増設できるが、それは61種類を越えるソフトウェアが生まれたときに考える。
 
-過去、Gab Social(現在は除外) や SoapBox など、亜種で区別していた時期はあるが、亜種に転換したサーバーがあったため、重要視する必要はないと判断した経緯がある。
+過去、Gab Social(現在除外) や SoapBox (Pleroma のフロントエンド) など、Forkで区別していた時期はあるが、しれっとForkに転換したサーバーもあったため、重要視する必要はないと判断した経緯がある。
 
 ### 2文字枠
 
