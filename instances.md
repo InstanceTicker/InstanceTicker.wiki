@@ -26,6 +26,10 @@ SQLite に移行後のものを「[2代目](2ndGeneration)」としている。
 | ID Num | Social Media Num | Scale Score | Favorite Score | Main Language | Host Name | Domain Name | Host Screen Name<br>(For v4.0.2) | Screen Text | Icon Width | Text Color | Back Color | Text Shadow Color | Icon Back Color | Same Icon of ID Num | Icon Information<br>(Image Licence) | Entry Day | Exit Day | webp<br>(Data URI Schema) | avif<br>(Data URI Schema) |
 
 
+# 関連項目
+
+* [2代目](2ndGeneration)
+* [base62](base62)
 
 
 
