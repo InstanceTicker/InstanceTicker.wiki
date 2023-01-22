@@ -51,4 +51,11 @@
 
 * [34.si](https://34.si/about) - 34.si
 
+## Corresponding instance
+
+* [Fedibird](https://fedibird.com)
+* [QOTO](https://qoto.org)
+
+
+
 <hr>
