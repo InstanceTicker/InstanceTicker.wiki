@@ -49,7 +49,7 @@
 
 ## #InstanceTicker Fork
 
-* [34.si](https://34.si/about) - 34.si
+* [34.si ( #InstanceTicker Folk )](https://34.si/about)
 
 ## Corresponding instance
 
