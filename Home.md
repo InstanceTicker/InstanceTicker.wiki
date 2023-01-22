@@ -51,10 +51,11 @@
 
 * [34.si ( #InstanceTicker Folk )](https://34.si/about)
 
-## Corresponding instance
+## Hiring instances
 
-* [Fedibird](https://fedibird.com)
-* [QOTO](https://qoto.org)
+* [ますとどんちほー](https://qoto.org) - mod330 → mod402 予定
+* [Fedibird](https://fedibird.com) - mod330
+* [QOTO](https://qoto.org) - mod330
 
 
 
