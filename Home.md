@@ -53,7 +53,7 @@
 
 ## Instances available from the settings 
 
-* [ますとどんちほー](https://mstdn.kemono-friends.info) - 第1号 mod330 → mod402 予定
+* [ますとどんちほー](https://mstdn.kemono-friends.info) - mod330 → mod402 予定
 * [Fedibird](https://fedibird.com) - mod330
 * [QOTO](https://qoto.org) - mod330
 
