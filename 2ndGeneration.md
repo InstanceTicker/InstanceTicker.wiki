@@ -27,7 +27,7 @@
 
 ![image](https://user-images.githubusercontent.com/3696720/167601804-82851d3a-ded4-4e71-ac53-605f9b27eca8.png)
 
-- 2021年02月09日 - インスタンスリストのデータベース（SQLite）移植作業が行われた。エントリー日（entry）が未確定の場合はこの日付になっている。[現在の instances][instances](instances) である。
+- 2021年02月09日 - インスタンスリストのデータベース（SQLite）移植作業が行われた。エントリー日（entry）が未確定の場合はこの日付になっている。[現在の instances](instances) である。
 - 2021年08月31日 - (実際は 30日の 23:55 頃) #InstanceTicker を #MiyonTicker の仕様に移行が完了。名称は #InstanceTicker のまま継続された。
 - 2021年11月01日 - みよんみよんが運営チームから卒業し、ただのマスコットキャラクターとなる。
 - 2021年11月21日 - Lemmy および BookWyrm のインスタンスを追加。
