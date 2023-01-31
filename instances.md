@@ -1,14 +1,14 @@
 # instances
 
-**incetances** (instances.db) とは、#InstanceTicker のインスタンスリストデータをまとめたファイルである。
+**incetances** (instances.db) とは、#InstanceTicker のインスタンスリストをまとめたデーターベースファイルである。
 
-[リポジトリは別途にあり /InstanceTicker/instances にある。](/InstanceTicker/instances)
+[/InstanceTicker/InstanceTicker/instances 上にある。](https://github.com/InstanceTicker/InstanceTicker/tree/master/instances#readme)
 
-旧名は用途である「インスタンス・リスト」である。
+旧名は「インスタンス・リスト」である。
 
 ファイル形式は SQLite であり、編集は「Google Spreadsheet」で行い、書き出しは「DB Browser for SQLite」を愛用している。
 
-SQL を選択しなかったのは、ファイルを設置するだけで、データベースサーバーの設定不要で速攻で使えるためである。
+SQL を選択しなかったのは、ファイルを設置するだけで、データベースサーバーの設定不要で速攻で使える手軽さのためである。
 
 # 概要
 
