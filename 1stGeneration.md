@@ -14,7 +14,7 @@
   * [2021年](#2021年)
 
 # Typeリスト表
-
+- Type は「好きなタイプを選べばいい」という謎の言葉が由来。
 ![image](https://user-images.githubusercontent.com/3696720/167690837-0806794e-e321-4eb7-8a3c-a7d15ab06364.png)
 
 
