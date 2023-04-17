@@ -67,3 +67,20 @@
 
 - 2022年12月24日 - ソース公開。
 
+## 2023年
+
+- 2023年02月01日 - 最新バージョン稼働サーバーを「34.si」に変更し、旧ドメイン（inst.ance.tk, wee.jp, miy.pw, itk.pw, 34.wtf）は、安定版として重大な変更がない限りアップデートしない方針へ。
+
+- 2023年02月08日 - 強制的にホスト名を表示オンオフ機能「fost」機能を追加。「fost」は、めいめい氏[命名](https://misskey.m544.net/notes/71862bf6c97029754b50301f)。URL末端に「?fost」を入れることでオンになる。
+
+![image](https://user-images.githubusercontent.com/3696720/232459720-2f4a7ab4-180c-44cb-87fe-2f83d93d7a89.png)
+- 2023年02月09日 - [BirdsiteLive](https://github.com/NicolasConstant/BirdsiteLive) を 非表示にし、[Wildebeest](https://github.com/cloudflare/wildebeest) を(CloudFlare 製 Mastodon 互換ソフトウェア) 追加。
+
+- 2023年02月14日 - [takahe](https://github.com/jointakahe/takahe) を追加。
+
+- 2023年02月24日 - 旧ドメイン（inst.ance.tk, wee.jp, miy.pw, itk.pw, 34.wtf）にて、諸事情にる緊急アップデート（一部の画像サイズ変更に伴う）。
+
+- 2023年03月03日 - [mostr.pub](https://gitlab.com/soapbox-pub/mostr) (Nostr と ActivityPub の相互配信サーバー) を追加。
+
+- 2023年03月14日 - [notestock](https://notestock.osa-p.net/) を追加。
+
