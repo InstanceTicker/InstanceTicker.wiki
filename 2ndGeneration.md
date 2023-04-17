@@ -83,5 +83,6 @@
 
 - 2023年03月03日 - [mostr.pub](https://gitlab.com/soapbox-pub/mostr) (Nostr と ActivityPub の相互配信サーバー) を追加。
 
-- 2023年03月14日 - [notestock](https://notestock.osa-p.net/) を追加。
+- 2023年03月14日 - [Mitra](https://codeberg.org/silverpill/mitra) と [notestock](https://notestock.osa-p.net/) を追加。
 
+- 2023年03月17日 - Mastodon のロゴの変更（旧バージョンは個別設定）。
