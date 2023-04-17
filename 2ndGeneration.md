@@ -73,8 +73,9 @@
 
 - 2023年02月08日 - 強制的にホスト名を表示オンオフ機能「fost」機能を追加。「fost」は、めいめい氏[命名](https://misskey.m544.net/notes/71862bf6c97029754b50301f)。URL末端に「?fost」を入れることでオンになる。
 
-![image](https://user-images.githubusercontent.com/3696720/232459720-2f4a7ab4-180c-44cb-87fe-2f83d93d7a89.png)
 - 2023年02月09日 - [BirdsiteLive](https://github.com/NicolasConstant/BirdsiteLive) を 非表示にし、[Wildebeest](https://github.com/cloudflare/wildebeest)(CloudFlare 製 Mastodon 互換ソフトウェア) を追加。
+
+![image](https://user-images.githubusercontent.com/3696720/232459720-2f4a7ab4-180c-44cb-87fe-2f83d93d7a89.png)
 
 - 2023年02月14日 - [takahe](https://github.com/jointakahe/takahe) を追加。
 
