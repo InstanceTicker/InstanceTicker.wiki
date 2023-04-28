@@ -16,7 +16,7 @@ base-62 (x62) とは、#InstanceTicker で使用している「62進数」のこ
 
 # 仕様
 
-数字 → 英小文字 → 英大文字 ( `123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ` ) という並び。
+数字 → 英小文字 → 英大文字 ( `123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ` ) という61文字の並び。
 
 `Z` の次は `10` である。
 
