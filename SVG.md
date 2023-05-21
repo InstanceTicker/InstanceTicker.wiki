@@ -2,17 +2,23 @@
 
 # #InstanceTicker SVG
 
-#InstanceTicker SVG は、34.si にて、2023年05月22日に実装された機能。
+**#InstanceTicker SVG** とは、34.si にて、2023年05月22日に実装された実験機能。
 
 SVG 画像ファイルのティッカーを出力する機能である。
 
 ## 利用方法
 
-> 34.si/svg/設置サーバーのドメイン
+> 34.si/svg/fedibird.com
+
+![svg](https://34.si/svg/fedibird.com)
 
 指定できるのは、設置されてるドメインであり、サーバー側が設定した表示用ドメインとは異なる。
 
 例えば、social.vivaldi.net に設置されたサーバーでは、 表示用ドメインを vivaldi.net と設定している場合は、前者の指定が必須で、後者では参照できない。
+
+> 34.si/svg/social.vivaldi.net
+
+![svg](https://34.si/svg/social.vivaldi.net)
 
 設置されてるドメインさえ分かれば、簡単に利用できるはずだが、スマホ向けではないほどメモリーとバッテリーを食うこと請け合い。
 
