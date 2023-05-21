@@ -36,7 +36,6 @@ SVG 画像ファイルのティッカーを出力する機能である。
 
 - 存在しなかったか、参照できなかった場合は「NOTHING」。
 
-
 <img src="https://camo.githubusercontent.com/35ef88ad3146428c39539a4189b3f141b47068a1ef8790c95c36e222170ff012/68747470733a2f2f33342e73692f7376672f6d7374646e2e6d69736f73692e7275" width="240" height="16">
 
 - 非表示設定の場合は「HIDDEN」。
