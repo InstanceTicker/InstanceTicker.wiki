@@ -16,7 +16,7 @@ SVG 画像ファイルのティッカーを出力する機能である。
 
 > https://34.si/svg/fedibird.com
 
-例えば、social.vivaldi.net に設置されたサーバーでは、 表示用ドメインを vivaldi.net と設定している場合は、前者の指定が必須で、後者では参照できない。
+例えば、social.vivaldi.net に設置されたサーバーでは、 表示用ドメインを vivaldi.net と設定している場合が存在するのだが、この場合は前者の指定が必須で、後者では参照できない。
 
 <img src="https://34.si/svg/social.vivaldi.net" width="240" height="16">
 
