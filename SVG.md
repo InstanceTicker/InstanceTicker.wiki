@@ -8,25 +8,25 @@ SVG ファイルのティッカーを出力する機能である。
 
 ## 利用方法
 
-> <u>34.si/svg/設置されてるドメイン</u> というURL
+> <u>svg.34.si/設置されてるドメイン</u> というURL
 
 指定できるのは、設置されてるドメインであり、サーバー側が設定した表示用ドメインとは異なる。
 
-<img src="https://34.si/svg/fedibird.com" width="240" height="16">
+<img src="https://svg.34.si/fedibird.com" width="240" height="16">
 
-> https://34.si/svg/fedibird.com
+> https://svg.34.si/fedibird.com
 
 例えば、social.vivaldi.net に設置されたサーバーでは、 表示用ドメインを vivaldi.net と設定している場合が存在するのだが、この場合は前者の指定が必須で、後者では参照できない。
 
-<img src="https://34.si/svg/social.vivaldi.net" width="240" height="16">
+<img src="https://svg.34.si/social.vivaldi.net" width="240" height="16">
 
-> https://34.si/svg/social.vivaldi.net
+> https://svg.34.si/social.vivaldi.net
 
 また、国際化ドメイン名の場合は、 Punycode で指定する必要がある。
 
-<img src="https://34.si/svg/mastodon.xn--t8jzbl7g.jp" width="240" height="16">
+<img src="https://svg.34.si/mastodon.xn--t8jzbl7g.jp" width="240" height="16">
 
-> https://34.si/svg/mastodon.xn--t8jzbl7g.jp
+> https://svg.34.si/mastodon.xn--t8jzbl7g.jp
 
 設置されてるドメインさえ分かれば、簡単に利用できるはずだが、スマホ向けではないほどメモリーとバッテリーを食うこと請け合い。
 
@@ -60,3 +60,10 @@ Fediverse に関わる用途であれば自由にお使いください。
 2021年の [2世代目](2ndGeneration) では、mod ファイルに、直でアクセスすると、SVG が表示されるのは、却下となった SVG 形式でのエラー表示である。
 
 今現在では、主要のブラウザでは正常に表示されるようになったし、スマホブラウザでは何も表示されなかったはずのアニメーション画像は静止画だとは言え表示できる程度に進化してきてるので、構想から2年ごしの機能だったりするんだけど、件数分読み込むので、経済的ではないので、誰得。。。
+
+## バージョンの変貌
+
+2023/05/22 20:48 頃 - svg.34.si/* に変更。以前のURLの場合は転送される。
+
+2023/05/22 00:01 頃 - 34.si/svg/* として公開。
+
