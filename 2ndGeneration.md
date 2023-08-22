@@ -74,4 +74,5 @@
 - 2023年07月31日 - ソフトウェアの区分を細分化しフォークの区分も開始。更新から半年すぎたので旧ドメインをこの日に更新。
 - 2023年08月01日 - 廃止していた Dolphin および birdsitelive(bird.makeup を含む)が復活。
 - 2023年08月06日 - Hostdon を契約し [#InstanceTicker 公式アカウント](https://ticker.hostdon.ne.jp/@instance) の再設立。
+- 2023年08月17日 - [mod402](mod#mod402) にて、重大な不具合があったため修正。後日に旧ドメインも更新予定。
 - 2023年08月30日 - miyon.miyon.org の閉鎖予定日。
