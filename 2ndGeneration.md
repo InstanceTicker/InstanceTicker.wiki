@@ -52,43 +52,26 @@
 - 2022年04月29日 - Mastodon にて数年間タイムライン上に浮上が確認できなかった「Hubzilla」と「Juick」をリストから除外。[instances](instances)を別途で新設し、非公開であった画像データを公開することとした。画像データの著作権の事情でライセンスは制定していない。
 - 2022年05月07日 - 「マストドン日本語ウィキ」において 2020年01月13日 から、「#InstanceTicker」の更新履歴やあらゆる解説の記述をその都度おこなってっていたが、そのサイトが閉鎖されたことに伴い、更新履歴を GitHub Wiki 上に復活させた（内容は「マストドン日本語ウィキ」の記述を参考に修正・加筆したものとなっている）。
 - 2022年05月20日 - スタートボタンメニュー下部のバージョン表示に、みよんみよんを表示させるテスト。
-
 ![image](https://user-images.githubusercontent.com/3696720/173625910-b32a138b-780d-4158-8072-1c8971d1881a.png)
 - 2022年06月04日 - スタートボタンメニュー下部のバージョン表示に、みよんみよんをランダム表示させ、アップデートが確認されると「UPDATE!」と表示される。
-
 ![image](https://user-images.githubusercontent.com/3696720/173625013-9b64a9f4-3191-4851-b643-bdea7869947d.png)
 - 2022年06月08日 - [miy.pw](https://miy.pw/)を復帰。[Qoto.org](https://qoto.org/) がための措置。基本的に [inst.ance.tk](https://inst.ance.tk/) と同様だがCSS や ユーザースクリプトのURLは、[inst.ance.tk](https://inst.ance.tk/) に誘導するようになっている。
-
 - 2022年11月17日 - Mastodon v4.0.2 に対応した [mod402](mod#mod402) を追加。
-
 - 2022年12月05日 - 稼働ドメイン inst.ance.tk から 34.si に誘導開始。
-
 - 2022年12月15日 - 旧ドメイン（wee.jp, miy.pw, itk.pw など）で、部分的に対応。
-
 - 2022年12月24日 - ソース公開。
 
 ## 2023年
-
-- 2023年02月01日 - 最新バージョン稼働サーバーを「34.si」に変更し、旧ドメイン（inst.ance.tk, wee.jp, miy.pw, itk.pw, 34.wtf）は、安定版として重大な変更がない限りアップデートしない方針へ。
-
+- 2023年02月01日 - 最新バージョン稼働サーバーを「34.si」に変更し、**inst.ance.tk, wee.jp, miy.pw, itk.pw, 34.wtf（以下、旧ドメイン）**は、安定版として重大な変更がない限りアップデートしない方針へ。
 - 2023年02月08日 - 強制的にホスト名を表示オンオフ機能「fost」機能を追加。「fost」は、めいめい氏[命名](https://misskey.m544.net/notes/71862bf6c97029754b50301f)。URL末端に「?fost」を入れることでオンになる。
-
 - 2023年02月09日 - [BirdsiteLive](https://github.com/NicolasConstant/BirdsiteLive) を 非表示にし、[Wildebeest](https://github.com/cloudflare/wildebeest)(CloudFlare 製 Mastodon 互換ソフトウェア) を追加。
-
 ![image](https://user-images.githubusercontent.com/3696720/232459720-2f4a7ab4-180c-44cb-87fe-2f83d93d7a89.png)
-
 - 2023年02月14日 - [takahe](https://github.com/jointakahe/takahe) を追加。
-
-- 2023年02月24日 - 旧ドメイン（inst.ance.tk, wee.jp, miy.pw, itk.pw, 34.wtf）にて、諸事情（一部画像変更によって整合性の都合があったため）で緊急アップデート。
-
+- 2023年02月24日 - 旧ドメインにて、諸事情（一部画像変更によって整合性の都合があったため）で緊急アップデート。
 - 2023年03月03日 - [mostr.pub](https://gitlab.com/soapbox-pub/mostr) (Nostr と ActivityPub の相互配信サーバー) を追加。
-
 - 2023年03月14日 - [Mitra](https://codeberg.org/silverpill/mitra) と [notestock](https://notestock.osa-p.net/) を追加。
-
 - 2023年03月17日 - Mastodon のロゴの変更（旧バージョンは個別設定）。
-
-- 2023年07月31日 - ソフトウェアの区分を細分化しフォークの区分も開始し、廃止していた Dolphin および birdsitelive(bird.makeup を含む)が復活。
-
+- 2023年07月31日 - ソフトウェアの区分を細分化しフォークの区分も開始。更新から半年すぎたので旧ドメインをこの日に更新。
+- 2023年08月01日 - 廃止していた Dolphin および birdsitelive(bird.makeup を含む)が復活。
 - 2023年08月06日 - Hostdon を契約し [#InstanceTicker 公式アカウント](https://ticker.hostdon.ne.jp/@instance) の再設立。
-
 - 2023年08月30日 - miyon.miyon.org の閉鎖予定日。
