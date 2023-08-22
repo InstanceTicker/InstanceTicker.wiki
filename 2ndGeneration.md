@@ -86,3 +86,9 @@
 - 2023年03月14日 - [Mitra](https://codeberg.org/silverpill/mitra) と [notestock](https://notestock.osa-p.net/) を追加。
 
 - 2023年03月17日 - Mastodon のロゴの変更（旧バージョンは個別設定）。
+
+- 2023年07月31日 - ソフトウェアの区分を細分化しフォークの区分も開始し、廃止していた Dolphin および birdsitelive(bird.makeup を含む)が復活。
+
+- 2023年08月06日 - Hostdon を契約し [#InstanceTicker 公式アカウント](https://ticker.hostdon.ne.jp/@instance) の再設立。
+
+- 2023年08月30日 - miyon.miyon.org の閉鎖予定日。
