@@ -11,7 +11,8 @@
 お知らせと周知の不具合など
 
 - Content Security Policy(CSP) の影響を受ける場合は、Type:0 を使うのが無難です。
--- masto.host で使用する際も該当します。
+
+- - masto.host で使用する際も該当します。
 
 
 <hr>
