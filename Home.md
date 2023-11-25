@@ -10,9 +10,8 @@
 
 お知らせと周知の不具合など
 
-- Mastodon v.4.0.x から、カスタムCSS欄に気軽にコピペができなくなった（コピペ文字数の制限か？）。
-  - 推奨はしないが、 iPhone Safari からコピペはできるみたい。
-  - **どうやら、Windows 固有の挙動らしく、Windows 以外では問題ないらしい？**
+- Content Security Policy(CSP) の影響を受ける場合は、Type:0 を使うのが無難です。
+-- masto.host で使用する際も該当します。
 
 
 <hr>
