@@ -2,9 +2,9 @@ base-62 (x62) とは、#InstanceTicker で使用している「62進数」のこ
 
 この62進数が #InstanceTicker の隠し味である。
 
-暫定的な名前は「que」。SQL の Query の意味ではなく、RE<u>QUE</u>ST_URI のほうの意味。
+暫定的な名前（変数）は `$que` だが、SQL の Query の意味ではなく、RE**QUE**ST_URI のほうの意味。
 
-由来は、REQUEST_URI は「req」で使っているため「que」にした（適当）。「Queue」の意味かも知れないが暫定的な名前に意味はない。
+由来は、REQUEST_URI は `$req` で使っているため `$que` にした（適当）。 `Queue` からきたのかも知れないが暫定的な名前に意味はない。
 
 # 概要
 
