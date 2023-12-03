@@ -1,6 +1,8 @@
 base-62 (x62) とは、#InstanceTicker で使用している「62進数」のことである。
 
-暫定的な名前は「que」（SQLのQueryでなく、RE<u>QUE</u>ST_URI のほうの意味）、この62進数が #InstanceTicker の隠し味である。
+この62進数が #InstanceTicker の隠し味である。
+
+暫定的な名前は「que」。SQL の Queryでなく、RE<u>QUE</u>ST_URI のほうの意味。REQUEST_URI は「req」で使っているため「que」にした。
 
 # 概要
 
