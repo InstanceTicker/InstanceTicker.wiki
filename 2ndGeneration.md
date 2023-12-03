@@ -64,24 +64,24 @@
 ## 2023年
 - 2023年02月01日 - 最新バージョン稼働サーバーを「34.si」に変更し、**inst.ance.tk, wee.jp, miy.pw, itk.pw, 34.wtf（以下、旧ドメイン）**は、安定版として重大な変更がない限りアップデートしない方針へ。
 - 2023年02月08日 - 強制的にホスト名を表示オンオフ機能「fost」機能を追加。「fost」は、めいめい氏[命名](https://misskey.m544.net/notes/71862bf6c97029754b50301f)。URL末端に「?fost」を入れることでオンになる。
-- 2023年02月09日 - [BirdsiteLive](https://github.com/NicolasConstant/BirdsiteLive) を 非表示にし、[Wildebeest](https://github.com/cloudflare/wildebeest)(CloudFlare 製 Mastodon 互換ソフトウェア) を追加。
+- 2023年02月09日 - [BirdsiteLive](https://github.com/NicolasConstant/BirdsiteLive) を 非表示にし、[Wildebeest](https://github.com/cloudflare/wildebeest)(CloudFlare 製 Mastodon 互換ソフトウェア) の分類開始。
 ![image](https://user-images.githubusercontent.com/3696720/232459720-2f4a7ab4-180c-44cb-87fe-2f83d93d7a89.png)
-- 2023年02月14日 - [takahe](https://github.com/jointakahe/takahe) を追加。
+- 2023年02月14日 - [takahe](https://github.com/jointakahe/takahe) の分類開始。
 - 2023年02月24日 - 旧ドメインにて、諸事情（一部画像変更によって整合性の都合があったため）で緊急アップデート。
-- 2023年03月03日 - [mostr.pub](https://gitlab.com/soapbox-pub/mostr) (Nostr と ActivityPub の相互配信サーバー) を追加。
-- 2023年03月14日 - [Mitra](https://codeberg.org/silverpill/mitra) と [notestock](https://notestock.osa-p.net/) を追加。
+- 2023年03月03日 - [mostr.pub](https://gitlab.com/soapbox-pub/mostr) (Nostr と ActivityPub の相互配信サーバー) の分類開始。
+- 2023年03月14日 - [Mitra](https://codeberg.org/silverpill/mitra) と [notestock](https://notestock.osa-p.net/) の分類開始。
 - 2023年03月17日 - Mastodon のロゴの変更（旧バージョンは個別設定）。
 - 2023年07月31日 - ソフトウェアの区分を細分化しフォークの区分も開始。更新から半年すぎたので旧ドメインをこの日に更新。
-  - [Firefish(calckey)](https://joinfirefish.org/ja/) を追加。
-- 2023年08月01日 - 廃止していた Dolphin および birdsitelive(bird.makeup を含む)が復活。
+  - [Akkoma](https://akkoma.dev/) と [Firefish(calckey)](https://joinfirefish.org/ja/) と [FoundKey](https://akkoma.dev/FoundKeyGang/FoundKey) を追加。
+- 2023年08月01日 - 廃止していた Dolphin および birdsitelive(bird.makeup を含む)の分類が復活。
 - 2023年08月06日 - Hostdon を契約し [#InstanceTicker 公式アカウント](https://ticker.hostdon.ne.jp/@instance) の再設立。
-- 2023年08月13日 - [Iceshrimp](https://iceshrimp.dev/iceshrimp/iceshrimp) を追加。
+- 2023年08月13日 - [Iceshrimp](https://iceshrimp.dev/iceshrimp/iceshrimp) の分類開始。
 - 2023年08月17日 - [mod402](mod#mod402) にて、重大な不具合があったため修正。後日に旧ドメインも更新。
 - 2023年08月30日 - miyon.miyon.org の閉鎖。
 - 2023年09月03日 - 想定していたリスト上限 `3843` に迫っていた。リスト空き数が `996` と3桁に下回っていた。
 - 2023年09月09日 - リスト上限を `7687` まで拡大。1部3文字分を使用となる（1 - 1ZZ）。
-- 2023年09月23日 - [Concurrent](https://concurrent.world/welcome/) を追加。
-- 2023年09月29日 - [Sharkey](https://joinsharkey.org/) を追加。
+- 2023年09月23日 - [Concurrent](https://concurrent.world/welcome/) の分類開始。
+- 2023年09月29日 - [Sharkey](https://joinsharkey.org/) の分類開始。
 - 2023年10月01日 - **2024年10月06日に凍結予定**を発表。ここで言う「凍結」とはアップデートしないまま稼働することを意味します。
 - 2023年10月02日 - 2024年10月06日凍結についての[記事を更新](https://weep.fanbox.cc/posts/6769173)。
 - 2023年10月06日 - 5周年の夜のアップデートにて不備があり [mod402](mod#mod402) にて影響がでた。[mod330](mod#mod330) では問題はなかった。
