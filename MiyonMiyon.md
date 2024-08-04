@@ -28,8 +28,7 @@
 - キャラクター原案者（weepjp）が昔描いたオリキャラ(?)の[リサイクルされたキャラ](https://www.youtube.com/watch?v=kO9VXQNXncI)らしく、動画本編を見れば正体は深緑色のカツラをかぶった黒髪ショートの娘であることがわかる。
 
 # キャラクターのライセンス
-- &copy;2022 MiyonMiyon.
-- - ( ※ &copy; weepjp ではありませんので注意してください。)
+- ``© MiyonMiyon`` もしくは ``© weepjp`` 表記でも可能とします。
 
 # 名前について（由来）
 - #InstanceTicker での「Misskey」は、オフセットが「4」として登録されてるため、Misskeyの「み」と、4の「よん」の響きから。
