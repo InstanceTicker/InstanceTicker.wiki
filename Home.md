@@ -10,7 +10,7 @@
 
 ### ⚠ 凍結のお知らせ (重要)
 
-- **2024/10/06 に、#InstanceTicker は 凍結します。。**
+- **2024/10/06 に、#InstanceTicker は 凍結しました。。**
 
 - - **凍結とは、アップデートしなくなることを意味します。**
 
@@ -18,9 +18,11 @@
 
 ### お知らせと周知の不具合など
 
-- Content Security Policy(CSP) の影響を受ける場合は、Type:0 を使うのが無難です。
+- <s>Content Security Policy(CSP) の影響を受ける場合は、Type:0 を使うのが無難です。</s>
 
-- - masto.host で使用する際が該当します。
+- - <s>masto.host で使用する際が該当します。</s>
+
+- - - 全 Type において、画像をすべて Data URI に置き換えたため、デフォルト以外の個別画像の表示を取りやめましたので、Content Security Policy(CSP) の心配はないかと思います。
 
 - めんどくさいひとは、Misskey系を使って下さい。
 
@@ -43,11 +45,20 @@
 
 ## typeリスト
 
-
+### 以下は現在の凍結状態のバージョンのもの
 
 **Type**                               | **type0**       | **type1**           | **type2**           | **type3**           
 :------------------------------------:|:-------------:|:-----------------:|:-----------------:|:-----------------:
- Icon                               | LOGO        | LOGO or favicon | LOGO or favicon | LOGO or favicon 
+ Icon                               | SOFTWARE LOGO        | SOFTWARE LOGO   | SOFTWARE LOGO   | SOFTWARE LOGO   
+ Icon BGColor<br>individual setting | transparent | transparent     | White           | Black           
+ BG color<br>individual setting     | ❌           | ⭕               | ⭕               | ⭕               
+ Icon individual setting            | ❌           | ❌               | ⭕               | ⭕    
+
+### 以下は凍結以前のバージョン当時のもの
+
+**Type**                               | **type0**       | **type1**           | **type2**           | **type3**           
+:------------------------------------:|:-------------:|:-----------------:|:-----------------:|:-----------------:
+ Icon                               | SOFTWARE LOGO         | LOGO or favicon | LOGO or favicon | LOGO or favicon 
  Icon BGColor<br>individual setting | transparent | transparent     | White           | Black           
  BG color<br>individual setting     | ❌           | ⭕               | ⭕               | ⭕               
  Icon individual setting            | ❌           | ❌               | ⭕               | ⭕    
