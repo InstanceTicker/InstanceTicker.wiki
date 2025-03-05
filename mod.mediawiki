@@ -14,60 +14,9 @@
 
 <hr>
 
-=== mod and type list ===
+=== type list ===
 
-
-{| class="wikitable" style="text-align:center;"
-!colspan="5"|mod and type list
-|-
-! mod
-! type
-! CSS
-! userjs
-! LIST
-|- 
-| rowspan="4" | [[mod#mod330|mod330]]<br>(css)<br>(330)
-| 0
-| [https://inst.ance.tk/css/0.htm#css CSS]
-| [https://inst.ance.tk/css/0.htm#userjs userjs]
-| [https://inst.ance.tk/css/0.php LIST]
-|- 
-| 1
-| [https://inst.ance.tk/css/1.htm#css CSS]
-| [https://inst.ance.tk/css/1.htm#userjs userjs]
-| [https://inst.ance.tk/css/1.php LIST]
-|- 
-| 2
-| [https://inst.ance.tk/css/2.htm#css CSS]
-| [https://inst.ance.tk/css/2.htm#userjs userjs]
-| [https://inst.ance.tk/css/2.php LIST]
-|- 
-| 3
-| [https://inst.ance.tk/css/3.htm#css CSS]
-| [https://inst.ance.tk/css/3.htm#userjs userjs]
-| [https://inst.ance.tk/css/3.php LIST]
-|- 
-| rowspan="4" | [[mod#mod402|mod402]]<br>(402)
-| 0
-| [https://inst.ance.tk/402/0.htm#css CSS]
-| [https://inst.ance.tk/402/0.htm#userjs userjs]
-| [https://inst.ance.tk/402/0.php LIST]
-|- 
-| 1
-| [https://inst.ance.tk/402/1.htm#css CSS]
-| [https://inst.ance.tk/402/1.htm#userjs userjs]
-| [https://inst.ance.tk/402/1.php LIST]
-|- 
-| 2
-| [https://inst.ance.tk/402/2.htm#css CSS]
-| [https://inst.ance.tk/402/2.htm#userjs userjs]
-| [https://inst.ance.tk/402/2.php LIST]
-|- 
-| 3
-| [https://inst.ance.tk/402/3.htm#css CSS]
-| [https://inst.ance.tk/402/3.htm#userjs userjs]
-| [https://inst.ance.tk/402/3.php LIST]
-|}
+[[type]] を参照
 
 <hr>
 
