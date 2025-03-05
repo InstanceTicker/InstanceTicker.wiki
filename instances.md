@@ -2,7 +2,7 @@
 
 **incetances** (instances.db) とは、#InstanceTicker のインスタンスリストをまとめたデーターベースファイルである。
 
-[/InstanceTicker/InstanceTicker/instances 上にある。](https://github.com/InstanceTicker/InstanceTicker/tree/master/instances#readme)
+/InstanceTicker/InstanceTicker/instances 上にあった（2025/03/05 削除）
 
 旧名は「インスタンス・リスト」である。
 
