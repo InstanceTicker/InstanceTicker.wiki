@@ -52,7 +52,7 @@
  Icon                               | SOFTWARE LOGO        | SOFTWARE LOGO   | SOFTWARE LOGO   | SOFTWARE LOGO   
  Icon BGColor<br>individual setting | transparent | transparent     | White           | Black           
  BG color<br>individual setting     | ❌           | ⭕               | ⭕               | ⭕               
- Icon individual setting            | ❌           | ❌               | ⭕               | ⭕    
+ Icon individual setting            | ❌           | ❌               | ❌               | ❌    
 
 ### 以下は凍結以前のバージョン当時のもの
 
