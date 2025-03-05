@@ -24,7 +24,7 @@
 |-
 | [[mod#mod402|mod402]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.0.x) || 2022/11/17 (JST)
 |-
-| [[mod#mod402|mod430]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.3.x) || 2024/10/25 (JST)
+| [[mod#mod430|mod430]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.3.x) || 2024/10/25 (JST)
 |}
 
 
