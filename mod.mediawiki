@@ -15,7 +15,7 @@
 <hr>
 
 
-=== mod list ===
+== mod list ==
 
 {| class="wikitable"
 ! mod !! Start Day !! URL
@@ -33,7 +33,7 @@
 
 <hr>
 
-=== mod330 ===
+== mod330 ==
 
 　mod330 とは、#InstanceTicker の デフォルト mod である。
 
@@ -41,7 +41,7 @@
 
 　なお、[https://34.si/css/ css フォルダ内]には、過去に存在した「Type10 ～ Type13」(通知対応用)、「Type40 ～ Type42」(Misskey v10用) が、念の為に更新凍結されたまま存在している。
 
-==== mod330 の 概要 ====
+=== mod330 の 概要 ===
 
 　CSSの構文は、[[1stGeneration|1世代目]]からの後継であるが、いちおー見直しがされている。
 
@@ -55,13 +55,13 @@
 
 <hr>
 
-=== mod402 ===
+== mod402 ==
 
 　mod402 とは、#InstanceTicker の mod である。
 
 　2022年11月17日に公開し、2022年11月30日までには概ね完成させた。
 
-==== mod402 の 概要 ====
+=== mod402 の 概要 ===
 
 　Mastodon <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.0.2 に対応させたもの。
 
@@ -76,13 +76,13 @@
 <hr>
 
 
-=== mod430 ===
+== mod430 ==
 
 　mod430 とは、#InstanceTicker の mod である。
 
 　更新凍結後であったが、2024年10月25日に急遽公開した。
 
-==== mod430 の 概要 ====
+=== mod430 の 概要 ===
 
 　v4.3.0 からは Mastodon Web UI で、HTMLの変更が大幅にあったことから、mod402 では一部表示されない事象があり急遽作られたものである。
 
@@ -94,6 +94,6 @@
 
 <hr>
 
-=== 関連語句 ===
+== 関連語句 ==
 
 * [[type]]
