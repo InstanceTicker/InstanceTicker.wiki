@@ -18,13 +18,13 @@
 === mod list ===
 
 {| class="wikitable"
-! mod !! Start Day
+! mod !! Start Day !! URL
 |-
-|  [[mod#mod330|mod330]] (For <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.x.x) || 2021/08/30 (JST)
+| mod330 || 2021/08/30 (JST) || https://34.si/330/
 |-
-| [[mod#mod402|mod402]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.0.x) || 2022/11/17 (JST)
+| mod402 || 2022/11/17 (JST) || https://34.si/402/
 |-
-| [[mod#mod430|mod430]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.3.x) || 2024/10/25 (JST)
+| mod430 || 2024/10/25 (JST) || https://34.si/430/
 |}
 
 
@@ -37,7 +37,9 @@
 
 　mod330 とは、#InstanceTicker の デフォルト mod である。
 
-　デフォルトであるがゆえに、モジュールファイルは「css」としている。
+　デフォルトであるがゆえに、モジュールファイルは「css」と共通である。
+
+　なお、[https://34.si/css/ css フォルダ内]には、過去に存在した「Type10 ～ Type13」(通知対応用)、「Type40 ～ Type42」(Misskey v10用) が、念の為に更新凍結されたまま存在している。
 
 ==== mod330 の 概要 ====
 
