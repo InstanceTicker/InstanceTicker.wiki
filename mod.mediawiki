@@ -14,33 +14,19 @@
 
 <hr>
 
-=== type list ===
 
-[[type]] を参照
+=== mod list ===
 
-<hr>
-
-=== type list ===
-
-{| class="wikitable" style="text-align:center;"
-!colspan="5"|typeリスト
+{| class="wikitable"
+! mod !! Start Day
 |-
-! Type !! Type:0 !! Type:1 !! Type:2 !! Type:3
+|  [[mod#mod330|mod330]] (For <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.x.x) || 2021/08/30 (JST)
 |-
-| BG color <br>individual setting !! ❌ !! ⭕ !! ⭕ !! ⭕
+| [[mod#mod402|mod402]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.0.x) || 2022/11/17 (JST)
 |-
-| icon !! Software logo !!colspan="3"|Software logo or favicon
-|-
-| icon individual setting !! ❌ !! ❌ !! ⭕ !! ⭕
-|-
-| icon BG color <br>individual setting !!colspan="2"| transparent !! White !! Black
-|-
-| [[mod#mod330|mod330]] (For <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.x.x)<br> Start Day !!colspan="4"|2021/08/30 (JST)
-|-
-| [[mod#mod402|mod402]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.x.x)<br> Start Day !!colspan="4"|2022/11/17 (JST) 
-|-
-| 備考 || - || - || - || -
+| [[mod#mod402|mod430]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.3.x) || 2024/10/25 (JST)
 |}
+
 
 
 
@@ -86,3 +72,7 @@
 　402 の数値は先述の法則の通り、Mastodon v.4.0.2 からの数値。
 
 <hr>
+
+=== 関連語句 ===
+
+* [[type]]
