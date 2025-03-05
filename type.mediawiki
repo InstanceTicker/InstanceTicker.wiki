@@ -1,0 +1,138 @@
+すきなタイプは？
+
+== type の概要 ==
+
+あ
+
+=== typeリスト ===
+
+
+==== 以下は現在の凍結状態のバージョンのもの ====
+
+{| class="wikitable" style="text-align:center;"
+!colspan="5"|mod and type list
+|-
+! mod
+! type
+! CSS
+|- 
+| rowspan="4" | [[mod#mod330|mod330]]<br>/css/<br>/330/
+| 0
+| [https://inst.ance.tk/css/0.css]<br>[https://inst.ance.tk/330/0.css]
+|- 
+| 1
+| [https://inst.ance.tk/css/1.css]<br>[https://inst.ance.tk/330/1.css]
+|- 
+| 2
+| [https://inst.ance.tk/css/2.css]<br>[https://inst.ance.tk/330/2.css]
+|- 
+| 3
+| [https://inst.ance.tk/css/3.css]<br>[https://inst.ance.tk/330/3.css]
+|- 
+| rowspan="4" | [[mod#mod402|mod402]]<br>/402/
+| 0
+| [https://inst.ance.tk/402/0.css]
+|- 
+| 1
+| [https://inst.ance.tk/402/1.css]
+|- 
+| 2
+| [https://inst.ance.tk/402/2.css]
+|- 
+| 3
+| [https://inst.ance.tk/402/3.css]
+|- 
+| rowspan="4" | [[mod#mod402|mod402]]<br>/402/
+| 0
+| [https://inst.ance.tk/402/0.css]
+|- 
+| 1
+| [https://inst.ance.tk/402/1.css]
+|- 
+| 2
+| [https://inst.ance.tk/402/2.css]
+|- 
+| 3
+| [https://inst.ance.tk/402/3.css]
+|}
+
+<hr>
+
+
+
+==== 凍結以後のバージョン ====
+
+{| class="wikitable"
+! Type !! type0 !! type1 !! type2 !! type3
+|-
+| Icon || SOFTWARE LOGO || SOFTWARE LOGO || SOFTWARE LOGO || SOFTWARE LOGO
+|-
+| Icon BGColor<br>individual setting || transparent || transparent || White || Black
+|-
+| BG color<br>individual setting || ❌ || ⭕ || ⭕ || ⭕
+|-
+| Icon individual setting || ❌ || ❌ || ❌ || ❌
+|}
+
+==== 凍結以前のバージョン当時のもの ====
+
+{| class="wikitable"
+! Type !! type0 !! type1 !! type2 !! type3
+|-
+| Icon || SOFTWARE LOGO || LOGO or favicon || LOGO or favicon || LOGO or favicon
+|-
+| Icon BGColor<br>individual setting || transparent || transparent || White || Black
+|-
+| BG color<br>individual setting || ❌ || ⭕ || ⭕ || ⭕
+|-
+| Icon individual setting || ❌ || ❌ || ⭕ || ⭕
+|}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== type list ===
+
+{| class="wikitable" style="text-align:center;"
+!colspan="5"|typeリスト
+|-
+! Type !! Type:0 !! Type:1 !! Type:2 !! Type:3
+|-
+| BG color <br>individual setting !! ❌ !! ⭕ !! ⭕ !! ⭕
+|-
+| icon !! Software logo !!colspan="3"|Software logo or favicon
+|-
+| icon individual setting !! ❌ !! ❌ !! ⭕ !! ⭕
+|-
+| icon BG color <br>individual setting !!colspan="2"| transparent !! White !! Black
+|-
+| [[mod#mod330|mod330]] (For <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.x.x)<br> Start Day !!colspan="4"|2021/08/30 (JST)
+|-
+| [[mod#mod402|mod402]] (For <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.x.x)<br> Start Day !!colspan="4"|2022/11/17 (JST) 
+|-
+| 備考 || - || - || - || -
+|}
+
+
+
+
+
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/3696720/213913597-5484c239-add8-4a32-b8c2-7788f081da81.png)
