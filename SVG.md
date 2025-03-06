@@ -2,7 +2,7 @@
 
 # #InstanceTicker SVG
 
-**#InstanceTicker SVG** とは、34.si にて、2023年05月22日に実装された実験機能。
+**#InstanceTicker SVG** とは、34.si にて、2023年05月22日に実装された SVG 表示のみの実験機能。
 
 ## 実装までの背景
 
