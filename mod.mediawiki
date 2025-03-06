@@ -20,11 +20,11 @@
 {| class="wikitable"
 ! mod !! Start Day !! URL
 |-
-| mod330 || 2021/08/30 (JST) || https://34.si/330/
+| mod330<br>(Mastodon <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.3.x) || 2021/08/30 (JST) || https://34.si/330/
 |-
-| mod402 || 2022/11/17 (JST) || https://34.si/402/
+| mod402<br>(Mastodon <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.0.x) || 2022/11/17 (JST) || https://34.si/402/
 |-
-| mod430 || 2024/10/25 (JST) || https://34.si/430/
+| mod430<br>(Mastodon <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.3.x) || 2024/10/25 (JST) || https://34.si/430/
 |}
 
 
@@ -51,7 +51,7 @@
 
 　しかし、2022年11月17日より「[[mod#mod402|mod402]]」を追加した時点で、「mod330」と改称した。
 
-　330 の数値は、Mastodon <img src="https://user-images.githubusercontent.com/3696720/205497148-9fd4786c-4070-4632-a72c-a4b54057ee30.png"> v.3.3.0 当時（[[2ndGeneration|2世代目]] の作成開始日は 2021年02月09日）に作成したことからその数値である。
+　330 の数値は、Mastodon v.3.3.0 当時（[[2ndGeneration|2世代目]] の作成開始日は 2021年02月09日）に作成したことからその数値である。
 
 <hr>
 
@@ -84,7 +84,7 @@
 
 === mod430 の 概要 ===
 
-　v4.3.0 からは Mastodon Web UI で、HTMLの変更が大幅にあったことから、mod402 では一部表示されない事象があり急遽作られたものである。
+　Mastodon <img src="https://user-images.githubusercontent.com/3696720/205495884-c2a372e0-1f66-4567-b1b6-eb020c17ed7b.png"> v.4.3.x からは Mastodon Web UI で、HTMLの変更が大幅にあったことから、mod402 では一部表示されない事象があり急遽作られたものである。
 
 　とは言え、通常タイムラインも通知も概ね共通構成になったことで、すべて「display:block;」のみでよくなり、従来よりもCSS容量が 1MByte ほど少なく済むありがたさ。
 
