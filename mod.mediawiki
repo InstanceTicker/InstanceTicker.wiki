@@ -88,7 +88,7 @@
 
 　とは言え、通常タイムラインも通知も概ね共通構成になったことで、すべて「display:block;」のみでよくなり、従来よりもCSS容量が 1MByte ほど少なく済むありがたさ。
 
-<img src="https://github.com/user-attachments/assets/403c25e2-1ab1-476d-b8ce-b3e9d6d4a520">
+<img src="https://github.com/user-attachments/assets/9d32749a-8653-49ab-b56d-2978a148c0b3">
 
 　「hover-card」という、マウスカーソルを置くとカードが表示されるようになったが、これにも対応。
 
