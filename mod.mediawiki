@@ -88,6 +88,8 @@
 
 　とは言え、通常タイムラインも通知も概ね共通構成になったことで、すべて「display:block;」のみでよくなり、従来よりもCSS容量が 1MByte ほど少なく済むありがたさ。
 
+<img src="https://github.com/user-attachments/assets/403c25e2-1ab1-476d-b8ce-b3e9d6d4a520">
+
 　「hover-card」という、マウスカーソルを置くとカードが表示されるようになったが、これにも対応。
 
 　430 の数値は先述の法則の通り、Mastodon v.4.3.0 からの数値。
