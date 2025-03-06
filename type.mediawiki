@@ -16,7 +16,7 @@
 
 == typeリスト ==
 
-　抹消線は[[1ndGeneration|1世代目]]当時のまま更新凍結された状態にある。
+　抹消線は[[1stGeneration|1世代目]]当時のまま更新凍結された状態にある。
 
 {| class="wikitable" 
 |-
