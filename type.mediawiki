@@ -62,13 +62,13 @@
 | rowspan="8" colspan="4" | 
 |-
 | style="text-align:right;" | 1
-| https://34.si/402/0.css
+| https://34.si/402/1.css
 |-
 | style="text-align:right;" | 2
-| https://34.si/402/0.css
+| https://34.si/402/2.css
 |-
 | style="text-align:right;" | 3
-| https://34.si/402/0.css
+| https://34.si/402/3.css
 |-
 | rowspan="4" | [[mod#mod430|mod430]]<br>/430/
 | style="text-align:right;" | 0
