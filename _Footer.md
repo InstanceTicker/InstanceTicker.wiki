@@ -20,9 +20,10 @@
 
 # 公式アカウント
 * [@weepjp@fedibird.com](https://fedibird.com/@weepjp)
-*  <s>[@instance@ticker.hostdon.ne.jp](https://ticker.hostdon.ne.jp/@instance)</s> 専用のアカウントは閉じました。。
-  * <s>2023年08月06日 稼働。</s>
-  * 2025年08月頃に不調を確認し、2025年10月に閉鎖しました。
+* * 専用の公式アカウントは閉じましたので、上記アカウントで対応します。
+*  <s>[@instance@ticker.hostdon.ne.jp](https://ticker.hostdon.ne.jp/@instance)</s>
+* * <s>2023年08月06日 稼働。</s>
+* * 2025年08月頃に不調を確認し、2025年10月に閉鎖しました。
 
 ***
 
