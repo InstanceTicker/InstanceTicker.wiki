@@ -33,7 +33,7 @@
 ***
 
 # 当 Wiki のライセンス
-"[#InstanceTicker wiki](/InstanceTicker/InstanceTicker/wiki)" (C) 2022 [weepjp](https://github.com/weepjp) cc by-sa 4.0 ![この Wiki は クリエイティブ・コモンズ 表示 4.0 国際 ライセンスの下に提供されています。](https://i.creativecommons.org/l/by-sa/4.0/80x15.png)
+"[#InstanceTicker wiki](/InstanceTicker/InstanceTicker/wiki)" (C) 2018-2025 [weepjp](https://github.com/weepjp) cc by-sa 4.0 ![この Wiki は クリエイティブ・コモンズ 表示 4.0 国際 ライセンスの下に提供されています。](https://i.creativecommons.org/l/by-sa/4.0/80x15.png)
 
 この Wiki は [クリエイティブ・コモンズ](https://creativecommons.org/) [表示-継承 4.0 国際](https://creativecommons.org/licenses/by-sa/4.0/) ライセンスの下に提供されています。
 
