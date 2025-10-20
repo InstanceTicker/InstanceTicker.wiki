@@ -19,8 +19,10 @@
 * [inst.ance.tk](https://inst.ance.tk) - 旧ドメインすべてと同様の構成。
 
 # 公式アカウント
-* [@instance@ticker.hostdon.ne.jp](https://ticker.hostdon.ne.jp/@instance)
-  * 2023年08月06日 稼働。
+* [@weepjp@fedibird.com](https://fedibird.com/@weepjp)
+*  <s>[@instance@ticker.hostdon.ne.jp](https://ticker.hostdon.ne.jp/@instance)</s> 専用のアカウントは閉じました。。
+  * <s>2023年08月06日 稼働。</s>
+  * 2025年08月頃に不調を確認し、2025年10月に閉鎖しました。
 
 ***
 
