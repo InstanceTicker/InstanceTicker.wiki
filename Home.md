@@ -45,9 +45,9 @@
 
 <hr>
 
-## #InstanceTicker Fork
+## #InstanceTicker Official Site
 
-* [34.si ( #InstanceTicker Folk )](https://34.si/about)
+* [#InstanceTicker Official Site](https://inst.ance.tk/about/)
 
 ## Instances available from the settings 
 
