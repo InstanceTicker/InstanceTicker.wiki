@@ -8,8 +8,6 @@
 
 === おおまかな違い ===
 
-<img src="https://user-images.githubusercontent.com/3696720/213913597-5484c239-add8-4a32-b8c2-7788f081da81.png"/>
-
 * type0 は ソフトウェア別で背景色が設定。
 * type1以上 は ソフトウェア別や個別で背景色が設定。
 * type2 はアイコン部分の背景色が白。type3 は黒。
