@@ -16,72 +16,52 @@
 
 == typeリスト ==
 
-　抹消線は[[1stGeneration|1世代目]]当時のまま更新凍結された状態にある。
+　jsDelivr を推奨するために、過去のURLを列記しません。
 
 {| class="wikitable" 
 |-
 ! mod
 ! type
 ! css
-! <s>Type-</s>
-! css
-! <s>Type-</s>
-! css
 |-
-| rowspan="4" | [[mod#mod330|mod330]]<br>/css/<br>/330/
+| rowspan="4" | [[mod#mod330|mod330]]
 | style="text-align:right;" | 0
-| https://34.si/css/0.css<br />https://34.si/330/0.css
-| style="text-align:right;" | <s>10</s>
-| <s>https://34.si/css/10.css</s>
-| style="text-align:right;" | <s>40</s>
-| <s>https://34.si/css/40.css</s>
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/330/0.css
 |-
 | style="text-align:right;" | 1
-| https://34.si/css/1.css<br />https://34.si/330/1.css
-| style="text-align:right;" | <s>11</s>
-| <s>https://34.si/css/11.css</s>
-| style="text-align:right;" | <s>41</s>
-| <s>https://34.si/css/41.css</s>
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/330/1.css
 |-
 | style="text-align:right;" | 2
-| https://34.si/css/2.css<br />https://34.si/330/2.css
-| style="text-align:right;" | <s>12</s>
-| <s>https://34.si/css/12.css</s>
-| style="text-align:right;" | <s>42</s>
-| <s>https://34.si/css/42.css</s>
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/330/2.css
 |-
 | style="text-align:right;" | 3
-| https://34.si/css/3.css<br />https://34.si/330/3.css
-| style="text-align:right;" | <s>13</s>
-| <s>https://34.si/css/13.css</s>
-| colspan="2" | 
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/330/3.css
 |-
-| rowspan="4" | [[mod#mod402|mod402]]<br>/402/
+| rowspan="4" | [[mod#mod402|mod402]]
 | style="text-align:right;" | 0
-| https://34.si/402/0.css
-| rowspan="8" colspan="4" | 
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/402/0.css 
 |-
 | style="text-align:right;" | 1
-| https://34.si/402/1.css
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/402/1.css
 |-
 | style="text-align:right;" | 2
-| https://34.si/402/2.css
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/402/2.css
 |-
 | style="text-align:right;" | 3
-| https://34.si/402/3.css
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/402/3.css
 |-
-| rowspan="4" | [[mod#mod430|mod430]]<br>/430/
+| rowspan="4" | [[mod#mod430|mod430]]
 | style="text-align:right;" | 0
-| https://34.si/430/0.css
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/430/0.css
 |-
 | style="text-align:right;" | 1
-| https://34.si/430/1.css
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/430/1.css
 |-
 | style="text-align:right;" | 2
-| https://34.si/430/2.css
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/430/2.css
 |-
 | style="text-align:right;" | 3
-| https://34.si/430/3.css
+| https://cdn.jsdelivr.net/gh/InstanceTicker/InstanceTicker@master/css/430/3.css
 |}
 
 <hr>
