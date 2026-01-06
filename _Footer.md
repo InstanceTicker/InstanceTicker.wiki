@@ -14,9 +14,10 @@
 
 ***
 
-# 稼働中のサーバー
-* [34.si](https://34.si) - 現在のドメイン。
-* [inst.ance.tk](https://inst.ance.tk) - 旧ドメインすべてと同様の構成。
+# 稼働中のサーバー（ドメイン）
+* [ticker.jp](https://ticker.jp) - 2026年から稼働予定のドメイン（.tk が不安定のために取得）。
+* [inst.ance.tk](https://inst.ance.tk) - 旧ドメイン。
+* [34.si](https://34.si) - 画像・CSS 参照用稼働ドメイン。
 
 # 公式アカウント
 * [@weepjp@fedibird.com](https://fedibird.com/@weepjp)
