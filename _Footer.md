@@ -15,7 +15,7 @@
 ***
 
 # 稼働中のサーバー（ドメイン）
-* [ticker.jp](https://ticker.jp) - 2026年から稼働予定のドメイン（.tk が不安定のために取得）。
+* [ticker.jp](https://ticker.jp) - 2026年から稼働ドメイン。
 * [inst.ance.tk](https://inst.ance.tk) - 旧ドメイン。
 * [34.si](https://34.si) - 画像・CSS 参照用稼働ドメイン。
 
