@@ -16,7 +16,6 @@
 
 # 稼働中のサーバー（ドメイン）
 * [ticker.jp](https://ticker.jp)
-* [miy.pw](https://miy.pw) - Qoto 用に稼働中。
 
 # 公式アカウント
 * [@weepjp@fedibird.com](https://fedibird.com/@weepjp)
