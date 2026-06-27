@@ -56,14 +56,4 @@
 * * [nightly.fedibird.com](https://nightly.fedibird.com) - mod330
 * [QOTO](https://qoto.org) - mod330
 
-## Instances available?
-
-* [mstdn.mini4wd-engineer.com](https://mstdn.mini4wd-engineer.com/) - mod330
-* [plustodon.net](https://plustodon.net) - mod402
-* [d.c-cha.cc](https://d.c-cha.cc) - mod402
-* [four-nine.club](https://four-nine.club) - mod402
-
-
-
-
 <hr>
