@@ -48,7 +48,7 @@
 
 ## #InstanceTicker Official Site
 
-* [#InstanceTicker Official Site](https://inst.ance.tk/about/)
+* [#InstanceTicker Official Site](https://ticker.jp)
 
 ## Instances available from the settings 
 
