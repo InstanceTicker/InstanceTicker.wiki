@@ -53,7 +53,5 @@
 ## Instances available from the settings 
 
 * [Fedibird](https://fedibird.com) - mod330
-* * [nightly.fedibird.com](https://nightly.fedibird.com) - mod330
-* [QOTO](https://qoto.org) - mod330
 
 <hr>
