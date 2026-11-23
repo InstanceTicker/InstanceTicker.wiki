@@ -15,7 +15,7 @@
 ***
 
 # 稼働中のサーバー（ドメイン）
-* [ticker.jp](https://ticker.jp)
+* [ticker.weep.jp](https://ticker.weep.jp)
 
 # 公式アカウント
 * [@weepjp@fedibird.com](https://fedibird.com/@weepjp)
