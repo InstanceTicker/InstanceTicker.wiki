@@ -48,7 +48,7 @@
 
 ## #InstanceTicker Official Site
 
-* [#InstanceTicker Official Site](https://ticker.jp)
+* [#InstanceTicker Official Site](https://ticker.weep.jp)
 
 ## Instances available from the settings 
 
